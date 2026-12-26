@@ -1,4 +1,4 @@
-# EQOA language packs
+# Jibrish Language Packs
 
 Translations of EverQuest Online Adventures for the [EQOA client](https://github.com/DabDavis/eqoa-rust-client-vanilla): menus, quests, items, creatures, signs and spell names.
 
@@ -10,7 +10,7 @@ Translations of EverQuest Online Adventures for the [EQOA client](https://github
 | `de` | Deutsch | `pl` | Polski |
 | `ru` | Русский | `tr` | Türkçe |
 
-Each pack is about 1.5 MB and optional. The files are in the [`languages` release](https://github.com/jibritolol/eqoa-language-packs/releases/tag/languages). They need a client with language support, which is not released yet.
+Each pack is about 1.5 MB and optional. The files are in the [`languages` release](https://github.com/jibritolol/jibrish-language-packs/releases/tag/languages). They need a client with language support, which is not released yet.
 
 These are first versions, translated with AI. No native speaker has read them all, so expect mistakes. Combat messages and other lines the server words itself are still in English, and so are spell descriptions in every language but Spanish.
 
