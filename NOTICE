@@ -1,0 +1,29 @@
+EQOA language packs
+https://github.com/jibritolol/eqoa-language-packs
+Copyright (C) 2026 jibritolol and contributors
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License as published by the Free
+Software Foundation, either version 3 of the License, or (at your option) any
+later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU Affero General Public License, in the file
+LICENSE beside this one, for more details.
+
+
+What the license covers
+-----------------------
+
+It covers this project's own work: the translating, the glossaries and pack.py.
+
+Some of the text is translated from the EQOA client and the EQOA server,
+Copyright (C) 2026 DabDavis and contributors, under the same license:
+https://github.com/DabDavis/eqoa-rust-client-vanilla
+https://github.com/DabDavis/eqoa-server
+
+Much of the rest is translated from EverQuest Online Adventures itself. None of
+this grants any rights in the game: the game, its text, its names and its
+trademarks belong to their owners. This is a fan project and is not affiliated
+with or endorsed by them.
