@@ -1593,6 +1593,7 @@ u	%s declined your duel invitation.	%s拒绝了你的决斗邀请。
 u	%s is in a duel.	%s正在决斗。
 u	(choose one)	（请选择）
 u	(more not shown)	（其余未显示）
+u	(no message)	（无信息）
 u	(type it)	（请输入）
 u	+ - or wheel Zoom	+ - 或滚轮 缩放
 u	+{} above	上方+{}
@@ -1656,6 +1657,7 @@ u	ARCANE RESIST	奥术抗性
 u	Abandon	放弃
 u	Abandon this corpse's loot? Anyone may then loot anything on it, and you are no longer its master looter.	放弃这具尸体的战利品？之后任何人都可以拾取，你也不再是它的分配者。
 u	Ability Bars	技能栏
+u	Accept	接受
 u	Accessibility	辅助功能
 u	Account full ({} sets)	账号已满（{}套）
 u	Acquire now for %d Tunar	立即以%d Tunar购得
@@ -1689,7 +1691,12 @@ u	Another server	其他服务器
 u	Another trigger: any one of them runs the macro (PCSX2's Shift+click).	另一个触发键：任意一个都会运行宏（PCSX2的Shift+点击）。
 u	Answers	回答
 u	Any Tab	任意标签
+u	Applicants	申请者
+u	Applicants ({})	申请者（{}）
+u	Applicants to {}: {}	{}的申请者：{}
+u	Applied	申请时间
 u	Apply	应用
+u	Apply to join	申请加入
 u	Apr	4月
 u	Aqua	水绿
 u	Are you interested in some of the great items I have for sale?	我有一些好东西出售，感兴趣吗？
@@ -1864,11 +1871,13 @@ u	Characters: {}	角色：{}
 u	Chat	聊天
 u	Chat Always Shown	始终显示聊天
 u	Chat Fade Delay	聊天淡出延迟
+u	Chat Mode: LFG.	聊天模式：LFG。
 u	Chat Opacity	聊天不透明度
 u	Chat Rows	聊天行数
 u	Chat Tab 1	聊天标签1
 u	Chat Tab 2	聊天标签2
 u	Chat Tab 3	聊天标签3
+u	Chat Tab 4	聊天标签4
 u	Chat Tabs	聊天标签
 u	Chat Text Size	聊天文字大小
 u	Chat Width	聊天宽度
@@ -1893,6 +1902,7 @@ u	Cleric	牧师
 u	Click or Q Waypoint	点击或Q 路标
 u	Close	关闭
 u	Close the list	关闭列表
+u	Closed	关闭
 u	Coach	马车
 u	Coach Talk on Arrival	到达时与车夫对话
 u	Coach: {}	马车：{}
@@ -1982,6 +1992,7 @@ u	Death is final. Cannot be undone.	死亡不可逆转，无法撤销。
 u	Debuff	减益
 u	Debuff Icons	减益图标
 u	Dec	12月
+u	Decline	拒绝
 u	Default	默认
 u	Defaults	默认
 u	Defensive	防御
@@ -2152,8 +2163,11 @@ u	Group {}	队伍{}
 u	Group: {}	队伍：{}
 u	Guild	公会
 u	Guild (optional)	公会（可选）
+u	Guild List	招募公会列表
 u	Guild Master	公会会长
 u	Guildmaster	公会会长
+u	Guilds	公会
+u	Guilds taking applications: {}	正在接受申请的公会：{}
 u	HD Map	高清地图
 u	HDR Lighting	HDR光照
 u	HDR, water and material detail	HDR、水面和材质细节
@@ -2291,12 +2305,14 @@ u	L Camp level	L 营地等级
 u	L or 	L或 
 u	L stick {}	左摇杆{}
 u	L2's menus on every character of the account	账号所有角色的L2菜单
+u	LFG is closed. Type /l on to open it.	LFG已关闭。输入 /l on 打开。
 u	LFG, any zone	LFG，任意区域
 u	LIGHTNING RESIST	闪电抗性
 u	Language	语言
 u	Last Fight	上一场战斗
 u	Later	稍后
 u	Layout {}	布局{}
+u	Leader	会长
 u	Leave Group	离开队伍
 u	Leave Raid	离开团队
 u	Leave the menu and drag the pieces; the minimap's corner resizes it	离开菜单后拖动部件；小地图可拖边角调整大小
@@ -2389,6 +2405,7 @@ u	Maybe	也许
 u	Medium	中
 u	Melee	近战
 u	Melton, in Druid's Watch	Melton（Druid's Watch）
+u	Members	成员
 u	Menu Arrow	菜单箭头
 u	Merc	佣兵
 u	Merc Damage	佣兵伤害
@@ -2418,6 +2435,7 @@ u	Modifies Statistics	修改属性
 u	Mon	周一
 u	Monk	武僧
 u	Moon	月亮
+u	More	更多
 u	More...	更多...
 u	Mouse	鼠标
 u	Mouse {}	鼠标{}
@@ -2479,12 +2497,14 @@ u	No faction is tracked.	没有追踪任何阵营。
 u	No fight yet	还没有战斗
 u	No fights yet	还没有战斗
 u	No folder here	此处没有文件夹
+u	No guild is taking applications yet.	还没有公会接受申请。
 u	No loot is known for it.	没有已知的掉落。
 u	No macro gems. {}	没有宏宝石。{}
 u	No macro is running.	没有正在运行的宏。
 u	No one	无人
 u	No one has sent you a tell to reply to.	还没有人给你发过可以回复的密语。
 u	No one here matches.	没有匹配的人。
+u	No one is asking to join.	没有人申请加入。
 u	No one is here yet. Be the first: register at the board.	这里还没有人。做第一个吧：在留言板登记。
 u	No output now	目前没有输出
 u	No server is set. Select Network Setup to enter the address of the server to play on.	尚未设置服务器。请选择“网络设置”，输入要游玩的服务器地址。
@@ -2536,6 +2556,7 @@ u	On the map: zoom out.	在地图上：缩小。
 u	On: a press starts the macro and the next stops it. Off: it runs while a trigger is held.	开：按一次启动宏，再按一次停止。关：按住触发键时运行。
 u	One	单曲
 u	One macro at a time: let it finish, then wait a moment before the next.	一次只能运行一个宏：等它结束，稍等片刻再运行下一个。
+u	Online	在线
 u	Only in the world	仅限游戏世界中
 u	Only lamps light the dark	只有灯照亮黑暗
 u	Opacity	不透明度
@@ -2562,6 +2583,9 @@ u	Orders	指令
 u	Other:	其他:
 u	Others' Mercs	他人的佣兵
 u	Others' lights stay on	他人的光仍然开启
+u	Our guild takes no applications.	我们的公会不接受申请。
+u	Our message: (none). |sSet one.	我们的信息：（无）。|s编写
+u	Our message: {}	我们的信息：{}
 u	Out of view	不在视野内
 u	Overall	总计
 u	Overhead Quest Marks	头顶任务标记
@@ -2692,6 +2716,7 @@ u	R stick {}	右摇杆{}
 u	R2 Changes Channel	R2切换频道
 u	REASON UNKNOWN	原因未知
 u	RIME MARK	霜之印记
+u	Race	种族
 u	Raid	团队
 u	Raid ({})	团队 ({})
 u	Raid ({}) Groups {}-{}	团队 ({}) 队伍{}-{}
@@ -2706,7 +2731,9 @@ u	Ranger	游侠
 u	Rare: {}	稀有：{}
 u	Ray Tracing	光线追踪
 u	Read the board again	重新读取留言板
+u	Read the list again	重新读取列表
 u	Reading the board...	正在读取留言板...
+u	Reading the list...	正在读取列表...
 u	Reading {}	正在读取{}
 u	Reads	读取
 u	Ready: used after a restart	已就绪：重启后生效
@@ -2798,6 +2825,7 @@ u	Sep	9月
 u	Server	服务器
 u	Set Focus	设置焦点
 u	Set Quantity	设置数量
+u	Set our message	编写招募信息
 u	Sets	套装
 u	Settings	设置
 u	Settings can't be read	无法读取设置
@@ -2886,6 +2914,7 @@ u	Stacked Spell Bars	堆叠法术栏
 u	Start Menu	开始菜单
 u	Start menu	开始菜单
 u	Starting the update ({})	正在启动更新（{}）
+u	Stat Maximums	属性上限
 u	Stat Window	属性窗口
 u	Stat {}	属性{}
 u	State	州
@@ -2900,6 +2929,7 @@ u	Stock	库存
 u	Stonebrunt Mountains	Stonebrunt山脉
 u	Stop Ignoring	取消忽略
 u	Stop Tracking	停止追踪
+u	Stop taking applications	停止接受申请
 u	Strafe	横移
 u	Strafe Speed	横移速度
 u	Suggest	建议
@@ -2916,6 +2946,8 @@ u	Take	拿取
 u	Take Back	拿回
 u	Take One	拿一个
 u	Take a Stack	拿一叠
+u	Take applications	接受申请
+u	Take back my application	撤回我的申请
 u	Taken	承受
 u	Takes the target out of the group.	将目标移出队伍。
 u	Takes up this weapon set, on a server that keeps weapon sets, as clicking it on the Utility Bars does. No key until you give it one.	在支持武器套装的服务器上换上此武器套装，与在功能栏上点击它相同。未指定前没有按键。
@@ -2990,6 +3022,7 @@ u	The game has no key for this: its button only.	游戏没有对应的按键：�
 u	The game's Assist Target: whom the target is targeting, as the server answers.	游戏自带的协助目标：由服务器告知，选中你的目标正在瞄准的对象。
 u	The game's folder is read-only	游戏文件夹为只读
 u	The game's size is {}	游戏的大小为{}
+u	The guild list	招募公会列表
 u	The move into {} failed ({}). You were logged out where the server has you: log in again.	移动到{}失败（{}）。你已在服务器记录的位置登出：请重新登录。
 u	The orbiting camera's.	用于环绕镜头。
 u	The orbiting camera's. On the map: |x.	用于环绕镜头。在地图上：|x。
@@ -3040,6 +3073,7 @@ u	Tilts the camera, or takes the orbit out.	倾斜镜头，或拉远环绕镜头
 u	Tip	技巧
 u	Title	标题
 u	To name a chat tab: /tabname 1 Loot (tabs 1 to 3, eight characters at most).	命名聊天标签：/tabname 1 Loot（标签1到3，最多八个字符）。
+u	To name a chat tab: /tabname 1 Loot (tabs 1 to 4, eight characters at most).	命名聊天标签：/tabname 1 Loot（标签1到4，最多八个字符）。
 u	To sort the results page, use |7 and |8 to switch between different columns of results. This will sort those columns as well.	要对结果页排序，用|7和|8在各列之间切换，结果会按该列排序。
 u	To {}	前往{}
 u	Too big for a code	太大，无法生成代码
@@ -3181,6 +3215,7 @@ u	Yes, Hardcore and [OG]	是，硬核且[OG]
 u	Yes, create a Hardcore character	是，创建硬核角色
 u	Yes, create an [OG] character	是，创建[OG]角色
 u	You	你
+u	You are in {}	你在{}中
 u	You are not a group leader.	你不是队长。
 u	You are not in a group.	你不在队伍中。
 u	You can only bid the buy-it-now price if you bid on all %d items in the stack.	只有对整组全部%d件物品出价时，才能以一口价出价。
@@ -3222,6 +3257,8 @@ u	Your raid's other groups	你团队中的其他队伍
 u	Your target is not in your raid.	你的目标不在你的团队中。
 u	Zentar's Keep	Zentar要塞
 u	Zoom	缩放
+u	[Close LFG]	[关闭LFG]
+u	[Close]	[关闭]
 u	[Detach tab]	[分离标签]
 u	\n\nAttached: {}. It came back to you: take it before you delete this mail.	\n\n附件：{}。它被退回给你：删除这封邮件前请先取走。
 u	\n\nAttached: {}. Take it from the options; deleting this mail sends it back.	\n\n附件：{}。请从选项中取走；删除这封邮件会将其退回。
@@ -3258,11 +3295,13 @@ u	no spell on gem {}	宝石{}上没有法术
 u	no spell on gem {}{}	宝石{}{}上没有法术
 u	no weapon set w{}	没有武器套装w{}
 u	not an EQOA disc image: {}	不是EQOA光盘镜像：{}
+u	not on	不在线
 u	nothing on utility slot u{}	功能栏位u{}上没有内容
 u	nothing to change	没有需要更改的内容
 u	off	关闭
 u	off its timer in a fight, at your target	战斗中冷却完毕时，对你的目标
 u	on	开启
+u	on now	在线
 u	one command per line	每行一个命令
 u	pet	宠物
 u	potion	药水
@@ -3283,6 +3322,7 @@ u	the settings' textures	设置文件夹的纹理
 u	the silver knight's long blue cape	白银骑士的蓝色长披风
 u	there is no HUD and no start menu	没有HUD和开始菜单
 u	uncommon	少见
+u	use /L or /l to type here	用 /L 或 /l 在此发言
 u	when its effect is gone from you	你身上的效果消失时
 u	when its effect is gone from your pet	宠物身上的效果消失时
 u	when ready until the stack is full	就绪即用，直到叠满
@@ -3298,6 +3338,7 @@ u	{}  [Dock]	{}  [停靠]
 u	{} "/lfg {}".	{} “/lfg {}”。
 u	{} (Defensive)	{}（防御）
 u	{} (Offensive)	{}（进攻）
+u	{} (applied)	{}（已申请）
 u	{} (hold)	{}（按住）
 u	{} (in a window)	{}（在窗口中）
 u	{} (merc)	{}（佣兵）
@@ -3348,6 +3389,7 @@ u	{}'s gear (click an item to see it):	{}的装备（点击物品查看）:
 u	{}'s textures	{}的纹理
 u	{}, a community marker	{}，社区标记
 u	{}, level {}	{}，等级{}
+u	{}, level {} {} {}: {}.	{}，等级{} {} {}：{}。
 u	{}, levels {}-{}	{}，等级{}-{}
 u	{}: click a slot to put it there; right-click away from the bars to take it off, or Escape to put it back.	{}：点击一个栏位放置；在快捷栏外右键点击可移除，按Escape放回原处。
 u	{}: could not be read	{}：无法读取

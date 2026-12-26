@@ -1551,6 +1551,7 @@ u	%s declined your duel invitation.	%s отклоняет твой вызов н
 u	%s is in a duel.	%s сейчас на дуэли.
 u	(choose one)	(выбери)
 u	(more not shown)	(показано не всё)
+u	(no message)	(нет сообщения)
 u	(type it)	(введи)
 u	+ - or wheel Zoom	+ - или колесо Масштаб
 u	+{} above	+{} выше
@@ -1606,6 +1607,7 @@ u	ARCANE RESIST	СОПР. ТАЙНОЙ
 u	Abandon	Оставить
 u	Abandon this corpse's loot? Anyone may then loot anything on it, and you are no longer its master looter.	Оставить добычу этого трупа? Тогда любой сможет взять с него что угодно, а ты перестанешь её распределять.
 u	Ability Bars	Панели умений
+u	Accept	Принять
 u	Accessibility	Доступность
 u	Account full ({} sets)	Нет места (наборов: {})
 u	Acquire now for %d Tunar	Купить сейчас за %d Tunar
@@ -1641,7 +1643,12 @@ u	Another server	Другой сервер
 u	Another trigger: any one of them runs the macro (PCSX2's Shift+click).	Ещё один запуск: макрос включит любой из них (Shift+щелчок в PCSX2).
 u	Answers	Ответы
 u	Any Tab	Любая
+u	Applicants	Заявки
+u	Applicants ({})	Заявки ({})
+u	Applicants to {}: {}	Заявки в {}: {}
+u	Applied	Заявка
 u	Apply	Включить
+u	Apply to join	Подать заявку
 u	Apr	Апр
 u	Aqua	Аква
 u	Are you interested in some of the great items I have for sale?	Хочешь взглянуть на отличные вещи, которые я продаю?
@@ -1810,11 +1817,13 @@ u	Characters: {}	Персонажей: {}
 u	Chat	Чат
 u	Chat Always Shown	Чат всегда виден
 u	Chat Fade Delay	Задержка чата
+u	Chat Mode: LFG.	Режим чата: LFG.
 u	Chat Opacity	Фон чата
 u	Chat Rows	Строк в чате
 u	Chat Tab 1	Вкладка чата 1
 u	Chat Tab 2	Вкладка чата 2
 u	Chat Tab 3	Вкладка чата 3
+u	Chat Tab 4	Вкладка чата 4
 u	Chat Tabs	Вкладки чата
 u	Chat Text Size	Текст чата
 u	Chat Width	Ширина чата
@@ -1839,6 +1848,7 @@ u	Cleric	Клирик
 u	Click or Q Waypoint	Щелчок или Q Точка
 u	Close	Закрыть
 u	Close the list	Закрыть список
+u	Closed	Закрыт
 u	Coach	Карета
 u	Coach Talk on Arrival	Речь кучера
 u	Coach: {}	Карета: {}
@@ -1925,6 +1935,7 @@ u	Death is final. Cannot be undone.	Смерть окончательна. От�
 u	Debuff	Дебафф
 u	Debuff Icons	Значки дебаффов
 u	Dec	Дек
+u	Decline	Отказать
 u	Default	По умолч.
 u	Defaults	Сбросить
 u	Defensive	Защита
@@ -2099,6 +2110,9 @@ u	Group: {}	Группа: {}
 u	Guild	Гильдия
 u	Guild (optional)	Гильдия (необязат.)
 u	Guild (tab)	Гильд.
+u	Guild List	Список гильдий
+u	Guilds	Гильдии
+u	Guilds taking applications: {}	Гильдии, принимающие заявки: {}
 u	HD Map	HD-карта
 u	HDR Lighting	HDR-свет
 u	HDR, water and material detail	HDR, вода и материалы
@@ -2231,12 +2245,14 @@ u	L Camp level	L Уровень кемпа
 u	L or 	L или 
 u	L stick {}	Л. стик{}
 u	L2's menus on every character of the account	Меню L2 у всех персонажей учётной записи
+u	LFG is closed. Type /l on to open it.	LFG закрыт. Введи /l on, чтобы открыть.
 u	LFG, any zone	LFG, любая зона
 u	LIGHTNING RESIST	СОПР. МОЛНИИ
 u	Language	Язык
 u	Last Fight	Прошлый бой
 u	Later	Позже
 u	Layout {}	Раскладка {}
+u	Leader	Глава
 u	Leave Group	Уйти из группы
 u	Leave Raid	Покинуть рейд
 u	Leave the menu and drag the pieces; the minimap's corner resizes it	Выйди из меню и перетащи части; размер мини-карты меняется за угол
@@ -2329,6 +2345,7 @@ u	Maybe	Может быть
 u	Medium	Средне
 u	Melee	Ближний
 u	Melton, in Druid's Watch	Melton, в Druid's Watch
+u	Members	Состав
 u	Menu Arrow	Стрелка меню
 u	Merc	Наёмник
 u	Merc Damage	Урон наёмн.
@@ -2358,6 +2375,7 @@ u	Modifies Statistics	Меняет параметры
 u	Mon	Пн
 u	Monk	Монах
 u	Moon	Луна
+u	More	Ещё
 u	More...	Ещё...
 u	Mouse	Мышь
 u	Mouse {}	Мышь {}
@@ -2420,12 +2438,14 @@ u	No faction is tracked.	Ни за одной фракцией не следим
 u	No fight yet	Боя ещё не было
 u	No fights yet	Боёв ещё не было
 u	No folder here	Папки здесь нет
+u	No guild is taking applications yet.	Пока ни одна гильдия не принимает заявки.
 u	No loot is known for it.	Добыча неизвестна.
 u	No macro gems. {}	Макроячеек нет. {}
 u	No macro is running.	Макрос не запущен.
 u	No one	Никому
 u	No one has sent you a tell to reply to.	Тебе ещё никто не писал лично, отвечать некому.
 u	No one here matches.	Никто не подходит.
+u	No one is asking to join.	Никто не просится в гильдию.
 u	No one is here yet. Be the first: register at the board.	Здесь пока никого. Стань первым: запишись у доски.
 u	No output now	Нет вывода звука
 u	No server is set. Select Network Setup to enter the address of the server to play on.	Сервер не задан. Выбери «Настройка сети» и введи адрес сервера, на котором хочешь играть.
@@ -2475,6 +2495,7 @@ u	On the map: zoom out.	На карте: отдалить.
 u	On: a press starts the macro and the next stops it. Off: it runs while a trigger is held.	Вкл: одно нажатие запускает макрос, следующее останавливает. Выкл: макрос идёт, пока держишь.
 u	One	Одна
 u	One macro at a time: let it finish, then wait a moment before the next.	По одному макросу: дай ему закончить и подожди немного перед следующим.
+u	Online	В сети
 u	Only in the world	Только в мире
 u	Only lamps light the dark	Во тьме светят лишь лампы
 u	Opacity	Плотность
@@ -2499,6 +2520,9 @@ u	Orders	Приказы
 u	Other:	Другое:
 u	Others' Mercs	Чужие наёмники
 u	Others' lights stay on	Свет других остаётся
+u	Our guild takes no applications.	Наша гильдия не принимает заявки.
+u	Our message: (none). |sSet one.	Наше сообщение: (нет). |sНаписать.
+u	Our message: {}	Наше сообщение: {}
 u	Out of view	Вне поля зрения
 u	Overall	Всего
 u	Overhead Quest Marks	Метки над головой
@@ -2632,6 +2656,7 @@ u	R stick {}	П. стик{}
 u	R2 Changes Channel	R2 меняет канал
 u	REASON UNKNOWN	ПРИЧИНА НЕИЗВЕСТНА
 u	RIME MARK	МЕТКА ИНЕЯ
+u	Race	Раса
 u	Raid	Рейд
 u	Raid ({})	Рейд ({})
 u	Raid ({}) Groups {}-{}	Рейд ({}) Группы {}-{}
@@ -2646,7 +2671,9 @@ u	Ranger	Следопыт
 u	Rare: {}	Редкие: {}
 u	Ray Tracing	Трассировка
 u	Read the board again	Обновить доску
+u	Read the list again	Обновить список
 u	Reading the board...	Читаем доску...
+u	Reading the list...	Список загружается...
 u	Reading {}	Чтение {}
 u	Reads	Читает
 u	Ready: used after a restart	Готово: после перезапуска
@@ -2734,6 +2761,7 @@ u	Sep	Сен
 u	Server	Сервер
 u	Set Focus	Задать фокус
 u	Set Quantity	Количество
+u	Set our message	Написать наше сообщение
 u	Sets	Наборы
 u	Settings	Настройки
 u	Settings can't be read	Настройки не читаются
@@ -2822,6 +2850,7 @@ u	Stacked Spell Bars	Панели друг над другом
 u	Start Menu	Главное меню
 u	Start menu	Главное меню
 u	Starting the update ({})	Запуск обновления ({})
+u	Stat Maximums	Максимумы параметров
 u	Stat Window	Окно параметров
 u	Stat {}	Парам. {}
 u	State	Штат
@@ -2834,6 +2863,7 @@ u	Sticks, drag, pinch: pan and zoom	Стики, перетаскивание, щ
 u	Stock	Запас
 u	Stop Ignoring	Убрать игнор
 u	Stop Tracking	Не следить
+u	Stop taking applications	Не принимать заявки
 u	Strafe	Вбок
 u	Strafe Speed	Скорость вбок
 u	Suggest	Метка
@@ -2851,6 +2881,8 @@ u	Take	Взять
 u	Take Back	Забрать
 u	Take One	Взять одну
 u	Take a Stack	Взять стопку
+u	Take applications	Принимать заявки
+u	Take back my application	Отозвать мою заявку
 u	Taken	Получ.
 u	Takes the target out of the group.	Исключает цель из группы.
 u	Takes up this weapon set, on a server that keeps weapon sets, as clicking it on the Utility Bars does. No key until you give it one.	Берёт этот набор оружия на сервере, который их хранит, как щелчок по нему на служебных панелях. Клавиши нет, пока ты её не назначишь.
@@ -2926,6 +2958,7 @@ u	The game has no key for this: its button only.	В игре для этого �
 u	The game's Assist Target: whom the target is targeting, as the server answers.	Команда игры «Помочь цели»: берёт цель твоей цели, как ответит сервер.
 u	The game's folder is read-only	Папка игры только для чтения
 u	The game's size is {}	Размер в игре: {}
+u	The guild list	Список гильдий
 u	The move into {} failed ({}). You were logged out where the server has you: log in again.	Переход в {} не удался ({}). Сервер вывел тебя из игры там, где ты для него находишься: войди снова.
 u	The orbiting camera's.	Для вращающейся камеры.
 u	The orbiting camera's. On the map: |x.	Для вращающейся камеры. На карте: |x.
@@ -2976,6 +3009,7 @@ u	Tilts the camera, or brings the orbit in.	Наклоняет камеру ил
 u	Tilts the camera, or takes the orbit out.	Наклоняет камеру или отдаляет её.
 u	Tip	Совет
 u	To name a chat tab: /tabname 1 Loot (tabs 1 to 3, eight characters at most).	Чтобы назвать вкладку чата: /tabname 1 Loot (вкладки 1–3, не больше восьми букв).
+u	To name a chat tab: /tabname 1 Loot (tabs 1 to 4, eight characters at most).	Чтобы назвать вкладку чата: /tabname 1 Loot (вкладки 1–4, не больше восьми букв).
 u	To sort the results page, use |7 and |8 to switch between different columns of results. This will sort those columns as well.	Чтобы упорядочить страницу результатов, переключай колонки с помощью |7 и |8. Результаты упорядочатся по выбранной колонке.
 u	To {}	До {}
 u	Too big for a code	Слишком много для кода
@@ -3112,6 +3146,7 @@ u	Yes, Hardcore and [OG]	Да, Hardcore и [OG]
 u	Yes, create a Hardcore character	Да, создать персонажа Hardcore
 u	Yes, create an [OG] character	Да, создать персонажа [OG]
 u	You	Ты
+u	You are in {}	Ты состоишь в {}
 u	You are not a group leader.	Ты не лидер группы.
 u	You are not in a group.	Ты не в группе.
 u	You can only bid the buy-it-now price if you bid on all %d items in the stack.	Поставить цену выкупа можно, только если ставка на все вещи в стопке (%d).
@@ -3152,6 +3187,8 @@ u	Your raid is in combat: its loot rules cannot change.	Твой рейд в б�
 u	Your raid's other groups	Другие группы твоего рейда
 u	Your target is not in your raid.	Твоя цель не в твоём рейде.
 u	Zoom	Масштаб
+u	[Close LFG]	[Закрыть LFG]
+u	[Close]	[Закрыть]
 u	[Detach tab]	[Отделить вкладку]
 u	\n\nAttached: {}. It came back to you: take it before you delete this mail.	\n\nВложено: {}. Это вернулось к тебе: забери, прежде чем удалить письмо.
 u	\n\nAttached: {}. Take it from the options; deleting this mail sends it back.	\n\nВложено: {}. Забери через меню действий; если удалить письмо, вложение вернётся отправителю.
@@ -3200,11 +3237,13 @@ u	none while this window is not in front	ничего, пока это окно 
 u	none while this window is not in front (Capture Controller)	ничего, пока это окно не впереди (Захват контроллера)
 u	none while window {} (Window) is in front	ничего, пока впереди окно {} (Окно)
 u	not an EQOA disc image: {}	это не образ диска EQOA: {}
+u	not on	не в сети
 u	nothing on utility slot u{}	пусто в служебном слоте u{}
 u	nothing to change	менять нечего
 u	off	выкл.
 u	off its timer in a fight, at your target	в бою по твоей цели, когда перезарядится
 u	on	вкл.
+u	on now	в сети
 u	one command per line	одна команда в строке
 u	pet	питомец
 u	potion	зелье
@@ -3231,6 +3270,7 @@ u	the silver knight's long blue cape	длинный синий плащ сере
 u	there is no HUD and no start menu	нет ни HUD, ни главного меню
 u	too large	велика
 u	uncommon	нечасто
+u	use /L or /l to type here	пиши сюда через /L или /l
 u	when its effect is gone from you	когда его эффект спал с тебя
 u	when its effect is gone from your pet	когда его эффект спал с твоего питомца
 u	when ready until the stack is full	когда готово, пока стопка не заполнится
@@ -3247,6 +3287,7 @@ u	{}  ({} spells)	{}  (заклинаний: {})
 u	{}  [Dock]	{}  [Вернуть]
 u	{} (Defensive)	{} (Защита)
 u	{} (Offensive)	{} (Атака)
+u	{} (applied)	{} (заявка подана)
 u	{} (hold)	{} (держать)
 u	{} (in a window)	{} (в окне)
 u	{} (merc)	{} (наёмник)
@@ -3298,6 +3339,7 @@ u	{}'s gear (click an item to see it):	{}: снаряжение (щёлкни в
 u	{}'s textures	Текстуры: {}
 u	{}, a community marker	{}, общая метка
 u	{}, level {}	{}, уровень {}
+u	{}, level {} {} {}: {}.	{}, уровень {}, {} {}: {}.
 u	{}, levels {}-{}	{}, уровни {}-{}
 u	{}: click a slot to put it there; right-click away from the bars to take it off, or Escape to put it back.	{}: щёлкни слот, чтобы поместить туда; правый щелчок мимо панелей — убрать, Escape — вернуть.
 u	{}: could not be read	{}: не удалось прочитать

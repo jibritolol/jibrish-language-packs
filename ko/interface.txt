@@ -1547,6 +1547,7 @@ u	%s declined your duel invitation.	%s님이 결투 초대를 거절했습니다
 u	%s is in a duel.	%s님은 결투 중입니다.
 u	(choose one)	(하나 선택)
 u	(more not shown)	(더 있음)
+u	(no message)	(메시지 없음)
 u	(type it)	(입력)
 u	+ - or wheel Zoom	+ - 또는 휠 확대
 u	+{} above	위에 +{}
@@ -1602,6 +1603,7 @@ u	ARCANE RESIST	비전 저항
 u	Abandon	포기
 u	Abandon this corpse's loot? Anyone may then loot anything on it, and you are no longer its master looter.	이 시체의 전리품을 포기할까요? 누구나 전리품을 가져갈 수 있게 되며, 더 이상 전리품 담당자가 아니게 됩니다.
 u	Ability Bars	능력 바
+u	Accept	수락
 u	Accessibility	접근성
 u	Account full ({} sets)	계정이 가득 참 ({}세트)
 u	Acquire now for %d Tunar	%d Tunar에 즉시 구매
@@ -1637,7 +1639,12 @@ u	Another server	다른 서버
 u	Another trigger: any one of them runs the macro (PCSX2's Shift+click).	실행 키를 하나 더 지정합니다. 그중 어느 것으로든 매크로가 실행됩니다 (PCSX2의 Shift+클릭).
 u	Answers	대답
 u	Any Tab	모든 탭
+u	Applicants	신청자
+u	Applicants ({})	신청자 ({})
+u	Applicants to {}: {}	{} 신청자: {}
+u	Applied	신청
 u	Apply	적용
+u	Apply to join	가입 신청
 u	Apr	4월
 u	Aqua	아쿠아
 u	Are you interested in some of the great items I have for sale?	제가 파는 좋은 아이템에 관심 있으세요?
@@ -1806,11 +1813,13 @@ u	Characters: {}	캐릭터: {}
 u	Chat	채팅
 u	Chat Always Shown	채팅 항상 표시
 u	Chat Fade Delay	채팅 숨김 지연
+u	Chat Mode: LFG.	채팅 모드: LFG.
 u	Chat Opacity	채팅 불투명도
 u	Chat Rows	채팅 줄 수
 u	Chat Tab 1	채팅 탭 1
 u	Chat Tab 2	채팅 탭 2
 u	Chat Tab 3	채팅 탭 3
+u	Chat Tab 4	채팅 탭 4
 u	Chat Tabs	채팅 탭
 u	Chat Text Size	채팅 글자 크기
 u	Chat Width	채팅 너비
@@ -1835,6 +1844,7 @@ u	Cleric	클레릭
 u	Click or Q Waypoint	클릭 또는 Q 목적지
 u	Close	닫기
 u	Close the list	목록 닫기
+u	Closed	닫힘
 u	Coach	마차
 u	Coach Talk on Arrival	도착 시 마부 대화
 u	Coach: {}	마차: {}
@@ -1920,6 +1930,7 @@ u	Death is final. Cannot be undone.	죽으면 끝입니다. 되돌릴 수 없습
 u	Debuff	디버프
 u	Debuff Icons	디버프 아이콘
 u	Dec	12월
+u	Decline	거절
 u	Default	기본
 u	Defaults	기본값
 u	Defensive	방어적
@@ -2091,6 +2102,9 @@ u	Group {}	파티 {}
 u	Group: {}	파티: {}
 u	Guild	길드
 u	Guild (optional)	길드 (선택 사항)
+u	Guild List	길드 찾기
+u	Guilds	길드
+u	Guilds taking applications: {}	신청을 받는 길드: {}
 u	HD Map	HD 지도
 u	HDR Lighting	HDR 조명
 u	HDR, water and material detail	HDR, 물, 재질 디테일
@@ -2225,12 +2239,14 @@ u	L Camp level	L 캠프 레벨
 u	L or 	L 또는 
 u	L stick {}	L스틱 {}
 u	L2's menus on every character of the account	계정의 모든 캐릭터에 L2 메뉴
+u	LFG is closed. Type /l on to open it.	LFG가 닫혀 있습니다. /l on을 입력하면 열립니다.
 u	LFG, any zone	LFG, 모든 지역
 u	LIGHTNING RESIST	번개 저항
 u	Language	언어
 u	Last Fight	지난 전투
 u	Later	나중에
 u	Layout {}	배치 {}
+u	Leader	길드장
 u	Leave Group	파티 나가기
 u	Leave Raid	공격대 나가기
 u	Leave the menu and drag the pieces; the minimap's corner resizes it	메뉴를 나가 조각을 드래그하세요. 미니맵은 모서리로 크기를 조절합니다
@@ -2322,6 +2338,7 @@ u	Maybe	아마도
 u	Medium	중간
 u	Melee	근접
 u	Melton, in Druid's Watch	Melton (Druid's Watch)
+u	Members	인원
 u	Menu Arrow	메뉴 화살표
 u	Merc	용병
 u	Merc Damage	용병 피해
@@ -2351,6 +2368,7 @@ u	Modifies Statistics	능력치 변경
 u	Mon	월
 u	Monk	몽크
 u	Moon	달
+u	More	더 보기
 u	More...	더 보기...
 u	Mouse	마우스
 u	Mouse {}	마우스 {}
@@ -2413,12 +2431,14 @@ u	No faction is tracked.	추적 중인 세력이 없습니다.
 u	No fight yet	아직 전투가 없음
 u	No fights yet	아직 전투가 없음
 u	No folder here	이곳에 폴더 없음
+u	No guild is taking applications yet.	아직 신청을 받는 길드가 없습니다.
 u	No loot is known for it.	알려진 전리품이 없습니다.
 u	No macro gems. {}	매크로 젬이 없습니다. {}
 u	No macro is running.	실행 중인 매크로가 없습니다.
 u	No one	없음
 u	No one has sent you a tell to reply to.	답장할 귓속말을 보낸 사람이 없습니다.
 u	No one here matches.	맞는 사람이 없습니다.
+u	No one is asking to join.	가입을 신청한 사람이 없습니다.
 u	No one is here yet. Be the first: register at the board.	아직 아무도 없습니다. 첫 번째가 되어 보세요: 게시판에서 등록하세요.
 u	No output now	지금은 출력 없음
 u	No server is set. Select Network Setup to enter the address of the server to play on.	서버가 설정되지 않았습니다. 네트워크 설정을 선택해 플레이할 서버의 주소를 입력하세요.
@@ -2469,6 +2489,7 @@ u	On the map: zoom out.	지도에서: 축소.
 u	On: a press starts the macro and the next stops it. Off: it runs while a trigger is held.	켬: 한 번 누르면 매크로가 시작되고 다시 누르면 멈춥니다. 끔: 실행 키를 누르고 있는 동안 실행됩니다.
 u	One	하나
 u	One macro at a time: let it finish, then wait a moment before the next.	매크로는 한 번에 하나씩입니다. 끝난 뒤 잠시 기다렸다가 다음 매크로를 쓰세요.
+u	Online	접속
 u	Only in the world	세계 안에서만
 u	Only lamps light the dark	어둠은 등불만 밝힘
 u	Opacity	불투명도
@@ -2493,6 +2514,9 @@ u	Orders	지시
 u	Other:	기타:
 u	Others' Mercs	타인의 용병
 u	Others' lights stay on	다른 사람의 빛은 유지
+u	Our guild takes no applications.	우리 길드는 신청을 받지 않습니다.
+u	Our message: (none). |sSet one.	우리 메시지: (없음). |s쓰기
+u	Our message: {}	우리 메시지: {}
 u	Out of view	시야 밖
 u	Overall	전체
 u	Overhead Quest Marks	머리 위 퀘스트 표시
@@ -2626,6 +2650,7 @@ u	R stick {}	R스틱 {}
 u	R2 Changes Channel	R2로 채널 변경
 u	REASON UNKNOWN	이유를 알 수 없음
 u	RIME MARK	서리 표식
+u	Race	종족
 u	Raid	공격대
 u	Raid ({})	공격대 ({})
 u	Raid ({}) Groups {}-{}	공격대 ({}) 파티 {}-{}
@@ -2640,7 +2665,9 @@ u	Ranger	레인저
 u	Rare: {}	희귀: {}
 u	Ray Tracing	레이 트레이싱
 u	Read the board again	게시판 다시 읽기
+u	Read the list again	목록 다시 읽기
 u	Reading the board...	게시판을 읽는 중...
+u	Reading the list...	목록을 읽는 중...
 u	Reading {}	읽는 중: {}
 u	Reads	읽는 중:
 u	Ready: used after a restart	완료: 재시작 후 적용
@@ -2728,6 +2755,7 @@ u	Sep	9월
 u	Server	서버
 u	Set Focus	주시 설정
 u	Set Quantity	수량 설정
+u	Set our message	우리 메시지 쓰기
 u	Sets	세트
 u	Settings	설정
 u	Settings can't be read	설정을 읽을 수 없음
@@ -2815,6 +2843,7 @@ u	Stacked Spell Bars	주문 바 쌓기
 u	Start Menu	시작 메뉴
 u	Start menu	시작 메뉴
 u	Starting the update ({})	업데이트 시작 중 ({})
+u	Stat Maximums	능력치 최대값
 u	Stat Window	능력치 창
 u	Stat {}	능력치 {}
 u	State	주
@@ -2827,6 +2856,7 @@ u	Sticks, drag, pinch: pan and zoom	스틱, 드래그, 핀치: 이동과 확대
 u	Stock	보관
 u	Stop Ignoring	무시 해제
 u	Stop Tracking	추적 중지
+u	Stop taking applications	신청 그만 받기
 u	Strafe	옆걸음
 u	Strafe Speed	옆걸음 속도
 u	Suggest	제안
@@ -2843,6 +2873,8 @@ u	Take	가져오기
 u	Take Back	돌려받기
 u	Take One	하나 가져오기
 u	Take a Stack	묶음 가져오기
+u	Take applications	신청 받기
+u	Take back my application	내 신청 취소
 u	Taken	받음
 u	Takes the target out of the group.	대상을 파티에서 내보냅니다.
 u	Takes up this weapon set, on a server that keeps weapon sets, as clicking it on the Utility Bars does. No key until you give it one.	무기 세트를 저장하는 서버에서, 보조 바에서 클릭한 것처럼 이 무기 세트를 듭니다. 키는 직접 지정해야 합니다.
@@ -2917,6 +2949,7 @@ u	The game has no key for this: its button only.	게임에 이 기능의 키가 
 u	The game's Assist Target: whom the target is targeting, as the server answers.	게임의 대상 지원 기능입니다. 서버의 응답에 따라 대상이 노리는 상대를 대상으로 잡습니다.
 u	The game's folder is read-only	게임 폴더가 읽기 전용입니다
 u	The game's size is {}	게임의 크기는 {}
+u	The guild list	길드 찾기
 u	The move into {} failed ({}). You were logged out where the server has you: log in again.	{} 이동에 실패했습니다 ({}). 서버에 기록된 위치에서 로그아웃되었습니다. 다시 로그인하세요.
 u	The orbiting camera's.	회전 카메라용입니다.
 u	The orbiting camera's. On the map: |x.	회전 카메라용입니다. 지도에서: |x.
@@ -2967,6 +3000,7 @@ u	Tilts the camera, or brings the orbit in.	카메라를 기울이거나 가까�
 u	Tilts the camera, or takes the orbit out.	카메라를 기울이거나 멀리 뺍니다.
 u	Tip	팁
 u	To name a chat tab: /tabname 1 Loot (tabs 1 to 3, eight characters at most).	채팅 탭 이름 짓기: /tabname 1 Loot (탭 1~3, 최대 여덟 글자).
+u	To name a chat tab: /tabname 1 Loot (tabs 1 to 4, eight characters at most).	채팅 탭 이름 짓기: /tabname 1 Loot (탭 1~4, 최대 여덟 글자).
 u	To sort the results page, use |7 and |8 to switch between different columns of results. This will sort those columns as well.	결과 페이지를 정렬하려면 |7 및 |8 버튼으로 결과의 열을 바꾸세요. 고른 열을 기준으로 정렬됩니다.
 u	To {}	{} 방면
 u	Too big for a code	코드로 만들기엔 너무 큼
@@ -3103,6 +3137,7 @@ u	Yes, Hardcore and [OG]	예, 하드코어 및 [OG]
 u	Yes, create a Hardcore character	예, 하드코어 캐릭터를 만듭니다
 u	Yes, create an [OG] character	예, [OG] 캐릭터를 만듭니다
 u	You	나
+u	You are in {}	내 길드: {}
 u	You are not a group leader.	파티장이 아닙니다.
 u	You are not in a group.	파티에 속해 있지 않습니다.
 u	You can only bid the buy-it-now price if you bid on all %d items in the stack.	묶음의 아이템 %d개 모두에 입찰할 때만 즉시 구매가로 입찰할 수 있습니다.
@@ -3143,6 +3178,8 @@ u	Your raid is in combat: its loot rules cannot change.	공격대가 전투 중�
 u	Your raid's other groups	공격대의 다른 파티
 u	Your target is not in your raid.	대상이 공격대에 속해 있지 않습니다.
 u	Zoom	확대
+u	[Close LFG]	[LFG 닫기]
+u	[Close]	[닫기]
 u	[Detach tab]	[탭 분리]
 u	\n\nAttached: {}. It came back to you: take it before you delete this mail.	\n\n첨부: {}. 되돌아온 것입니다. 이 우편을 지우기 전에 가져가세요.
 u	\n\nAttached: {}. Take it from the options; deleting this mail sends it back.	\n\n첨부: {}. 우편 메뉴에서 가져가세요. 이 우편을 지우면 보낸 사람에게 돌아갑니다.
@@ -3191,11 +3228,13 @@ u	none while this window is not in front	이 창이 앞에 없는 동안 없음
 u	none while this window is not in front (Capture Controller)	이 창이 앞에 없는 동안 없음 (컨트롤러 독점)
 u	none while window {} (Window) is in front	창 {} (창) 앞에 있는 동안 없음
 u	not an EQOA disc image: {}	EQOA 디스크 이미지가 아닙니다: {}
+u	not on	접속 안 함
 u	nothing on utility slot u{}	보조 슬롯 u{}: 비어 있음
 u	nothing to change	변경할 것 없음
 u	off	꺼짐
 u	off its timer in a fight, at your target	전투 중 재사용 시간이 끝나면 대상에게
 u	on	켜짐
+u	on now	접속 중
 u	one command per line	한 줄에 명령 하나
 u	pet	펫
 u	potion	물약
@@ -3222,6 +3261,7 @@ u	the silver knight's long blue cape	은빛 기사의 긴 파란 망토
 u	there is no HUD and no start menu	HUD와 시작 메뉴가 없습니다
 u	too large	너무 큼
 u	uncommon	드묾
+u	use /L or /l to type here	/L 또는 /l로 여기에 쓰세요
 u	when its effect is gone from you	나에게서 효과가 사라졌을 때
 u	when its effect is gone from your pet	펫에게서 효과가 사라졌을 때
 u	when ready until the stack is full	준비될 때마다, 묶음이 가득 찰 때까지
@@ -3238,6 +3278,7 @@ u	{}  ({} spells)	{}  (주문 {}개)
 u	{}  [Dock]	{}  [도킹]
 u	{} (Defensive)	{} (방어적)
 u	{} (Offensive)	{} (공격적)
+u	{} (applied)	{} (신청함)
 u	{} (hold)	{} (길게)
 u	{} (in a window)	{} (창에서)
 u	{} (merc)	{} (용병)
@@ -3289,6 +3330,7 @@ u	{}'s gear (click an item to see it):	{}님의 장비 (아이템을 클릭하�
 u	{}'s textures	{}의 텍스처
 u	{}, a community marker	{}, 공용 표시
 u	{}, level {}	{}, 레벨 {}
+u	{}, level {} {} {}: {}.	{}, 레벨 {} {} {}: {}.
 u	{}, levels {}-{}	{}, 레벨 {}-{}
 u	{}: click a slot to put it there; right-click away from the bars to take it off, or Escape to put it back.	{}: 넣을 슬롯을 클릭하세요. 바 밖을 오른쪽 클릭하면 빼고, Escape를 누르면 되돌립니다.
 u	{}: could not be read	{}: 읽을 수 없음

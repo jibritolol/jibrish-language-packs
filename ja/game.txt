@@ -86232,6 +86232,7 @@ u	Coachman Opelim	御者Opelim
 u	Coachman Quicksteed	御者Quicksteed
 u	Coachman Rizkar	御者Rizkar
 u	Coachman Ronks	御者Ronks
+u	Coachman Saca	御者Saca
 u	Coachman Skeel	御者Skeel
 u	Coachman Thirtreel	御者Thirtreel
 u	Coachman Ungar	御者Ungar

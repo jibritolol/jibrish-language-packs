@@ -1514,6 +1514,7 @@ u	%s declined your duel invitation.	%s odrzuca twoje zaproszenie do pojedynku.
 u	%s is in a duel.	%s toczy pojedynek.
 u	(choose one)	(wybierz)
 u	(more not shown)	(reszty nie pokazano)
+u	(no message)	(brak wiadomości)
 u	(type it)	(wpisz)
 u	+ - or wheel Zoom	+ - lub kółko Zoom
 u	+{} above	+{} wyżej
@@ -1586,6 +1587,7 @@ u	ARCANE RESIST	ODP. TAJEMNA
 u	Abandon	Porzuć
 u	Abandon this corpse's loot? Anyone may then loot anything on it, and you are no longer its master looter.	Porzucić łup z tych zwłok? Każdy będzie mógł wziąć wszystko, a ty przestaniesz rozdzielać łup.
 u	Ability Bars	Paski zdolności
+u	Accept	Przyjmij
 u	Accessibility	Ułatwienia dostępu
 u	Account full ({} sets)	Konto pełne (zestawy: {})
 u	Acquire now for %d Tunar	Nabądź teraz za %d tunar
@@ -1623,7 +1625,12 @@ u	Another server	Inny serwer
 u	Another trigger: any one of them runs the macro (PCSX2's Shift+click).	Kolejny wyzwalacz: dowolny z nich uruchamia makro (Shift+klik w PCSX2).
 u	Answers	Odpowiedzi
 u	Any Tab	Każda karta
+u	Applicants	Podania
+u	Applicants ({})	Podania ({})
+u	Applicants to {}: {}	Podania do {}: {}
+u	Applied	Podanie
 u	Apply	Zastosuj
+u	Apply to join	Poproś o przyjęcie
 u	Apr	Kwi
 u	Aqua	Akwamaryn
 u	Are you interested in some of the great items I have for sale?	Może zainteresują cię świetne przedmioty, które mam na sprzedaż?
@@ -1797,11 +1804,13 @@ u	Characters: {}	Postacie: {}
 u	Chat	Czat
 u	Chat Always Shown	Czat zawsze widoczny
 u	Chat Fade Delay	Zanikanie czatu po
+u	Chat Mode: LFG.	Tryb czatu: LFG.
 u	Chat Opacity	Krycie czatu
 u	Chat Rows	Wiersze czatu
 u	Chat Tab 1	Karta czatu 1
 u	Chat Tab 2	Karta czatu 2
 u	Chat Tab 3	Karta czatu 3
+u	Chat Tab 4	Karta czatu 4
 u	Chat Tabs	Karty czatu
 u	Chat Text Size	Rozmiar tekstu czatu
 u	Chat Width	Szerokość czatu
@@ -1829,6 +1838,7 @@ u	Cleric	Kleryk
 u	Click or Q Waypoint	Klik lub Q Punkt
 u	Close	Zamknij
 u	Close the list	Zamknij listę
+u	Closed	Zamknięty
 u	Coach	Powóz
 u	Coach Talk on Arrival	Woźnica mówi po dotarciu
 u	Coach: {}	Powóz: {}
@@ -1922,6 +1932,7 @@ u	Death	Śmierć
 u	Death is final. Cannot be undone.	Śmierć jest ostateczna. Nie można cofnąć.
 u	Debuff Icons	Ikony debuffów
 u	Dec	Gru
+u	Decline	Odrzuć
 u	Default	Domyślne
 u	Defaults	Domyślne
 u	Defensive	Obronny
@@ -2105,6 +2116,9 @@ u	Group: {}	Grupa: {}
 u	Guild	Gildia
 u	Guild (optional)	Gildia (opcjonalnie)
 u	Guild (tab)	Gildia (karta)
+u	Guild List	Spis gildii
+u	Guilds	Gildie
+u	Guilds taking applications: {}	Otwarte gildie: {}
 u	HD Map	Mapa HD
 u	HDR Lighting	Oświetlenie HDR
 u	HDR, water and material detail	HDR, woda i detale materiałów
@@ -2244,12 +2258,14 @@ u	L Camp level	L Poziom obozu
 u	L or 	L lub 
 u	L stick {}	L gałka {}
 u	L2's menus on every character of the account	Menu L2 dla wszystkich postaci konta
+u	LFG is closed. Type /l on to open it.	LFG jest zamknięty. Wpisz /l on, aby go otworzyć.
 u	LFG, any zone	LFG, każda strefa
 u	LIGHTNING RESIST	ODP. NA BŁYSK.
 u	Language	Język
 u	Last Fight	Ostatnia walka
 u	Later	Później
 u	Layout {}	Układ {}
+u	Leader	Przywódca
 u	Leave Group	Opuść grupę
 u	Leave Raid	Opuść rajd
 u	Leave the menu and drag the pieces; the minimap's corner resizes it	Wyjdź z menu i przeciągaj elementy; róg minimapy zmienia jej rozmiar
@@ -2345,6 +2361,7 @@ u	Melton Evacuation	Ewakuacja: Melton
 u	Melton Gate	Brama: Melton
 u	Melton Portal	Portal: Melton
 u	Melton, in Druid's Watch	Melton, w Druid's Watch
+u	Members	Skład
 u	Menu Arrow	Strzałka menu
 u	Merc	Najemnik
 u	Merc Damage	Obr. najemnika
@@ -2374,6 +2391,7 @@ u	Modifies Statistics	Zmienia statystyki
 u	Mon	Pn
 u	Monk	Mnich
 u	Moon	Księżyc
+u	More	Więcej
 u	More...	Więcej...
 u	Mouse	Mysz
 u	Mouse {}	Mysz {}
@@ -2444,12 +2462,14 @@ u	No faction is tracked.	Nie śledzisz żadnej frakcji.
 u	No fight yet	Brak walki
 u	No fights yet	Brak walk
 u	No folder here	Tu nie ma folderu
+u	No guild is taking applications yet.	Żadna gildia nie przyjmuje jeszcze podań.
 u	No loot is known for it.	Nie znamy żadnych jego łupów.
 u	No macro gems. {}	Brak klejnotów makr. {}
 u	No macro is running.	Żadne makro nie działa.
 u	No one	Nikt
 u	No one has sent you a tell to reply to.	Nikt nie wysłał ci szeptu, na który można odpowiedzieć.
 u	No one here matches.	Nikt nie pasuje.
+u	No one is asking to join.	Nikt nie prosi o przyjęcie.
 u	No one is here yet. Be the first: register at the board.	Nikogo tu jeszcze nie ma. Zacznij: zapisz się na tablicy.
 u	No output now	Brak wyjścia
 u	No server is set. Select Network Setup to enter the address of the server to play on.	Nie ustawiono serwera. Wybierz Ustawienia sieci i podaj adres serwera, na którym chcesz grać.
@@ -2527,6 +2547,9 @@ u	Orders	Rozkazy
 u	Other:	Inne:
 u	Others' Mercs	Cudzy najemnicy
 u	Others' lights stay on	Światła innych zostają
+u	Our guild takes no applications.	Nasza gildia nie przyjmuje podań.
+u	Our message: (none). |sSet one.	Nasza wiadomość: (brak). |sNapisz.
+u	Our message: {}	Nasza wiadomość: {}
 u	Out of view	Poza widokiem
 u	Overall	Łącznie
 u	Overhead Quest Marks	Znaki zadań nad głową
@@ -2657,6 +2680,7 @@ u	R stick {}	P gałka {}
 u	R2 Changes Channel	R2 zmienia kanał
 u	REASON UNKNOWN	PRZYCZYNA NIEZNANA
 u	RIME MARK	PIĘTNO SZRONU
+u	Race	Rasa
 u	Raid	Rajd
 u	Raid ({})	Rajd ({})
 u	Raid ({}) Groups {}-{}	Rajd ({}) grupy {}-{}
@@ -2679,7 +2703,9 @@ u	Ray Tracing	Ray tracing
 u	Ray Tracing turned on: a device that traces rays is made in this one's place	Włączono śledzenie promieni: zamiast tego urządzenia powstaje śledzące promienie
 u	Ray Tracing turned on: this API's device cannot trace, Vulkan's can: the device is made again on Vulkan	Włączono śledzenie promieni: urządzenie tego API nie śledzi, a Vulkan tak: urządzenie powstaje od nowa na Vulkan
 u	Read the board again	Odczytaj tablicę ponownie
+u	Read the list again	Odśwież listę
 u	Reading the board...	Czytanie tablicy...
+u	Reading the list...	Wczytywanie listy...
 u	Reading {}	Czytanie: {}
 u	Reads	Odczyt
 u	Ready: used after a restart	Gotowe: po restarcie
@@ -2767,6 +2793,7 @@ u	Sep	Wrz
 u	Server	Serwer
 u	Set Focus	Ustaw fokus
 u	Set Quantity	Ustaw ilość
+u	Set our message	Napisz naszą wiadomość
 u	Sets	Zestawy
 u	Settings	Ustawienia
 u	Settings can't be read	Nie można odczytać
@@ -2864,6 +2891,7 @@ u	Stacked Spell Bars	Nałożone paski czarów
 u	Start Menu	Menu start
 u	Start menu	Menu start
 u	Starting the update ({})	Uruchamianie aktualizacji ({})
+u	Stat Maximums	Maksima statystyk
 u	Stat Window	Okno statystyk
 u	Stat {}	Cecha {}
 u	State	Stan
@@ -2879,6 +2907,7 @@ u	Stonebrunt Portal	Portal: Stonebrunt
 u	Stonewatcher's Portal	Portal: Stonewatcher
 u	Stop Ignoring	Nie ignoruj
 u	Stop Tracking	Nie śledź
+u	Stop taking applications	Nie przyjmuj podań
 u	Strafe	Krok w bok
 u	Strafe Speed	Tempo kroku w bok
 u	Suggest	Zaproponuj
@@ -2896,6 +2925,8 @@ u	Take	Weź
 u	Take Back	Odbierz
 u	Take One	Weź jeden
 u	Take a Stack	Weź stos
+u	Take applications	Przyjmuj podania
+u	Take back my application	Wycofaj moje podanie
 u	Taken	Przyjęte
 u	Takes the target out of the group.	Usuwa cel z grupy.
 u	Takes up this weapon set, on a server that keeps weapon sets, as clicking it on the Utility Bars does. No key until you give it one.	Bierze ten zestaw broni, na serwerze z zestawami broni, jak kliknięcie go na paskach narzędzi. Bez klawisza, dopóki go nie przypiszesz.
@@ -2971,6 +3002,7 @@ u	The game has no key for this: its button only.	Gra nie ma na to klawisza: tylk
 u	The game's Assist Target: whom the target is targeting, as the server answers.	Assist Target z gry: kogo obiera za cel twój cel, według odpowiedzi serwera.
 u	The game's folder is read-only	Folder gry jest tylko do odczytu
 u	The game's size is {}	Rozmiar gry to {}
+u	The guild list	Spis gildii
 u	The move into {} failed ({}). You were logged out where the server has you: log in again.	Przejście do {} się nie udało ({}). Wylogowano cię tam, gdzie widzi cię serwer: zaloguj się ponownie.
 u	The orbiting camera's.	Dla kamery orbitującej.
 u	The orbiting camera's. On the map: |x.	Dla kamery orbitującej. Na mapie: |x.
@@ -3022,6 +3054,7 @@ u	Tilts the camera, or brings the orbit in.	Pochyla kamerę lub przybliża orbit
 u	Tilts the camera, or takes the orbit out.	Pochyla kamerę lub oddala orbitę.
 u	Tip	Porada
 u	To name a chat tab: /tabname 1 Loot (tabs 1 to 3, eight characters at most).	Aby nazwać kartę czatu: /tabname 1 Loot (karty od 1 do 3, najwyżej osiem znaków).
+u	To name a chat tab: /tabname 1 Loot (tabs 1 to 4, eight characters at most).	Aby nazwać kartę czatu: /tabname 1 Loot (karty od 1 do 4, najwyżej osiem znaków).
 u	To sort the results page, use |7 and |8 to switch between different columns of results. This will sort those columns as well.	Aby sortować stronę wyników, klawiszami |7 i |8 przechodź między kolumnami. To także posortuje te kolumny.
 u	To {}	Do: {}
 u	Too big for a code	Za duże na kod
@@ -3163,6 +3196,7 @@ u	Yes, Hardcore and [OG]	Tak, Hardcore i [OG]
 u	Yes, create a Hardcore character	Tak, stwórz postać Hardcore
 u	Yes, create an [OG] character	Tak, stwórz postać [OG]
 u	You	Ty
+u	You are in {}	Twoja gildia: {}
 u	You are not a group leader.	Nie jesteś przywódcą grupy.
 u	You are not in a group.	Nie jesteś w grupie.
 u	You can only bid the buy-it-now price if you bid on all %d items in the stack.	Cenę Kup teraz możesz zaoferować tylko, licytując wszystkie przedmioty w stosie (%d szt.).
@@ -3203,6 +3237,8 @@ u	Your raid is in combat: its loot rules cannot change.	Twój rajd walczy: nie m
 u	Your raid's other groups	Inne grupy rajdu
 u	Your target is not in your raid.	Twój cel nie należy do rajdu.
 u	Zentar's Keep Portal	Portal: Zentar's Keep
+u	[Close LFG]	[Zamknij LFG]
+u	[Close]	[Zamknij]
 u	[Detach tab]	[Odłącz kartę]
 u	\n\nAttached: {}. It came back to you: take it before you delete this mail.	\n\nZałącznik: {}. Wrócił do ciebie: weź go, zanim usuniesz ten list.
 u	\n\nAttached: {}. Take it from the options; deleting this mail sends it back.	\n\nZałącznik: {}. Weź go z opcji; usunięcie listu odeśle go z powrotem.
@@ -3275,11 +3311,13 @@ u	none while this window is not in front	żaden, gdy to okno nie jest na wierzch
 u	none while this window is not in front (Capture Controller)	żaden, gdy to okno nie jest na wierzchu (Przejęcie kontrolera)
 u	none while window {} (Window) is in front	żaden, gdy okno {} (Okno) jest na wierzchu
 u	not an EQOA disc image: {}	to nie obraz płyty EQOA: {}
+u	not on	offline
 u	nothing on utility slot u{}	nic w miejscu narzędzi u{}
 u	nothing to change	nic do zmiany
 u	off	wył.
 u	off its timer in a fight, at your target	po odnowieniu w walce, na twój cel
 u	on	wł.
+u	on now	online
 u	on, NOT made	wł., NIE utworzone
 u	on, NOT traced: Ray Tracing off or this device cannot	wł., NIE śledzone: śledzenie promieni wył. lub urządzenie nie potrafi
 u	on, NOT traced: needs Ray Tracing and Improved Water	wł., NIE śledzone: wymaga śledzenia promieni i Lepszej wody
@@ -3334,6 +3372,7 @@ u	there is no HUD and no start menu	brak HUD i menu start
 u	too far away	za daleko
 u	too large	za duży
 u	uncommon	niepospolity
+u	use /L or /l to type here	pisz tu przez /L lub /l
 u	water refused by the browser's WebGL2: {}	woda odrzucona przez WebGL2 przeglądarki: {}
 u	web page, {}	strona www, {}
 u	when its effect is gone from you	gdy jego efekt zniknie z ciebie
@@ -3360,6 +3399,7 @@ u	{}  ({} spells)	{}  (czary: {})
 u	{}  [Dock]	{}  [Dok]
 u	{} (Defensive)	{} (obronnie)
 u	{} (Offensive)	{} (ofensywnie)
+u	{} (applied)	{} (podanie złożone)
 u	{} (hold)	{} (trzymaj)
 u	{} (in a window)	{} (w oknie)
 u	{} (merc)	{} (najemnik)
@@ -3415,6 +3455,7 @@ u	{}'s own	własne: {}
 u	{}'s textures	tekstury: {}
 u	{}, a community marker	{}, znacznik społeczności
 u	{}, level {}	{}, poziom {}
+u	{}, level {} {} {}: {}.	{}, poziom {}, {} {}: {}.
 u	{}, levels {}-{}	{}, poziomy {}-{}
 u	{}: click a slot to put it there; right-click away from the bars to take it off, or Escape to put it back.	{}: kliknij miejsce, by tam umieścić; prawy klik poza paskami zdejmuje, a Escape odkłada.
 u	{}: could not be read	{}: nie udało się odczytać

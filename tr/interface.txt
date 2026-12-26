@@ -1522,6 +1522,7 @@ u	%s declined your duel invitation.	%s düello davetini reddetti.
 u	%s is in a duel.	%s düelloda.
 u	(choose one)	(birini seç)
 u	(more not shown)	(fazlası gösterilmiyor)
+u	(no message)	(mesaj yok)
 u	(type it)	(yaz)
 u	(word {})	(kelime {})
 u	+ - or wheel Zoom	+ - / tekerlek: yakınlık
@@ -1597,6 +1598,7 @@ u	ARCANE RESIST	GİZEM DİRENCİ
 u	Abandon	Vazgeç
 u	Abandon this corpse's loot? Anyone may then loot anything on it, and you are no longer its master looter.	Bu cesedin ganimetinden vazgeçilsin mi? Sonra herkes üstündeki her şeyi alabilir ve artık ganimet sorumlusu olmazsın.
 u	Ability Bars	Yetenek çubukları
+u	Accept	Kabul Et
 u	Accessibility	Erişilebilirlik
 u	Account full ({} sets)	Hesap dolu ({} set)
 u	Acquire now for %d Tunar	Şimdi edin: %d Tunar
@@ -1634,7 +1636,12 @@ u	Another server	Başka sunucu
 u	Another trigger: any one of them runs the macro (PCSX2's Shift+click).	Bir tetik daha: herhangi biri makroyu çalıştırır (PCSX2'nin Shift+tık'ı).
 u	Answers	Yanıtlar
 u	Any Tab	Her sekme
+u	Applicants	Başvuranlar
+u	Applicants ({})	Başvuranlar ({})
+u	Applicants to {}: {}	{} başvuruları: {}
+u	Applied	Başvuru
 u	Apply	Uygula
+u	Apply to join	Katılmak için başvur
 u	Apr	Nis
 u	Aqua	Akua
 u	Are you interested in some of the great items I have for sale?	Satılık harika eşyalarımdan bazıları ilgini çeker mi?
@@ -1811,11 +1818,13 @@ u	Characters: {}	Karakter: {}
 u	Chat	Sohbet
 u	Chat Always Shown	Sohbet hep açık
 u	Chat Fade Delay	Sohbet solma süresi
+u	Chat Mode: LFG.	Sohbet Modu: LFG.
 u	Chat Opacity	Sohbet opaklığı
 u	Chat Rows	Sohbet satırı
 u	Chat Tab 1	Sohbet sekme 1
 u	Chat Tab 2	Sohbet sekme 2
 u	Chat Tab 3	Sohbet sekme 3
+u	Chat Tab 4	Sohbet sekme 4
 u	Chat Tabs	Sohbet sekmesi
 u	Chat Text Size	Sohbet yazı boyutu
 u	Chat Width	Sohbet eni
@@ -1843,6 +1852,7 @@ u	Cleric	Rahip
 u	Click or Q Waypoint	Tık ya da Q: yol noktası
 u	Close	Kapat
 u	Close the list	Listeyi kapat
+u	Closed	Kapalı
 u	Coach	Araba
 u	Coach Talk on Arrival	Varışta arabacı sözü
 u	Coach: {}	Arabacı: {}
@@ -1937,6 +1947,7 @@ u	Death	Ölüm
 u	Death is final. Cannot be undone.	Ölüm kesindir. Geri alınamaz.
 u	Debuff Icons	Debuff simgeleri
 u	Dec	Ara
+u	Decline	Reddet
 u	Default	Varsayılan
 u	Defaults	Varsayılan
 u	Defensive	Savunmacı
@@ -2117,6 +2128,9 @@ u	Group: {}	Grup: {}
 u	Guild	Lonca
 u	Guild (optional)	Lonca (isteğe bağlı)
 u	Guild (tab)	Lonca
+u	Guild List	Loncalar Listesi
+u	Guilds	Loncalar
+u	Guilds taking applications: {}	Başvuru alan loncalar: {}
 u	HD Map	HD harita
 u	HDR Lighting	HDR ışık
 u	HDR, water and material detail	HDR, su ve malzeme ayrıntısı
@@ -2258,12 +2272,14 @@ u	L Camp level	L Kamp seviyesi
 u	L or 	L ya da 
 u	L stick {}	Sol çubuk {}
 u	L2's menus on every character of the account	L2 menüleri hesabın her karakterinde
+u	LFG is closed. Type /l on to open it.	LFG kapalı. Açmak için /l on yaz.
 u	LFG, any zone	LFG, her bölge
 u	LIGHTNING RESIST	YILDIRIM DİRENCİ
 u	Language	Dil
 u	Last Fight	Son dövüş
 u	Later	Sonra
 u	Layout {}	Düzen {}
+u	Leader	Lider
 u	Leave Group	Gruptan ayrıl
 u	Leave Raid	Baskından ayrıl
 u	Leave the menu and drag the pieces; the minimap's corner resizes it	Menüden çık, parçaları sürükle; mini haritanın köşesi boyutunu değiştirir
@@ -2358,6 +2374,7 @@ u	Melton Evacuation	Melton Tahliyesi
 u	Melton Gate	Melton Geçidi
 u	Melton Portal	Melton Portalı
 u	Melton, in Druid's Watch	Melton, Druid's Watch
+u	Members	Üyeler
 u	Menu Arrow	Menü oku
 u	Merc	Paralı
 u	Merc Damage	Paralı hasarı
@@ -2386,6 +2403,7 @@ u	Modifies Statistics	Statları değiştirir
 u	Mon	Pzt
 u	Monk	Keşiş
 u	Moon	Ay
+u	More	Daha fazla
 u	More...	Diğer...
 u	Mouse	Fare
 u	Mouse {}	Fare {}
@@ -2456,12 +2474,14 @@ u	No faction is tracked.	Takip edilen hizip yok.
 u	No fight yet	Henüz dövüş yok
 u	No fights yet	Henüz dövüş yok
 u	No folder here	Burada klasör yok
+u	No guild is taking applications yet.	Henüz başvuru alan lonca yok.
 u	No loot is known for it.	Bilinen ganimeti yok.
 u	No macro gems. {}	Makro taşı yok. {}
 u	No macro is running.	Çalışan makro yok.
 u	No one	Hiç kimse
 u	No one has sent you a tell to reply to.	Yanıtlayacağın bir fısıltı gelmedi.
 u	No one here matches.	Burada eşleşen kimse yok.
+u	No one is asking to join.	Katılmak isteyen yok.
 u	No one is here yet. Be the first: register at the board.	Henüz kimse yok. İlk sen ol: panoya kaydol.
 u	No output now	Şu an çıkış yok
 u	No server is set. Select Network Setup to enter the address of the server to play on.	Sunucu ayarlanmamış. Oynayacağın sunucunun adresini girmek için Ağ Ayarı'nı seç.
@@ -2516,6 +2536,7 @@ u	On the map: zoom out.	Haritada: uzaklaştır.
 u	On: a press starts the macro and the next stops it. Off: it runs while a trigger is held.	Açık: bir basış makroyu başlatır, sonraki durdurur. Kapalı: tetik basılıyken çalışır.
 u	One	Tek
 u	One macro at a time: let it finish, then wait a moment before the next.	Aynı anda tek makro: bitmesini bekle, sonrakinden önce de biraz bekle.
+u	Online	Çevrimiçi
 u	Only in the world	Yalnız oyun dünyasında
 u	Only lamps light the dark	Karanlığı yalnız lambalar aydınlatır
 u	Opacity	Saydamsızlık
@@ -2540,6 +2561,9 @@ u	Orders	Emirler
 u	Other:	Diğer:
 u	Others' Mercs	Başkasının paralısı
 u	Others' lights stay on	Diğerlerinin ışığı açık kalır
+u	Our guild takes no applications.	Loncamız başvuru almıyor.
+u	Our message: (none). |sSet one.	Mesajımız: (yok). |sBir tane yaz.
+u	Our message: {}	Mesajımız: {}
 u	Out of view	Görüş dışı
 u	Overall	Genel
 u	Overhead Quest Marks	Başüstü görev imleri
@@ -2671,6 +2695,7 @@ u	R stick {}	Sağ çubuk {}
 u	R2 Changes Channel	R2 kanal değiştirir
 u	REASON UNKNOWN	NEDEN BİLİNMİYOR
 u	RIME MARK	KIRAĞI İŞARETİ
+u	Race	Irk
 u	Raid	Baskın
 u	Raid ({})	Baskın ({})
 u	Raid ({}) Groups {}-{}	Baskın ({}) Grup {}-{}
@@ -2693,7 +2718,9 @@ u	Ray Tracing	Işın izleme
 u	Ray Tracing turned on: a device that traces rays is made in this one's place	Işın izleme açıldı: yerine ışın izleyen bir aygıt kurulur
 u	Ray Tracing turned on: this API's device cannot trace, Vulkan's can: the device is made again on Vulkan	Işın izleme açıldı: bu API'nin aygıtı izleyemez, Vulkan'ınki izler: aygıt Vulkan üzerinde yeniden kurulur
 u	Read the board again	Panoyu yeniden oku
+u	Read the list again	Listeyi yeniden oku
 u	Reading the board...	Pano okunuyor...
+u	Reading the list...	Liste okunuyor...
 u	Reading {}	{} okunuyor
 u	Reads	Okunan
 u	Ready: used after a restart	Hazır: yeniden başlatınca
@@ -2780,6 +2807,7 @@ u	Sep	Eyl
 u	Server	Sunucu
 u	Set Focus	Odak belirle
 u	Set Quantity	Miktar belirle
+u	Set our message	Mesajımızı yaz
 u	Sets	Setler
 u	Settings	Ayarlar
 u	Settings can't be read	Ayarlar okunamıyor
@@ -2876,6 +2904,7 @@ u	Stacked Spell Bars	Üst üste büyü çubuğu
 u	Start Menu	Başlat menüsü
 u	Start menu	Başlat menüsü
 u	Starting the update ({})	Güncelleme başlatılıyor ({})
+u	Stat Maximums	Özellik sınırları
 u	Stat Window	Stat penceresi
 u	State	Eyalet
 u	Station: the saved account was not kept	Station: kayıtlı hesap saklanmadı
@@ -2890,6 +2919,7 @@ u	Stonebrunt Portal	Stonebrunt Portalı
 u	Stonewatcher's Portal	Stonewatcher Portalı
 u	Stop Ignoring	Yok saymayı bırak
 u	Stop Tracking	Takibi bırak
+u	Stop taking applications	Başvuru almayı bırak
 u	Strafe	Yan adım
 u	Strafe Speed	Yan adım hızı
 u	Suggest	Öner
@@ -2909,6 +2939,8 @@ u	Take	Al
 u	Take Back	Geri al
 u	Take One	Bir tane al
 u	Take a Stack	Yığın al
+u	Take applications	Başvuru al
+u	Take back my application	Başvurumu geri çek
 u	Taken	Alınan
 u	Takes the target out of the group.	Hedefi gruptan çıkarır.
 u	Takes up this weapon set, on a server that keeps weapon sets, as clicking it on the Utility Bars does. No key until you give it one.	Silah seti tutan sunucuda, Yardımcı Çubuklarda tıklamak gibi bu silah setini kuşanır. Sen atayana dek tuşu yoktur.
@@ -2985,6 +3017,7 @@ u	The game has no key for this: its button only.	Oyunda bunun tuşu yok: yalnız
 u	The game's Assist Target: whom the target is targeting, as the server answers.	Oyunun Hedefe Destek Ol komutu: sunucunun yanıtına göre hedefin hedef aldığını seçer.
 u	The game's folder is read-only	Oyun klasörü salt okunur
 u	The game's size is {}	Oyunun boyutu {}
+u	The guild list	Loncalar listesi
 u	The move into {} failed ({}). You were logged out where the server has you: log in again.	{} bölgesine geçiş başarısız ({}). Sunucunun seni tuttuğu yerde çıkış yaptın: yeniden giriş yap.
 u	The orbiting camera's.	Yörünge kamerası için.
 u	The orbiting camera's. On the map: |x.	Yörünge kamerası için. Haritada: |x.
@@ -3036,6 +3069,7 @@ u	Tilts the camera, or brings the orbit in.	Kamerayı eğer ya da yörüngeyi ya
 u	Tilts the camera, or takes the orbit out.	Kamerayı eğer ya da yörüngeyi uzaklaştırır.
 u	Tip	İpucu
 u	To name a chat tab: /tabname 1 Loot (tabs 1 to 3, eight characters at most).	Sohbet sekmesine ad vermek için: /tabname 1 Loot (1-3 arası sekme, en fazla sekiz karakter).
+u	To name a chat tab: /tabname 1 Loot (tabs 1 to 4, eight characters at most).	Sohbet sekmesine ad vermek için: /tabname 1 Loot (1-4 arası sekme, en fazla sekiz karakter).
 u	To sort the results page, use |7 and |8 to switch between different columns of results. This will sort those columns as well.	Sonuç sayfasını sıralamak için |7 ve |8 ile sonuç sütunları arasında geçiş yap. Bu o sütunları da sıralar.
 u	To {}	Varış: {}
 u	Too big for a code	Kod için çok büyük
@@ -3177,6 +3211,7 @@ u	Yes, Hardcore and [OG]	Evet, Hardcore ve [OG]
 u	Yes, create a Hardcore character	Evet, Hardcore karakter yarat
 u	Yes, create an [OG] character	Evet, [OG] karakter yarat
 u	You	Sen
+u	You are in {}	Loncan: {}
 u	You are not a group leader.	Grup lideri değilsin.
 u	You are not in a group.	Bir grupta değilsin.
 u	You can only bid the buy-it-now price if you bid on all %d items in the stack.	Hemen al fiyatını ancak yığındaki %d eşyanın tümüne teklif verirsen teklif edebilirsin.
@@ -3218,6 +3253,8 @@ u	Your raid's other groups	Baskının diğer grupları
 u	Your target is not in your raid.	Hedefin baskınında değil.
 u	Zentar's Keep Portal	Zentar's Keep Portalı
 u	Zoom	Yakınlık
+u	[Close LFG]	[LFG'yi kapat]
+u	[Close]	[Kapat]
 u	[Detach tab]	[Sekmeyi ayır]
 u	\n\nAttached: {}. It came back to you: take it before you delete this mail.	\n\nEk: {}. Sana geri döndü: bu postayı silmeden önce al.
 u	\n\nAttached: {}. Take it from the options; deleting this mail sends it back.	\n\nEk: {}. Seçeneklerden al; bu postayı silmek onu geri gönderir.
@@ -3291,11 +3328,13 @@ u	none while this window is not in front	bu pencere önde değilken hiçbiri
 u	none while this window is not in front (Capture Controller)	bu pencere önde değilken hiçbiri (Kontrolcüyü yakala)
 u	none while window {} (Window) is in front	pencere {} (Window) öndeyken hiçbiri
 u	not an EQOA disc image: {}	EQOA disk kalıbı değil: {}
+u	not on	çevrimdışı
 u	nothing on utility slot u{}	u{} yardımcı yuvası boş
 u	nothing to change	değişecek bir şey yok
 u	off	kapalı
 u	off its timer in a fight, at your target	dövüşte süresi doldukça, hedefine
 u	on	açık
+u	on now	çevrimiçi
 u	on, NOT made	açık, KURULMADI
 u	on, NOT traced: Ray Tracing off or this device cannot	açık, İZLENMİYOR: ışın izleme kapalı ya da aygıt yapamaz
 u	on, NOT traced: needs Ray Tracing and Improved Water	açık, İZLENMİYOR: ışın izleme ve Gelişmiş su gerekir
@@ -3350,6 +3389,7 @@ u	there is no HUD and no start menu	HUD ve başlat menüsü yok
 u	too far away	çok uzakta
 u	too large	çok büyük
 u	uncommon	az bulunur
+u	use /L or /l to type here	buraya /L ya da /l ile yaz
 u	water refused by the browser's WebGL2: {}	su tarayıcının WebGL2 tarafından reddedildi: {}
 u	web page, {}	web sayfası, {}
 u	when its effect is gone from you	etkisi üzerinden kalktığında
@@ -3376,6 +3416,7 @@ u	{}  ({} spells)	{}  ({} büyü)
 u	{}  [Dock]	{}  [Yuva]
 u	{} (Defensive)	{} (Savunma)
 u	{} (Offensive)	{} (Saldırı)
+u	{} (applied)	{} (başvuruldu)
 u	{} (build {})	{} (sürüm {})
 u	{} (hold)	{} (basılı)
 u	{} (in a window)	{} (pencerede)
@@ -3432,6 +3473,7 @@ u	{}'s gear (click an item to see it):	{} adlının teçhizatı (görmek için e
 u	{}'s textures	{} dokuları
 u	{}, a community marker	{}, topluluk işareti
 u	{}, level {}	{}, seviye {}
+u	{}, level {} {} {}: {}.	{}, seviye {} {} {}: {}.
 u	{}, levels {}-{}	{}, seviye {}-{}
 u	{}: click a slot to put it there; right-click away from the bars to take it off, or Escape to put it back.	{}: koymak için bir yuvaya tıkla; çıkarmak için çubukların dışına sağ tıkla ya da geri koymak için Escape'e bas.
 u	{}: could not be read	{}: okunamadı

@@ -1592,6 +1592,7 @@ u	%s declined your duel invitation.	%sが決闘の申し込みを断りました
 u	%s is in a duel.	%sは決闘中です。
 u	(choose one)	（1つ選択）
 u	(more not shown)	（ほかは省略）
+u	(no message)	（メッセージなし）
 u	(type it)	（入力）
 u	+ - or wheel Zoom	+ -かホイール 拡大
 u	+{} above	上に+{}
@@ -1655,6 +1656,7 @@ u	ARCANE RESIST	秘術耐性
 u	Abandon	放棄
 u	Abandon this corpse's loot? Anyone may then loot anything on it, and you are no longer its master looter.	この死体の戦利品を放棄しますか？誰でも拾えるようになり、あなたはマスタールーターではなくなります。
 u	Ability Bars	アビリティバー
+u	Accept	受ける
 u	Accessibility	アクセシビリティ
 u	Account full ({} sets)	アカウントが満杯（{}セット）
 u	Acquire now for %d Tunar	今すぐ%d Tunarで購入
@@ -1688,7 +1690,12 @@ u	Another server	別のサーバー
 u	Another trigger: any one of them runs the macro (PCSX2's Shift+click).	トリガーを追加します。どれか1つでマクロが実行されます（PCSX2のShift+クリック）。
 u	Answers	返事
 u	Any Tab	全タブ
+u	Applicants	申請者
+u	Applicants ({})	申請者（{}）
+u	Applicants to {}: {}	{}への申請者：{}
+u	Applied	申請
 u	Apply	適用
+u	Apply to join	加入を申請する
 u	Apr	4月
 u	Aqua	水色
 u	Are you interested in some of the great items I have for sale?	良いアイテムを売っています。興味はありませんか？
@@ -1863,11 +1870,13 @@ u	Characters: {}	キャラクター：{}
 u	Chat	チャット
 u	Chat Always Shown	チャット常時表示
 u	Chat Fade Delay	チャット消去時間
+u	Chat Mode: LFG.	チャットモード：LFG
 u	Chat Opacity	チャット不透明度
 u	Chat Rows	チャット行数
 u	Chat Tab 1	チャットタブ1
 u	Chat Tab 2	チャットタブ2
 u	Chat Tab 3	チャットタブ3
+u	Chat Tab 4	チャットタブ4
 u	Chat Tabs	チャットタブ
 u	Chat Text Size	文字サイズ
 u	Chat Width	チャットの幅
@@ -1892,6 +1901,7 @@ u	Cleric	クレリック
 u	Click or Q Waypoint	クリックかQ 目的地
 u	Close	閉じる
 u	Close the list	一覧を閉じる
+u	Closed	閉
 u	Coach	馬車
 u	Coach Talk on Arrival	到着時に御者と話す
 u	Coach: {}	馬車：{}
@@ -1981,6 +1991,7 @@ u	Death is final. Cannot be undone.	死んだら終わりです。取り消せ�
 u	Debuff	デバフ
 u	Debuff Icons	デバフアイコン
 u	Dec	12月
+u	Decline	断る
 u	Default	標準
 u	Defaults	初期設定
 u	Defensive	防御的
@@ -2151,8 +2162,11 @@ u	Group {}	グループ{}
 u	Group: {}	グループ：{}
 u	Guild	ギルド
 u	Guild (optional)	ギルド（任意）
+u	Guild List	ギルドリスト
 u	Guild Master	ギルドマスター
 u	Guildmaster	ギルドマスター
+u	Guilds	ギルド
+u	Guilds taking applications: {}	申請を受け付けているギルド：{}
 u	HD Map	HD地図
 u	HDR Lighting	HDRライティング
 u	HDR, water and material detail	HDR、水、質感の細かさ
@@ -2290,12 +2304,14 @@ u	L Camp level	L 狩場レベル
 u	L or 	Lか 
 u	L stick {}	Lスティ{}
 u	L2's menus on every character of the account	アカウントの全キャラのL2メニュー
+u	LFG is closed. Type /l on to open it.	LFGは閉じています。/l on で開きます。
 u	LFG, any zone	LFG、全ゾーン
 u	LIGHTNING RESIST	雷耐性
 u	Language	言語
 u	Last Fight	前回の戦闘
 u	Later	後で
 u	Layout {}	配置{}
+u	Leader	リーダー
 u	Leave Group	グループを抜ける
 u	Leave Raid	レイドを抜ける
 u	Leave the menu and drag the pieces; the minimap's corner resizes it	メニューを閉じて部品をドラッグ。ミニマップは角でサイズ変更
@@ -2388,6 +2404,7 @@ u	Maybe	たぶん
 u	Medium	中
 u	Melee	近接
 u	Melton, in Druid's Watch	Melton（Druid's Watch）
+u	Members	人数
 u	Menu Arrow	メニューの矢印
 u	Merc	傭兵
 u	Merc Damage	傭兵ダメージ
@@ -2417,6 +2434,7 @@ u	Modifies Statistics	能力値を変更
 u	Mon	月
 u	Monk	モンク
 u	Moon	月
+u	More	その他
 u	More...	もっと...
 u	Mouse	マウス
 u	Mouse {}	マウス{}
@@ -2478,12 +2496,14 @@ u	No faction is tracked.	追跡中の派閥はありません。
 u	No fight yet	まだ戦闘なし
 u	No fights yet	まだ戦闘なし
 u	No folder here	ここにフォルダーなし
+u	No guild is taking applications yet.	申請を受け付けているギルドはまだありません。
 u	No loot is known for it.	戦利品は知られていません。
 u	No macro gems. {}	マクロジェムなし。{}
 u	No macro is running.	実行中のマクロはありません。
 u	No one	なし
 u	No one has sent you a tell to reply to.	返信できるテルがまだ届いていません。
 u	No one here matches.	一致する人はいません。
+u	No one is asking to join.	加入を申請している人はいません。
 u	No one is here yet. Be the first: register at the board.	まだ誰もいません。最初の一人になりましょう。掲示板で登録してください。
 u	No output now	今は出力先なし
 u	No server is set. Select Network Setup to enter the address of the server to play on.	サーバーが設定されていません。「ネットワーク設定」を選び、プレイするサーバーのアドレスを入力してください。
@@ -2534,6 +2554,7 @@ u	On the map: zoom out.	地図では縮小します。
 u	On: a press starts the macro and the next stops it. Off: it runs while a trigger is held.	オン：押すとマクロが始まり、もう一度押すと止まります。オフ：トリガーを押している間だけ実行します。
 u	One	1曲
 u	One macro at a time: let it finish, then wait a moment before the next.	マクロは一度に1つです。終わるまで待ち、少し間を置いてから次を実行してください。
+u	Online	接続
 u	Only in the world	ゲーム中のみ
 u	Only lamps light the dark	暗闇を照らすのは灯りだけ
 u	Opacity	不透明度
@@ -2560,6 +2581,9 @@ u	Orders	指示
 u	Other:	その他:
 u	Others' Mercs	他人の傭兵
 u	Others' lights stay on	他人の明かりは残ります
+u	Our guild takes no applications.	このギルドは申請を受け付けていません。
+u	Our message: (none). |sSet one.	募集メッセージ：（なし）。|s書く
+u	Our message: {}	募集メッセージ：{}
 u	Out of view	近くにいません
 u	Overall	全体
 u	Overhead Quest Marks	頭上のクエスト印
@@ -2690,6 +2714,7 @@ u	R stick {}	Rスティ{}
 u	R2 Changes Channel	R2で発言先を変更
 u	REASON UNKNOWN	理由不明
 u	RIME MARK	霜の刻印
+u	Race	種族
 u	Raid	レイド
 u	Raid ({})	レイド ({})
 u	Raid ({}) Groups {}-{}	レイド ({}) グループ{}-{}
@@ -2704,7 +2729,9 @@ u	Ranger	レンジャー
 u	Rare: {}	レア：{}
 u	Ray Tracing	レイトレーシング
 u	Read the board again	掲示板を再取得
+u	Read the list again	リストを読み直す
 u	Reading the board...	掲示板を読み込み中...
+u	Reading the list...	リストを読み込み中...
 u	Reading {}	{}を読み込み中
 u	Reads	入力元：
 u	Ready: used after a restart	完了: 再起動後に有効
@@ -2796,6 +2823,7 @@ u	Sep	9月
 u	Server	サーバー
 u	Set Focus	フォーカス設定
 u	Set Quantity	個数を設定
+u	Set our message	募集メッセージを書く
 u	Sets	セット
 u	Settings	設定
 u	Settings can't be read	設定を読み込めません
@@ -2884,6 +2912,7 @@ u	Stacked Spell Bars	呪文バーを重ねる
 u	Start Menu	スタートメニュー
 u	Start menu	スタートメニュー
 u	Starting the update ({})	更新を開始しています（{}）
+u	Stat Maximums	能力値の上限
 u	Stat Window	能力値ウィンドウ
 u	Stat {}	能力値{}
 u	State	州
@@ -2898,6 +2927,7 @@ u	Stock	在庫
 u	Stonebrunt Mountains	Stonebrunt山脈
 u	Stop Ignoring	無視をやめる
 u	Stop Tracking	追跡をやめる
+u	Stop taking applications	申請の受付をやめる
 u	Strafe	横歩き
 u	Strafe Speed	横歩きの速度
 u	Suggest	提案
@@ -2914,6 +2944,8 @@ u	Take	取る
 u	Take Back	取り戻す
 u	Take One	1つ取る
 u	Take a Stack	まとめて取る
+u	Take applications	申請を受け付ける
+u	Take back my application	申請を取り消す
 u	Taken	被弾
 u	Takes the target out of the group.	ターゲットをグループから外します。
 u	Takes up this weapon set, on a server that keeps weapon sets, as clicking it on the Utility Bars does. No key until you give it one.	武器セットを保存できるサーバーで、この武器セットに持ち替えます。ユーティリティバーでクリックするのと同じです。キーは割り当てるまでありません。
@@ -2988,6 +3020,7 @@ u	The game has no key for this: its button only.	この操作にはキーがあ�
 u	The game's Assist Target: whom the target is targeting, as the server answers.	ゲーム本来のアシスト機能です。ターゲットが狙っている相手を、サーバーの応答に従ってターゲットします。
 u	The game's folder is read-only	ゲームのフォルダーは読み取り専用
 u	The game's size is {}	ゲーム本来の大きさは{}
+u	The guild list	ギルドリスト
 u	The move into {} failed ({}). You were logged out where the server has you: log in again.	{}へ移動できませんでした（{}）。サーバー上の位置でログアウトしました。もう一度ログインしてください。
 u	The orbiting camera's.	周回カメラの操作です。
 u	The orbiting camera's. On the map: |x.	周回カメラの操作です。地図では|xです。
@@ -3038,6 +3071,7 @@ u	Tilts the camera, or takes the orbit out.	カメラを傾けるか、遠ざけ
 u	Tip	コツ
 u	Title	題名
 u	To name a chat tab: /tabname 1 Loot (tabs 1 to 3, eight characters at most).	チャットタブに名前を付けるには：/tabname 1 Loot（タブ1から3、8文字まで）。
+u	To name a chat tab: /tabname 1 Loot (tabs 1 to 4, eight characters at most).	チャットタブに名前を付けるには：/tabname 1 Loot（タブ1から4、8文字まで）。
 u	To sort the results page, use |7 and |8 to switch between different columns of results. This will sort those columns as well.	結果のページを並べ替えるには、|7と|8で列を切り替えてください。その列で並べ替えられます。
 u	To {}	{}行き
 u	Too big for a code	コードには大きすぎます
@@ -3179,6 +3213,7 @@ u	Yes, Hardcore and [OG]	はい、ハードコアで[OG]にします
 u	Yes, create a Hardcore character	はい、ハードコアキャラクターを作成します
 u	Yes, create an [OG] character	はい、[OG]キャラクターを作成します
 u	You	あなた
+u	You are in {}	{}に所属しています
 u	You are not a group leader.	あなたはグループリーダーではありません。
 u	You are not in a group.	グループに入っていません。
 u	You can only bid the buy-it-now price if you bid on all %d items in the stack.	即決価格で入札できるのは、まとめ売りの%d個すべてに入札するときだけです。
@@ -3220,6 +3255,8 @@ u	Your raid's other groups	レイドの他グループ
 u	Your target is not in your raid.	ターゲットはあなたのレイドにいません。
 u	Zentar's Keep	Zentarの砦
 u	Zoom	拡大
+u	[Close LFG]	[LFGを閉じる]
+u	[Close]	[閉じる]
 u	[Detach tab]	[タブを切り離す]
 u	\n\nAttached: {}. It came back to you: take it before you delete this mail.	\n\n添付：{}。返送されました。このメールを削除する前に受け取ってください。
 u	\n\nAttached: {}. Take it from the options; deleting this mail sends it back.	\n\n添付：{}。オプションから受け取れます。このメールを削除すると返送されます。
@@ -3256,11 +3293,13 @@ u	no spell on gem {}	ジェム{}に呪文がありません
 u	no spell on gem {}{}	ジェム{}{}に呪文がありません
 u	no weapon set w{}	武器セットw{}がありません
 u	not an EQOA disc image: {}	EQOAのディスクイメージではありません：{}
+u	not on	未接続
 u	nothing on utility slot u{}	ユーティリティスロットu{}に何もありません
 u	nothing to change	変更なし
 u	off	オフ
 u	off its timer in a fight, at your target	戦闘中に再使用可能になるたび、ターゲットに
 u	on	オン
+u	on now	接続中
 u	one command per line	1行に1コマンドです
 u	pet	ペット
 u	potion	ポーション
@@ -3281,6 +3320,7 @@ u	the settings' textures	設定用フォルダーのテクスチャ
 u	the silver knight's long blue cape	銀騎士の長い青のケープ
 u	there is no HUD and no start menu	HUDもスタートメニューもありません
 u	uncommon	ときどき
+u	use /L or /l to type here	/L か /l でここに書けます
 u	when its effect is gone from you	自分の効果が切れたとき
 u	when its effect is gone from your pet	ペットの効果が切れたとき
 u	when ready until the stack is full	重ねがけが最大になるまで、使えるたびに
@@ -3296,6 +3336,7 @@ u	{}  [Dock]	{}  [ドッキング]
 u	{} "/lfg {}".	{} 「/lfg {}」。
 u	{} (Defensive)	{}（防御的）
 u	{} (Offensive)	{}（攻撃的）
+u	{} (applied)	{}（申請済み）
 u	{} (hold)	{}（長押し）
 u	{} (in a window)	{}（ウィンドウ内）
 u	{} (merc)	{}（傭兵）
@@ -3346,6 +3387,7 @@ u	{}'s gear (click an item to see it):	{}の装備（アイテムをクリック
 u	{}'s textures	{}のテクスチャ
 u	{}, a community marker	{}、コミュニティマーカー
 u	{}, level {}	{}、レベル{}
+u	{}, level {} {} {}: {}.	{}、レベル{} {} {}：{}。
 u	{}, levels {}-{}	{}、レベル{}-{}
 u	{}: click a slot to put it there; right-click away from the bars to take it off, or Escape to put it back.	{}：置きたいスロットをクリックしてください。バーの外で右クリックすると外し、Escapeで元に戻します。
 u	{}: could not be read	{}：読み込めませんでした

@@ -1494,6 +1494,7 @@ u	%s declined your duel invitation.	%s a refusé ton invitation en duel.
 u	%s is in a duel.	%s est en duel.
 u	(choose one)	(choisis-en un)
 u	(more not shown)	(d'autres non affichés)
+u	(no message)	(aucun message)
 u	(type it)	(tape-le)
 u	(word {})	(mot {})
 u	+ - or wheel Zoom	+ - ou molette Zoom
@@ -1555,6 +1556,7 @@ u	ARCANE RESIST	RÉSIST. ARCANE
 u	Abandon	Abandonner
 u	Abandon this corpse's loot? Anyone may then loot anything on it, and you are no longer its master looter.	Abandonner le butin de ce cadavre ? N'importe qui pourra alors y prendre ce qu'il veut, et tu n'en seras plus le maître du butin.
 u	Ability Bars	Barres capacités
+u	Accept	Accepter
 u	Accessibility	Accessibilité
 u	Account full ({} sets)	Compte plein ({} jeux)
 u	Acquire now for %d Tunar	Acheter tout de suite pour %d tunars
@@ -1588,7 +1590,12 @@ u	Another server	Autre serveur
 u	Another trigger: any one of them runs the macro (PCSX2's Shift+click).	Un autre déclencheur : n'importe lequel lance la macro (Shift+clic dans PCSX2).
 u	Answers	Réponses
 u	Any Tab	Tout onglet
+u	Applicants	Demandes
+u	Applicants ({})	Demandes ({})
+u	Applicants to {}: {}	Demandes pour {} : {}
+u	Applied	Demande
 u	Apply	Appliquer
+u	Apply to join	Demander à entrer
 u	Apr	Avr
 u	Are you interested in some of the great items I have for sale?	Es-tu intéressé par les superbes objets que j'ai à vendre ?
 u	Are you ready?	Es-tu prêt ?
@@ -1751,11 +1758,13 @@ u	Characters show in water	Visibles dans l'eau
 u	Characters: {}	Personnages : {}
 u	Chat Always Shown	Chat toujours visible
 u	Chat Fade Delay	Délai fondu chat
+u	Chat Mode: LFG.	Mode de chat : LFG.
 u	Chat Opacity	Opacité chat
 u	Chat Rows	Lignes chat
 u	Chat Tab 1	Onglet chat 1
 u	Chat Tab 2	Onglet chat 2
 u	Chat Tab 3	Onglet chat 3
+u	Chat Tab 4	Onglet chat 4
 u	Chat Tabs	Onglets chat
 u	Chat Text Size	Taille texte chat
 u	Chat Width	Largeur chat
@@ -1780,6 +1789,7 @@ u	Cleric	Clerc
 u	Click or Q Waypoint	Clic ou Q Repère
 u	Close	Fermer
 u	Close the list	Fermer la liste
+u	Closed	Fermé
 u	Coach	Coche
 u	Coach Talk on Arrival	Paroles du cocher
 u	Coach: {}	Coche : {}
@@ -1861,6 +1871,7 @@ u	Death	Mort
 u	Death is final. Cannot be undone.	La mort est définitive. Irréversible.
 u	Debuff Icons	Icônes debuffs
 u	Dec	Déc
+u	Decline	Refuser
 u	Default	Par défaut
 u	Defaults	Par défaut
 u	Defensive	Défensif
@@ -2020,6 +2031,9 @@ u	Group: {}	Groupe : {}
 u	Guild	Guilde
 u	Guild (optional)	Guilde (facultatif)
 u	Guild (tab)	Guilde
+u	Guild List	Liste des guildes
+u	Guilds	Guildes
+u	Guilds taking applications: {}	Guildes ouvertes : {}
 u	HD Map	Carte HD
 u	HDR Lighting	Éclairage HDR
 u	HDR, water and material detail	HDR, eau et détail des matériaux
@@ -2147,12 +2161,14 @@ u	L Camp level	L Niveau de camp
 u	L or 	L ou 
 u	L stick {}	Stick G{}
 u	L2's menus on every character of the account	Les menus de L2 sur tous les personnages du compte
+u	LFG is closed. Type /l on to open it.	LFG est fermé. Tape /l on pour l'ouvrir.
 u	LFG, any zone	LFG, toute zone
 u	LIGHTNING RESIST	RÉSIST. FOUDRE
 u	Language	Langue
 u	Last Fight	Dernier combat
 u	Later	Plus tard
 u	Layout {}	Disposition {}
+u	Leader	Chef
 u	Leave Group	Quitter groupe
 u	Leave Raid	Quitter le raid
 u	Leave the menu and drag the pieces; the minimap's corner resizes it	Quitte le menu et glisse les éléments ; le coin de la mini-carte la redimensionne
@@ -2243,6 +2259,7 @@ u	Maybe	Peut-être
 u	Medium	Moyen
 u	Melee	Mêlée
 u	Melton, in Druid's Watch	Melton, à Druid's Watch
+u	Members	Membres
 u	Menu Arrow	Flèche de menu
 u	Merc Damage	Dégâts merc
 u	Merc Heals	Soins merc
@@ -2267,6 +2284,7 @@ u	Modifies Statistics	Modifie les statistiques
 u	Mon	Lun
 u	Monk	Moine
 u	Moon	Lune
+u	More	Plus
 u	More...	Plus...
 u	Mouse	Souris
 u	Mouse {}	Souris {}
@@ -2328,12 +2346,14 @@ u	No faction is tracked.	Aucune faction n'est suivie.
 u	No fight yet	Aucun combat
 u	No fights yet	Aucun combat
 u	No folder here	Aucun dossier ici
+u	No guild is taking applications yet.	Aucune guilde n'accepte encore de demandes.
 u	No loot is known for it.	Aucun butin connu pour elle.
 u	No macro gems. {}	Aucune gemme macro. {}
 u	No macro is running.	Aucune macro en cours.
 u	No one	Personne
 u	No one has sent you a tell to reply to.	Personne ne t'a envoyé de MP auquel répondre.
 u	No one here matches.	Personne ici ne correspond.
+u	No one is asking to join.	Personne ne demande à entrer.
 u	No one is here yet. Be the first: register at the board.	Personne ici pour l'instant. Sois le premier : inscris-toi au tableau.
 u	No output now	Aucune sortie
 u	No server is set. Select Network Setup to enter the address of the server to play on.	Aucun serveur n'est défini. Choisis Config. réseau pour entrer l'adresse du serveur où jouer.
@@ -2378,6 +2398,7 @@ u	On the map: zoom out.	Sur la carte : dézoomer.
 u	On: a press starts the macro and the next stops it. Off: it runs while a trigger is held.	Oui : un appui lance la macro et le suivant l'arrête. Non : elle tourne tant qu'un déclencheur est maintenu.
 u	One	Une
 u	One macro at a time: let it finish, then wait a moment before the next.	Une macro à la fois : laisse-la finir, puis attends un instant avant la suivante.
+u	Online	En jeu
 u	Only in the world	Seulement en jeu
 u	Only lamps light the dark	Seules les lampes éclairent
 u	Opacity	Opacité
@@ -2399,6 +2420,9 @@ u	Orders	Ordres
 u	Other:	Autre :
 u	Others' Mercs	Mercs des autres
 u	Others' lights stay on	Celles des autres restent
+u	Our guild takes no applications.	Notre guilde n'accepte pas de demandes.
+u	Our message: (none). |sSet one.	Notre message : (aucun). |sÉcris-en un.
+u	Our message: {}	Notre message : {}
 u	Out of view	Hors de vue
 u	Overall	Total
 u	Overhead Quest Marks	Quêtes sur les têtes
@@ -2537,7 +2561,9 @@ u	Ranger	Rôdeur
 u	Rare: {}	Rare : {}
 u	Ray Tracing	Ray tracing
 u	Read the board again	Relire le tableau
+u	Read the list again	Relire la liste
 u	Reading the board...	Lecture du tableau...
+u	Reading the list...	Lecture de la liste...
 u	Reading {}	Lecture de {}
 u	Ready: used after a restart	Prêt : actif au redémarrage
 u	Rebuild	Refaire
@@ -2621,6 +2647,7 @@ u	Sep	Sept
 u	Server	Serveur
 u	Set Focus	Définir focus
 u	Set Quantity	Régler quantité
+u	Set our message	Écrire notre message
 u	Settings	Réglages
 u	Settings can't be read	Réglages illisibles
 u	Settings…	Réglages…
@@ -2706,6 +2733,7 @@ u	Stacked Spell Bars	Barres de sorts empilées
 u	Start Menu	Menu Start
 u	Start menu	Menu Start
 u	Starting the update ({})	Lancement de la mise à jour ({})
+u	Stat Maximums	Maximums de stats
 u	Stat Window	Fenêtre de stats
 u	State	État
 u	Status	État
@@ -2715,6 +2743,7 @@ u	Sticks drawn at {}% here	Sticks affichés à {}% ici
 u	Sticks, drag, pinch: pan and zoom	Sticks, glisser, pincer : défiler et zoomer
 u	Stop Ignoring	Ne plus ignorer
 u	Stop Tracking	Ne plus suivre
+u	Stop taking applications	Ne plus accepter de demandes
 u	Strafe	Pas de côté
 u	Strafe Speed	Vit. pas de côté
 u	Suggest	Suggérer
@@ -2733,6 +2762,8 @@ u	Take	Prendre
 u	Take Back	Reprendre
 u	Take One	En prendre un
 u	Take a Stack	Prendre une pile
+u	Take applications	Accepter les demandes
+u	Take back my application	Retirer ma demande
 u	Taken	Subis
 u	Takes the target out of the group.	Retire la cible du groupe.
 u	Takes up this weapon set, on a server that keeps weapon sets, as clicking it on the Utility Bars does. No key until you give it one.	Prend ce set d'armes, sur un serveur qui garde des sets d'armes, comme un clic sur les Barres utilitaires. Aucune touche tant que tu ne lui en donnes pas.
@@ -2808,6 +2839,7 @@ u	The game has no key for this: its button only.	Le jeu n'a pas de touche pour �
 u	The game's Assist Target: whom the target is targeting, as the server answers.	Assister cible, comme dans le jeu : celui que ta cible a pour cible, selon la réponse du serveur.
 u	The game's folder is read-only	Le dossier du jeu est en lecture seule
 u	The game's size is {}	La taille du jeu est {}
+u	The guild list	La liste des guildes
 u	The move into {} failed ({}). You were logged out where the server has you: log in again.	Le passage vers {} a échoué ({}). Tu as été déconnecté là où le serveur te situe : reconnecte-toi.
 u	The orbiting camera's.	Celle de la caméra en orbite.
 u	The orbiting camera's. On the map: |x.	Celle de la caméra en orbite. Sur la carte : |x.
@@ -2857,6 +2889,7 @@ u	Tilts the camera, or brings the orbit in.	Incline la caméra, ou rapproche l'o
 u	Tilts the camera, or takes the orbit out.	Incline la caméra, ou éloigne l'orbite.
 u	Tip	Astuce
 u	To name a chat tab: /tabname 1 Loot (tabs 1 to 3, eight characters at most).	Pour nommer un onglet de chat : /tabname 1 Butin (onglets 1 à 3, huit caractères au plus).
+u	To name a chat tab: /tabname 1 Loot (tabs 1 to 4, eight characters at most).	Pour nommer un onglet de chat : /tabname 1 Butin (onglets 1 à 4, huit caractères au plus).
 u	To sort the results page, use |7 and |8 to switch between different columns of results. This will sort those columns as well.	Pour trier la page de résultats, utilise |7 et |8 pour passer d'une colonne à l'autre. Cela trie aussi ces colonnes.
 u	To {}	Vers {}
 u	Too big for a code	Trop gros pour un code
@@ -2986,6 +3019,7 @@ u	Yes, Hardcore and [OG]	Oui, Hardcore et [OG]
 u	Yes, create a Hardcore character	Oui, créer un personnage Hardcore
 u	Yes, create an [OG] character	Oui, créer un personnage [OG]
 u	You	Toi
+u	You are in {}	Tu es dans {}
 u	You are not a group leader.	Tu n'es pas chef de groupe.
 u	You are not in a group.	Tu n'es pas dans un groupe.
 u	You can only bid the buy-it-now price if you bid on all %d items in the stack.	Tu ne peux offrir le prix d'achat immédiat que si tu enchéris sur les %d objets de la pile.
@@ -3025,6 +3059,8 @@ u	Your raid is in combat: it cannot be disbanded.	Ton raid est en combat : il ne
 u	Your raid is in combat: its loot rules cannot change.	Ton raid est en combat : ses règles de butin ne peuvent pas changer.
 u	Your raid's other groups	Les autres groupes de ton raid
 u	Your target is not in your raid.	Ta cible n'est pas dans ton raid.
+u	[Close LFG]	[Fermer LFG]
+u	[Close]	[Fermer]
 u	[Detach tab]	[Détacher onglet]
 u	\n\nAttached: {}. It came back to you: take it before you delete this mail.	\n\nJoint : {}. Cela t'est revenu : prends-le avant de supprimer ce courrier.
 u	\n\nAttached: {}. Take it from the options; deleting this mail sends it back.	\n\nJoint : {}. Prends-le depuis les options ; supprimer ce courrier le renvoie.
@@ -3058,10 +3094,12 @@ u	no spell on gem {}	aucun sort sur la gemme {}
 u	no spell on gem {}{}	aucun sort sur la gemme {}{}
 u	no weapon set w{}	pas de set d'armes w{}
 u	not an EQOA disc image: {}	pas une image disque EQOA : {}
+u	not on	hors ligne
 u	nothing on utility slot u{}	rien sur l'emplacement utilitaire u{}
 u	off	désactivé
 u	off its timer in a fight, at your target	dès qu'il est rechargé en combat, sur ta cible
 u	on	activé
+u	on now	en jeu
 u	one command per line	une commande par ligne
 u	pad {} on nothing	manette {} sur rien
 u	pad {} on {}	manette {} sur {}
@@ -3088,6 +3126,7 @@ u	the system's choice	Choix du système
 u	there is no HUD and no start menu	il n'y a ni HUD ni menu Start
 u	too large	trop grand
 u	uncommon	peu commun
+u	use /L or /l to type here	utilise /L ou /l pour écrire ici
 u	when its effect is gone from you	quand son effet t'a quitté
 u	when its effect is gone from your pet	quand son effet a quitté ton familier
 u	when ready until the stack is full	dès qu'il est prêt, jusqu'à ce que la pile soit pleine
@@ -3102,6 +3141,7 @@ u	{}  ({} spells)	{}  ({} sorts)
 u	{}  [Dock]	{}  [Ancrer]
 u	{} (Defensive)	{} (Défensif)
 u	{} (Offensive)	{} (Offensif)
+u	{} (applied)	{} (demande faite)
 u	{} (hold)	{} (tenir)
 u	{} (in a window)	{} (dans une fenêtre)
 u	{} (pet)	{} (familier)
@@ -3149,6 +3189,7 @@ u	{}'s gear (click an item to see it):	Équipement de {} (clique sur un objet po
 u	{}'s textures	Textures de {}
 u	{}, a community marker	{}, un marqueur communautaire
 u	{}, level {}	{}, niveau {}
+u	{}, level {} {} {}: {}.	{}, niveau {}, {} {} : {}.
 u	{}, levels {}-{}	{}, niveaux {}-{}
 u	{}: click a slot to put it there; right-click away from the bars to take it off, or Escape to put it back.	{} : clique sur un emplacement pour l'y mettre ; clic droit hors des barres pour le retirer, ou Escape pour le remettre.
 u	{}: could not be read	{} : lecture impossible

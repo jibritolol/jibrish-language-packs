@@ -86080,6 +86080,7 @@ u	Coachman Opelim	마부 Opelim
 u	Coachman Quicksteed	마부 Quicksteed
 u	Coachman Rizkar	마부 Rizkar
 u	Coachman Ronks	마부 Ronks
+u	Coachman Saca	마부 Saca
 u	Coachman Skeel	마부 Skeel
 u	Coachman Thirtreel	마부 Thirtreel
 u	Coachman Ungar	마부 Ungar
