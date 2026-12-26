@@ -1667,6 +1667,7 @@ u	Attacks & Weapons	Атака и оружие
 u	Auction	Аукцион
 u	Aug	Авг
 u	Auto	Авто
+u	Auto Download	Автозагрузка
 u	Auto Weapon Swap	Автосмена оружия
 u	Auto follows mode or contrast	«Авто» берёт режим или контраст
 u	Auto target is off.	Автоцель выключена.

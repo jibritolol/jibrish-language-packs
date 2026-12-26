@@ -1649,6 +1649,7 @@ u	Attack With Abilities	Atak ze zdolnościami
 u	Attacks & Weapons	Ataki i broń
 u	Auction	Targ
 u	Aug	Sie
+u	Auto Download	Autopobieranie
 u	Auto Weapon Swap	Autozmiana broni
 u	Auto follows mode or contrast	Auto: wg trybu lub kontrastu
 u	Auto target is off.	Auto-cel wyłączony.

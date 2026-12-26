@@ -1663,6 +1663,7 @@ u	Attacks & Weapons	공격과 무기
 u	Auction	경매
 u	Aug	8월
 u	Auto	자동
+u	Auto Download	자동 다운로드
 u	Auto Weapon Swap	자동 무기 교체
 u	Auto follows mode or contrast	자동은 모드나 대비를 따름
 u	Auto target is off.	자동 대상 지정을 껐습니다.

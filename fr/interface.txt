@@ -1612,6 +1612,7 @@ u	Attack With Abilities	Attaque + capacités
 u	Attacks & Weapons	Attaques & armes
 u	Auction	Enchère
 u	Aug	Août
+u	Auto Download	Téléchargement auto
 u	Auto Weapon Swap	Changer arme auto
 u	Auto follows mode or contrast	Auto suit le mode ou le contraste
 u	Auto target is off.	Ciblage auto désactivé.

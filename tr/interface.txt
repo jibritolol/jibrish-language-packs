@@ -1661,6 +1661,7 @@ u	Attacks & Weapons	Saldırı ve silah
 u	Auction	Açık artırma
 u	Aug	Ağu
 u	Auto	Oto
+u	Auto Download	Otomatik indirme
 u	Auto Weapon Swap	Oto silah değişimi
 u	Auto follows mode or contrast	Otomatik: moda ya da karşıtlığa uyar
 u	Auto target is off.	Oto hedef kapalı.

@@ -1717,6 +1717,7 @@ u	Attacks & Weapons	攻击与武器
 u	Auction	拍卖
 u	Aug	8月
 u	Auto	自动
+u	Auto Download	自动下载
 u	Auto Weapon Swap	自动换武器
 u	Auto follows mode or contrast	自动：跟随模式或对比度
 u	Auto target is off.	自动选目标已关闭。

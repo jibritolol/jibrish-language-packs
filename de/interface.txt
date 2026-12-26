@@ -1603,6 +1603,7 @@ u	Attack %4!	Greift %4 an!
 u	Attack With Abilities	Mit Fähigk. angreifen
 u	Attacks & Weapons	Angriffe & Waffen
 u	Auction	Auktion
+u	Auto Download	Automatisch laden
 u	Auto Weapon Swap	Auto-Waffenwechsel
 u	Auto follows mode or contrast	Auto folgt Modus oder Kontrast
 u	Auto target is off.	Auto-Ziel ist aus.

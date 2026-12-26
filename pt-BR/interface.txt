@@ -1622,6 +1622,7 @@ u	Attack With Abilities	Atacar ao usar habil.
 u	Attacks & Weapons	Ataques e armas
 u	Auction	Leilão
 u	Aug	Ago
+u	Auto Download	Download automático
 u	Auto Weapon Swap	Autotroca de arma
 u	Auto follows mode or contrast	Auto segue o modo ou o contraste
 u	Auto target is off.	Autoalvo desativado.
