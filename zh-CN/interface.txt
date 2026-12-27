@@ -3125,6 +3125,7 @@ u	Unknown recipient.	收件人不存在。
 u	Unmemorize	遗忘
 u	Unpin	取消固定
 u	Unregister	取消登记
+u	Unstacked, a page after the items	不堆叠时：物品后一页
 u	Up and down scroll a line. Tap Tab to cycle chat tabs and panes. In PC, Left and Right page through chat, and Shift with either keeps its link or channel action. Z (L2) gives the buff bar the arrows: Enter (|x) selects a buff, Backspace (|s) removes it, Escape (|t) or Z again lets go. With the mouse, left-click a buff to select it, right-click (long-press on touch) to remove it. In a window C is |c (the factions' next page).	上下键滚动一行。轻按Tab切换聊天标签和窗格。在PC模式中，左右键翻页，与Shift同按则执行链接或频道操作。Z (L2)让方向键控制增益栏：Enter (|x)选中增益，Backspace (|s)移除，Escape (|t)或再按Z退出。使用鼠标时，左键点击选中增益，右键点击（触屏长按）移除。在窗口中C是|c（阵营的下一页）。
 u	Up, down: a filter	上、下：选择筛选
 u	Up, down: a place	上、下：选择地点
@@ -3178,6 +3179,7 @@ u	Weather	天气
 u	Weather preview (on this client only): {} at {}. /weatherpreview off ends it.	天气预览（仅限本客户端）：{}，强度{}。/weatherpreview off 结束。
 u	Wed	周三
 u	Welcome	欢迎
+u	Were Form Armor	兽人形态护甲
 u	Weres & Vampires	兽人化与吸血鬼
 u	Wet Surfaces	潮湿表面
 u	What is new in it could not be read here. The release page lists it: {}	无法在此读取更新内容。发布页面有列出：{}

@@ -3121,6 +3121,7 @@ u	Unknown recipient.	Bilinmeyen alıcı.
 u	Unmemorize	Ezberden sil
 u	Unpin	Çöz
 u	Unregister	Kaydı sil
+u	Unstacked, a page after the items	Yığılmazsa: eşyadan sonra
 u	Up and down scroll a line. Tap Tab to cycle chat tabs and panes. In PC, Left and Right page through chat, and Shift with either keeps its link or channel action. Z (L2) gives the buff bar the arrows: Enter (|x) selects a buff, Backspace (|s) removes it, Escape (|t) or Z again lets go. With the mouse, left-click a buff to select it, right-click (long-press on touch) to remove it. In a window C is |c (the factions' next page).	Yukarı ve aşağı bir satır kaydırır. Sohbet sekmeleri ve bölmeleri arasında geçmek için Tab'a dokun. PC'de Sol ve Sağ sohbeti sayfa sayfa gezer, Shift ile birlikte bağlantı ya da kanal işlevini korur. Z (L2) okları buff çubuğuna verir: Enter (|x) bir buff seçer, Backspace (|s) onu kaldırır, Escape (|t) ya da yeniden Z bırakır. Fareyle bir buffı seçmek için sol tıkla, kaldırmak için sağ tıkla (dokunmatikte uzun bas). Pencerede C |c olur (hiziplerin sonraki sayfası).
 u	Up, down: a filter	Yukarı, aşağı: bir süzgeç
 u	Up, down: a place	Yukarı, aşağı: bir yer
@@ -3173,6 +3174,7 @@ u	Weather	Hava
 u	Weather preview (on this client only): {} at {}. /weatherpreview off ends it.	Hava önizlemesi (yalnız bu istemcide): {}, yer: {}. /weatherpreview off bitirir.
 u	Wed	Çar
 u	Welcome	Hoş geldin
+u	Were Form Armor	Canavar formu zırhı
 u	Weres & Vampires	Kurt adam, vampir
 u	Wet Surfaces	Islak yüzeyler
 u	What is new in it could not be read here. The release page lists it: {}	Yenilikler burada okunamadı. Sürüm sayfası listeliyor: {}

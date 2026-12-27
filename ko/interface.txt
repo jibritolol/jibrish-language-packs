@@ -3050,6 +3050,7 @@ u	Unknown recipient.	알 수 없는 받는 사람입니다.
 u	Unmemorize	잊기
 u	Unpin	고정 해제
 u	Unregister	등록 취소
+u	Unstacked, a page after the items	쌓지 않으면 아이템 다음
 u	Up and down scroll a line. Tap Tab to cycle chat tabs and panes. In PC, Left and Right page through chat, and Shift with either keeps its link or channel action. Z (L2) gives the buff bar the arrows: Enter (|x) selects a buff, Backspace (|s) removes it, Escape (|t) or Z again lets go. With the mouse, left-click a buff to select it, right-click (long-press on touch) to remove it. In a window C is |c (the factions' next page).	위아래로 한 줄씩 스크롤합니다. Tab을 누르면 채팅 탭과 창을 차례로 바꿉니다. PC에서는 Left와 Right로 채팅을 넘기고, Shift를 함께 누르면 원래의 링크나 채널 동작을 합니다. Z (L2) 키는 버프 바로 화살표를 넘깁니다: Enter (|x) 버프 선택, Backspace (|s) 제거, Escape (|t) 또는 Z 다시 누르면 나갑니다. 마우스로는 버프를 왼쪽 클릭해 선택하고 오른쪽 클릭(터치는 길게 누르기)해 제거합니다. 창에서 C는 |c 버튼입니다 (세력의 다음 페이지).
 u	Up, down: a filter	위, 아래: 필터
 u	Up, down: a place	위, 아래: 장소
@@ -3100,6 +3101,7 @@ u	Weather	날씨
 u	Weather preview (on this client only): {} at {}. /weatherpreview off ends it.	날씨 미리보기 (이 클라이언트에서만): {}, {}. /weatherpreview off 입력하면 끝납니다.
 u	Wed	수
 u	Welcome	환영
+u	Were Form Armor	수인 형태 갑옷
 u	Weres & Vampires	늑대인간과 뱀파이어
 u	Wet Surfaces	젖은 표면
 u	What is new in it could not be read here. The release page lists it: {}	새로운 내용을 여기서 읽을 수 없습니다. 릴리스 페이지에서 볼 수 있습니다: {}

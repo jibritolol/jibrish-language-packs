@@ -2920,6 +2920,7 @@ u	Unknown recipient.	Unbekannter Empfänger.
 u	Unmemorize	Vergessen
 u	Unpin	Lösen
 u	Unregister	Abmelden
+u	Unstacked, a page after the items	Ungestapelt: Seite nach Items
 u	Up and down scroll a line. Tap Tab to cycle chat tabs and panes. In PC, Left and Right page through chat, and Shift with either keeps its link or channel action. Z (L2) gives the buff bar the arrows: Enter (|x) selects a buff, Backspace (|s) removes it, Escape (|t) or Z again lets go. With the mouse, left-click a buff to select it, right-click (long-press on touch) to remove it. In a window C is |c (the factions' next page).	Hoch und runter scrollen eine Zeile. Tab wechselt durch Chat-Tabs und Bereiche. Im PC-Modus blättern Links und Rechts durch den Chat, und mit Shift behalten sie ihre Link- oder Kanalaktion. Z (L2) gibt der Buffleiste die Pfeile: Enter (|x) wählt einen Buff, Backspace (|s) entfernt ihn, Escape (|t) oder erneut Z lässt los. Mit der Maus wählt Linksklick einen Buff, Rechtsklick (bei Touch lange drücken) entfernt ihn. In einem Fenster ist C |c (nächste Seite der Fraktionen).
 u	Up, down: a filter	Hoch, runter: ein Filter
 u	Up, down: a place	Hoch, runter: ein Ort
@@ -2969,6 +2970,7 @@ u	Weather	Wetter
 u	Weather preview (on this client only): {} at {}. /weatherpreview off ends it.	Wettervorschau (nur auf diesem Client): {} mit {}. /weatherpreview off beendet sie.
 u	Wed	Mi
 u	Welcome	Willkommen
+u	Were Form Armor	Rüstung in Tiergestalt
 u	Weres & Vampires	Werwesen & Vampire
 u	Wet Surfaces	Nasse Flächen
 u	What is new in it could not be read here. The release page lists it: {}	Die Neuerungen konnten hier nicht gelesen werden. Die Release-Seite nennt sie: {}

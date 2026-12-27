@@ -3059,6 +3059,7 @@ u	Unknown recipient.	Неизвестный получатель.
 u	Unmemorize	Забыть
 u	Unpin	Открепить
 u	Unregister	Выписаться
+u	Unstacked, a page after the items	Отдельно: после предметов
 u	Up and down scroll a line. Tap Tab to cycle chat tabs and panes. In PC, Left and Right page through chat, and Shift with either keeps its link or channel action. Z (L2) gives the buff bar the arrows: Enter (|x) selects a buff, Backspace (|s) removes it, Escape (|t) or Z again lets go. With the mouse, left-click a buff to select it, right-click (long-press on touch) to remove it. In a window C is |c (the factions' next page).	Вверх и вниз прокручивают строку. Tab переключает вкладки и панели чата. В режиме ПК Left и Right листают чат, а с Shift сохраняют своё действие со ссылкой или каналом. Z (L2) отдаёт стрелки панели баффов: Enter (|x) выбирает бафф, Backspace (|s) убирает его, Escape (|t) или ещё раз Z — выход. Мышью: левый щелчок выбирает бафф, правый (долгое нажатие на сенсорном экране) убирает. В окне C — это |c (следующая страница фракций).
 u	Up, down: a filter	Вверх, вниз: фильтр
 u	Up, down: a place	Вверх, вниз: место
@@ -3109,6 +3110,7 @@ u	Weather	Погода
 u	Weather preview (on this client only): {} at {}. /weatherpreview off ends it.	Проба погоды (только в этом клиенте): {}, {}. /weatherpreview off — закончить.
 u	Wed	Ср
 u	Welcome	Привет
+u	Were Form Armor	Броня в облике зверя
 u	Weres & Vampires	Оборотни и вампиры
 u	Wet Surfaces	Мокрые поверхн.
 u	What is new in it could not be read here. The release page lists it: {}	Не удалось прочитать, что нового. Список есть на странице выпуска: {}

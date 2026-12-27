@@ -3106,6 +3106,7 @@ u	Unknown recipient.	Nieznany odbiorca.
 u	Unmemorize	Zapomnij czar
 u	Unpin	Odepnij
 u	Unregister	Wypisz się
+u	Unstacked, a page after the items	Osobno: strona po itemach
 u	Up and down scroll a line. Tap Tab to cycle chat tabs and panes. In PC, Left and Right page through chat, and Shift with either keeps its link or channel action. Z (L2) gives the buff bar the arrows: Enter (|x) selects a buff, Backspace (|s) removes it, Escape (|t) or Z again lets go. With the mouse, left-click a buff to select it, right-click (long-press on touch) to remove it. In a window C is |c (the factions' next page).	Góra i dół przewijają o linię. Naciskaj Tab, by zmieniać karty i panele czatu. W PC lewo i prawo przewijają czat stronami, a z Shiftem zachowują akcję linku lub kanału. Z (L2) przekazuje strzałki paskowi buffów: Enter (|x) wybiera buff, Backspace (|s) usuwa go, Escape (|t) lub ponownie Z zwalnia. Myszą: kliknij buff lewym, by go wybrać, prawym (dotyk: przytrzymaj), by usunąć. W oknie C to |c (następna strona frakcji).
 u	Up, down: a filter	Góra, dół: filtr
 u	Up, down: a place	Góra, dół: miejsce
@@ -3158,6 +3159,7 @@ u	Weather	Pogoda
 u	Weather preview (on this client only): {} at {}. /weatherpreview off ends it.	Podgląd pogody (tylko w tym kliencie): {} o {}. /weatherpreview off go kończy.
 u	Wed	Śr
 u	Welcome	Witaj
+u	Were Form Armor	Zbroja w formie bestii
 u	Weres & Vampires	Wilkołaki i wampiry
 u	Wet Surfaces	Mokre powierzchnie
 u	What is new in it could not be read here. The release page lists it: {}	Nie udało się tu odczytać nowości. Wymienia je strona wydania: {}
