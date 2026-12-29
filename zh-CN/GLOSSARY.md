@@ -25,7 +25,7 @@ Address the player as 你. Place, god and people names stay in Latin letters; a 
 | quick chat | 快捷聊天 |
 | hotbar / gem | 快捷栏 / 宝石 |
 | ability / spell / skill | 技能 / 法术 / 熟练 |
-| cast / recast / refire | 施法 / 重施 / 冷却 |
+| cast / recast, refire, cooldown | 施法 / 冷却 |
 | buff / debuff | 增益 / 减益 |
 | aggro / hate | 仇恨 |
 | loot (noun / verb) | 战利品 / 拾取 |
@@ -45,3 +45,50 @@ Address the player as 你. Place, god and people names stay in Latin letters; a 
 | mastery | 专精 |
 | macro / keybind | 宏 / 按键绑定 |
 | window / panel | 窗口 / 面板 |
+| next / previous (page) | 下一页 / 上一页 |
+| name plate | 姓名板 |
+| autorun / unstick | 自动奔跑 / 脱离卡死 |
+| HoT / PoT | 持续治疗 / 持续能量 |
+| proc (damage) | 触发 (触发伤害) |
+| weapon set / saved spell set | 武器组 / 法术方案 (never 套装, a gear set) |
+| raid leader / raid helper / main assist | 团长 / 助理 / 主助攻 |
+| were-, werebeast | 兽化, 兽化人 (never 兽人, an orc) |
+| banker / rehabilitator | 银行家 / 感化者 |
+| Board of Memories, the board | 追忆告示板, 告示板 |
+| instance / master looter | 副本 / 队长分配 |
+| level 10 | 10级 (a bare label: 等级) |
+| faction standing, rating | 声望 |
+| VR headset / recentre / dead zone / snap turn | 头显 / 重置视角 / 死区 / 转身 |
+
+Punctuation: full width （） ： ， 。 and …… in Chinese text; half width only in code, commands, keys, coordinates and numbers.
+Places: name + direction = Toxxulia西部, Ro北部; Ruins 废墟, Mines 矿场 (Druk矿井), Hold, Citadel 要塞. One name per place in every file: GLOSSARY-GAME.md (i).
+
+## Server lines (settled by the server editor, December 27, 2026)
+| English | 中文 |
+|---|---|
+| an heirloom / heirloom gear, capes, armour / Heirloom Rank N | 传家宝 / 传家装备, 传家披风, 传家护甲 / 传家N阶 |
+| Heirloom Mark / Outfitter / Keeper | 传家印记 / 传家宝装备商 / 传家宝看护者 |
+| Virtuous (aura, item prefix) / Sword of Virtue | 贤德 / 美德之剑 |
+| class path / the path of X / path spells | 道路 / X之路 / 道路法术 (never 路线) |
+| dungeon / Heroic Dungeons / Dungeon Warden (NPC) | 地下城 / 英雄地下城 / 地牢看守 |
+| Icetomb / the tomb | 冰墓 / 陵墓 |
+| were form / were infection / X's fever | 兽化形态 / X化感染 / X化热 |
+| the Boon / Boon of X / N hours of play | 恩赐 / X恩赐 / 持续N小时游戏时间 |
+| mastery points / rank of a mastery | 专精点数 / 级 |
+| stance: passive, assist, aggressive, neutral / defensive, offensive | 被动, 协助, 主动, 中立 / 防御, 进攻 |
+| need / greed / pass / need before greed | 需求 / 贪婪 / 放弃 / 需求优先 |
+| roll (loot) / master looter (rule; the person) | 掷点 / 队长分配; 分配者 |
+| group / raid / a raid's group / raid (the event) | 队伍 / 团队 / 第N小队 / 团队副本 |
+| saved team of mercenaries | 编队 |
+| ready check / raid flag / raid helper | 就位确认 / 团队旗帜 / (团队)助理 |
+| ward (a boss's barrier) / Ice Seal / Faultline | 结界 / 寒冰封印 / 地裂 |
+| relic sword / ice shield | 遗物剑 / 冰盾 |
+| City Announcements, Announcements board / other boards | (城市)公告板 / 告示板 |
+| capture the banner / banner / carrier / siege | 夺旗战 / 战旗 / 旗手 / 攻城战 |
+| herald / Teleporter / officer (guild) | 使者 / 传送师 / 官员 |
+| away (AFK) / bug / Support's inbox / command | 暂离 / 漏洞 / 客服收件箱 / 命令 |
+| X is closed on this server | 本服务器未开放X |
+| hits you for N (your resist failed / took N% / took only N% / your lowered resist added N%) | 对你造成N点伤害（抵抗失败 / 抵抗减免N% / 抵抗仅减免N% / 抗性降低，多受N%） |
+
+A /command and its arguments take one space before and after Chinese text, none beside full-width punctuation. `<name>` stays English in a usage line.
+Two holes that meet: number + thing `{}个{}`; race + class `{} {}`. A genie calls the player 您.

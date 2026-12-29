@@ -14,8 +14,8 @@ w	12	938ab4b2f4fb10d0	Agua
 w	13	09514da7d22746ce	Retorno
 w	14	52aaa418802c58c9	Necesito guía
 w	15	ad3e3c8146fc920f	Estado
-w	16	4f5ee9b48a97e21b	Perdido
-w	17	2a0eb5fa95c6fe1f	Casi muerto
+w	16	4f5ee9b48a97e21b	Me perdí
+w	17	2a0eb5fa95c6fe1f	¡Me muero!
 w	18	ee2fcaedf9743ec6	Ubicación
 w	19	08453ff23d2bde95	Voy en camino
 w	20	4eea4ca3645c19df	RESPONDER
@@ -69,10 +69,10 @@ w	69	2f31dce1eece2bdf	SALUDOS
 w	70	58b6bfd87578c647	Saludar
 w	71	cdb1bac161852c73	Bienvenida
 w	72	c658daf9a3c112ef	Buenos días
-w	73	0a642812f6c4244f	B. noches
+w	73	0a642812f6c4244f	Buenas noches
 w	74	27b4a753fd62ee41	CHARLA
 w	75	e13b47b63789862a	¿Qué onda?
-w	76	ab6263d2881a4b75	Cansado
+w	76	ab6263d2881a4b75	Cansancio
 w	77	37a9e8aec5713460	Más
 w	78	18a2d3fc2cbd4fe0	¿Cómo estás?
 w	79	84990a8452ccf7ac	GRUPO
@@ -87,26 +87,26 @@ w	87	19bee21a859fbea0	Salir
 w	88	f9fcc219a048b2f2	Pedir
 w	89	48085d2df7db587a	Busco grupo
 w	90	f4af49193b1e4a17	MASCOTAS
-w	91	e3feebb842ed34b6	M.: atacar
-w	92	da10dd62145af128	M.: parar
-w	93	1af0bb3926c88207	M.: seguir
+w	91	e3feebb842ed34b6	Masc.: atacar
+w	92	da10dd62145af128	Masc.: parar
+w	93	1af0bb3926c88207	Masc.: seguir
 w	94	acee5fdcd4a084b0	MÁS MASCOTAS
-w	95	65fe80903a246c07	M.: quieta
-w	96	ce46833825a8ca34	M.: destruir
-w	97	4774aa32d9c378cd	M.: bailar
-w	98	85000fb3a0297c3b	M.: saludar
+w	95	65fe80903a246c07	Masc.: quieta
+w	96	ce46833825a8ca34	Masc.: destruir
+w	97	4774aa32d9c378cd	Masc.: bailar
+w	98	85000fb3a0297c3b	Masc.: saludar
 w	99	657529b5285baf37	BOTÍN
 w	100	5d3fd3d9012861b5	Turno del objetivo
 w	101	8ef68997a0ad0fb3	Alfabético
 w	102	d029e16ce3fd607e	Saquea tú
 w	103	28d8b8ffb8334ce8	Sin botín
-w	104	2cbedaa0b1bea2b1	MODO PROPIO
+w	104	2cbedaa0b1bea2b1	MODO A MEDIDA
 w	105	4e41ecaf63a3c972	MODO
 w	106	9836aa19fa8ee240	Decir
 w	107	98b1cb8fb62909ec	Grupo
 w	108	b6623aaf69a58f82	Gritar
 w	109	98a109787cb150cd	Susurrar
-w	110	f9d955b6ca6a7526	CREAR PROPIO
+w	110	f9d955b6ca6a7526	CREAR A MEDIDA
 w	111	6c7e7ea392d68bdf	HISTORIAL
 w	112	c66d58adb2f996ed	CATEGORÍAS
 w	113	80a313a18550869c	Cat. 1
@@ -130,7 +130,7 @@ w	131	cfdd46041f391995	10 POR CIENTO
 w	132	0af1e8babb68125e	15 POR CIENTO
 w	133	19c849a43e264ca2	20 POR CIENTO
 w	134	5e090dcd6eb1ce91	25 POR CIENTO
-w	135	382166ec5418b1a4	PÉRDIDA DE PAQ.
+w	135	382166ec5418b1a4	PÉRDIDA PAQUETES
 w	136	255672c364429d99	LATENCIA
 w	137	8b5aef714102c2a5	RED
 w	138	19d7ec8859d8a4c9	125 MS
@@ -216,11 +216,11 @@ w	235	8df58a19f44cb16e	PWR
 w	236	5732b6b2a877d110	PWR máx.
 w	237	e24130f1123560a0	Velocidad
 w	238	6967f13a843a2d8c	HoT Veneno
-w	239	2923239fd32b342a	HoT Enferm.
+w	239	2923239fd32b342a	HoT Enfermedad
 w	243	2feaefde112aadc1	VELOCIDAD
 w	245	9c0961a793e5b39a	Más. . .
-w	246	d513239571fe50b6	CARGA DEL SERV.
-w	247	0f0c33bf2fd64c46	INFO DEL SERV.
+w	246	d513239571fe50b6	CARGA SERVIDOR
+w	247	0f0c33bf2fd64c46	INFO SERVIDOR
 w	248	82c21acdbcd6e830	Fuerza
 w	249	5f951de778479e56	Aguante
 w	250	60db5a48c8ceedd8	Agilidad
@@ -280,7 +280,7 @@ w	310	dfef7e1991829035	DRU
 w	311	97e1ee19fa4715cd	CHM
 w	314	36d52919c2ce4a0d	NIG
 w	316	753ef119e6a93415	HEC
-w	319	bad30372a688e304	ELFO
+w	319	bad30372a688e304	ELFO OS.
 w	321	dff92a19918a55fe	ENA
 w	324	49df0819ce139da5	MED
 w	326	779d92f40b8f4474	Efecto
@@ -330,7 +330,7 @@ w	383	4452e635a2acef82	Estos caballeros oscuros, insensibles y malévolos empuñ
 w	384	acf0e6b4c418fafe	Los monjes se dedican a la disciplina y la unión de mente, cuerpo y espíritu, y convierten su cuerpo en un arma letal.
 w	385	26fe44f4c4e1f2dd	Los bardos son músicos y eruditos errantes que buscan las leyendas, los secretos y los misterios del mundo.
 w	386	251df29d56831a21	Los pícaros viven en las sombras y usan la astucia y el sigilo para lograr sus metas.
-w	387	e0b165f280f9c1e9	Los druidas obtienen su magia de las fuerzas de la naturaleza y han consagrado su vida a protegerla.
+w	387	e0b165f280f9c1e9	Los druidas obtienen su magia de las fuerzas de la naturaleza y han consagrado su salud a protegerla.
 w	388	2766b5be1b7a20f8	Similares a los brujos tribales, los chamanes suelen encontrarse entre las razas primitivas. Están conectados con los espíritus invisibles que habitan en todo Norrath, y de ellos obtienen su poder.
 w	389	85e489e0c4969cad	Estos siervos de lo divino llevan en su interior el poder de su deidad y suelen servir como sanadores y protectores al canalizar los poderes que les otorga su fe.
 w	390	9d8397e08a65562e	Desde los cuatro elementos primigenios hasta las criaturas de Norrath, estos maestros de la conjuración no tienen igual al invocar sirvientes y aliados.
@@ -365,8 +365,8 @@ w	425	24d6fdfb1b3f8ec2	Susurro
 w	426	b45dc574a7948658	¡Tren!
 w	427	e5a53a73a4947751	FUENTE LUZ
 w	428	da0db4ebaa9972b6	Has muerto.
-w	429	8c77c84d7d91c822	Ingresa tu usuario.
-w	430	cb54d53bda044e82	Ingresa la dirección del servidor.
+w	429	8c77c84d7d91c822	Introduce tu usuario.
+w	430	cb54d53bda044e82	Introduce la dirección del servidor.
 w	431	9a15cc5a61ddd7fb	Servidor no encontrado. (error de DNS)
 w	432	8f4438c4d8f826cb	SALIR
 w	433	116dcac590909d9c	Preparar
@@ -408,7 +408,8 @@ w	475	6c1a4c6048c47fa2	Recibir
 w	476	5b4f1f5fb967d163	Oferta
 w	477	813f2dc0804ffb57	Revisar trato
 w	478	0bf6f87eff7a6d81	Confirmar trato
-w	481	ab8b4cbbb1fa71fa	Actual
+w	480	c1a4e2a7a8e20d58	Base:
+w	481	ab8b4cbbb1fa71fa	Actual:
 w	482	031945e67717bf79	Guardar cambios
 w	483	419efc19c98544a0	Hielo
 w	484	1d88ffd02dee5d05	Rayo
@@ -416,7 +417,7 @@ w	485	5da8b56603daa85f	Arcano
 w	486	706d8041da75a171	Veneno
 w	487	562d6ba726d00065	Enfermedad
 w	488	cc0d8452d859f02e	Esperando confirmación.
-w	489	4a3dbd9cbfe49a76	Ptos. de entreno
+w	489	4a3dbd9cbfe49a76	Puntos libres
 w	490	2a53ff3d816fe533	Equipar
 w	491	ae4f7c13b7ec18ff	Pila
 w	492	2233534e957151b7	Inspecciona para ver más
@@ -446,6 +447,7 @@ w	517	669b18c6d2d9c95b	Ninguno
 w	518	5bfe542d20110d77	¿Quitar al amigo elegido?
 w	519	68f879f47b0aef36	Invitación de amistad de . . .
 w	520	f269abe42ff83ea2	¿Aceptar?
+w	521	eadeb3a807d7478a	Activo
 w	522	79e8cc71a5975b04	Mensaje
 w	523	20bada21bc8cb334	Reparar
 w	524	8cd23e22a206b5fa	Crear gremio
@@ -481,14 +483,14 @@ w	553	490feda6b5efb7fc	NO COMERC.
 w	554	603e63cfe5892dd9	TEMPORAL
 w	557	beaacae78bdfc232	%s aceptó tu invitación.
 w	558	f453e56eddf9e5bf	%s rechazó tu invitación.
-w	559	717577bb689b7066	%s está ocupado y no puede aceptar invitaciones.
+w	559	717577bb689b7066	%s no está disponible y no puede aceptar invitaciones.
 w	560	28184293ff3647ce	%s no puede aceptar invitaciones.
 w	561	c95534540371530e	Asistir
 w	563	4f22e1b474023c53	No se pudo crear el gremio: 
 w	564	871a20dd162480a2	No se pudo disolver el gremio: 
 w	565	9f1b97cb53ccad04	Uno o más miembros del grupo ya están en un gremio.
 w	566	42eef5aaafcd0bdb	Ese nombre ya pertenece a otro gremio.
-w	567	f3c038009a2483f2	Necesitas al menos %u tunares para crear un gremio.
+w	567	f3c038009a2483f2	Necesitas al menos %u tunar para crear un gremio.
 w	568	942a8d873570bc3d	Debes ser el líder de un grupo completo para crear un gremio.
 w	569	de2e545b40f09e2d	Ya estás en un gremio.
 w	570	88d9544f6511a418	No estás en ningún gremio.
@@ -501,7 +503,7 @@ w	576	4c16109b1375981c	%s ya está en un gremio y no puede aceptar invitaciones.
 w	577	25d265c0ce33447d	Ya no estás en un gremio.
 w	578	4624dd2c375abcb2	El líder del grupo ha creado un gremio.
 w	579	dd28c6b861e16dc5	Tu rango en el gremio ha cambiado.
-w	580	64413ecca314a64d	Te uniste al gremio
+w	580	64413ecca314a64d	Te uniste al gremio.
 w	581	d14783cc1e5faa06	El estatuto del gremio ha cambiado.
 w	582	8bd736eb5838d395	El gremio se ha disuelto.
 w	583	03b7443822ea9246	Te han expulsado del gremio.
@@ -529,23 +531,23 @@ w	605	6a1962775d4bc5bc	Peinado
 w	606	1f38ec734c1c5fd3	Largo de pelo
 w	607	0e604b4cf1fe5c1a	Color de pelo
 w	609	812632dc5cc788b7	Herrero
-w	610	75aa4235e65bcd08	quiere invocarte, ¿aceptas?
-w	611	7f0e40d1b8716932	quiere resucitarte, ¿aceptas?
+w	610	75aa4235e65bcd08	: quiere invocarte, ¿aceptas?
+w	611	7f0e40d1b8716932	: quiere resucitarte, ¿aceptas?
 w	612	9547b2d4d9103365	Ignorados
 w	613	63a87b8398edaac5	No ignorar
 w	614	b9f79f5f1ee8e4c0	¿Quitar a %S de la lista de ignorados?
-w	615	f3b6d127dfee0505	Añadir objetivo
+w	615	f3b6d127dfee0505	Agregar objetivo
 w	616	c47409b8f854072a	Quitar objetivo
 w	617	9268143fe545e6e6	Error de base de datos.
 w	618	ecf2f370d43528b0	Ya tienes una sesión abierta; cerrando la anterior...
 w	619	6052a55ee02025cd	Has iniciado sesión desde otro lugar.
-w	620	22a8bf097fa3b308	El servidor no está listo, intenta más tarde. (nodbs)
-w	621	243b8ccfc0cbc0da	El servidor no está listo, intenta más tarde. (loginto)
+w	620	22a8bf097fa3b308	El servidor no está listo, inténtalo más tarde. (nodbs)
+w	621	243b8ccfc0cbc0da	El servidor no está listo, inténtalo más tarde. (loginto)
 w	622	e8c403348a5a85ac	Aceptas la invitación de %s.
 w	623	f466c5878a0bf922	Rechazas la invitación de %s.
 w	624	ae1101589e6fb0ed	No tienes invitaciones.
 w	625	98d25719124fda6e	¡Has recibido más puntos de entrenamiento!
-w	626	7b44c40360cca7fb	%s quiere comerciar contigo, pero estás ocupado.
+w	626	7b44c40360cca7fb	%s quiere comerciar contigo, pero ahora no puedes.
 w	627	4e5af92d3590cb69	Destinatario no encontrado.
 w	628	faa4ae62b0a1d104	%s ya está en un grupo.
 w	629	e32e014465b9b414	No estás en un grupo.
@@ -568,33 +570,33 @@ w	645	12649905924a034e	Ver gritos
 w	646	2215ebf3c09de5b9	Ocultar gritos
 w	647	953ccea4df122bad	Los mensajes de tu gremio están visibles.
 w	648	b12e8fa1372b8e65	Los mensajes de tu gremio están ocultos.
-w	649	0ae789718c38c578	%s quiere agregarte a su lista de amigos, pero estás ocupado.
-w	650	c6ff4e15fd2766ff	%s te invita a su gremio, pero estás ocupado.
-w	651	f22637fd15ab63eb	%s está ocupado y no puede comerciar.
+w	649	0ae789718c38c578	%s quiere agregarte a su lista de amigos, pero ahora no puedes.
+w	650	c6ff4e15fd2766ff	%s te invita a su gremio, pero ahora no puedes.
+w	651	f22637fd15ab63eb	%s no está disponible y no puede comerciar.
 w	652	ef32f4d6abc3153a	Invisibilidad
 w	653	6ab4dcbbd149e52d	Dar buffs
 w	654	b315628ce9de5607	Nivel
 w	655	2a4e5a3b1c952ded	Invocar objeto
 w	656	1dc6b2a92abe6c8d	ID de objeto
-w	657	3e10e6f10973acf5	Ingresa sprite y escala
+w	657	3e10e6f10973acf5	Introduce sprite y escala
 w	658	eebeda5727b83cce	Cambiar sprite
 w	659	3b2cdd98b42d2120	Revertir sprite
-w	660	4e32b008b4dfc306	Ingresa ubicación (zona X Y Z)
-w	661	8272b2d3895475d2	Ingresa ID de generador
+w	660	4e32b008b4dfc306	Introduce ubicación (zona X Y Z)
+w	661	8272b2d3895475d2	ID de generador
 w	662	646fd8c32597f231	Ir a ubicación
 w	663	ddcd1efaf6761792	Ir a generador
 w	664	4f8c32bff4e96323	Forzar aparición
 w	665	65a156de62259965	Guardando . . .
-w	666	2641a7f219d69ecc	El servidor al que estabas conectado no está disponible en este momento.  Vuelve a intentarlo más tarde
+w	666	2641a7f219d69ecc	El servidor en el que estabas no está disponible en este momento.  Vuelve a intentarlo más tarde
 w	667	b616a6754c7e3e8e	Problema de conexión o servidor no disponible
 w	669	3736464cf8d6fa08	Soporte
 w	670	decd73522bfd5326	Atención al cliente
 w	671	793f651730639e79	Pedir ayuda
-w	672	ec33a2394dffe30f	Ir a pto. retorno
+w	672	ec33a2394dffe30f	Ir al retorno
 w	673	ce458de66df6ffa9	Otro jugador ya está saqueando ese cadáver
 w	674	cfd2af0a65ed32f6	Eso no se puede saquear
 w	675	4df620dd9df30ad3	Ese cadáver pertenece a otro jugador o grupo
-w	676	e922f6ca8c5a5f6e	Ese personaje está en una zona del mundo que no está disponible en este momento.  Intenta más tarde.
+w	676	e922f6ca8c5a5f6e	Ese personaje está en una zona del mundo que no está disponible en este momento.  Inténtalo más tarde.
 w	677	f9169d3ed08716f1	Tu personaje está en una zona del mundo que no está disponible temporalmente.
 w	678	7ce79d0010f26909	Invitación fallida: sin objetivo.
 w	679	2762fcdfa2e55477	No puedes invitarte a ti mismo.
@@ -634,7 +636,7 @@ w	714	4e287d587c18d45f	En mano 2
 w	715	caa1e92bef70ab33	Túnica
 w	716	0cdbce0af583868e	Un administrador del servidor te ha expulsado.
 w	717	7ccf981200b05f80	%s ha agregado a %s al gremio.
-w	718	84da160161df18bb	Estamos actualizando el juego, intenta más tarde.
+w	718	84da160161df18bb	Estamos actualizando el juego, inténtalo más tarde.
 w	719	a04075008df33a2c	Desconectado (servidor reiniciado).
 w	720	82cfe888230d5fae	Correr solo
 w	721	20e1332dc950db4f	Has obtenido una nueva habilidad.
@@ -657,7 +659,7 @@ w	737	ca7ff42bef53d77e	Dados
 w	738	32e157e066aa6191	Mensajes de facción
 w	739	17a1ac0e4706e125	Mensajes de botín
 w	740	889331bb38ac62ab	Asistir objetivo
-w	741	eb1b11a47ca6be69	Ingresa ID de ficha
+w	741	eb1b11a47ca6be69	Introduce ID de ficha
 w	742	286f6c98d07f4f01	Inv. ficha hist.
 w	743	fecf839cb306af29	Matar generador
 w	744	55090ecf4a0c680a	Revivir generador
@@ -684,7 +686,7 @@ w	764	7301570d0bb8fc6d	Listo.
 w	765	d0d1b6ac5b1f1304	Descarga completa.
 w	766	25250c555b37c663	Descargando...
 w	768	e71a30b36915e848	Error al actualizar.
-w	769	d6455cac948ac26b	Ocurrieron errores durante la actualización. Verifica que tu configuración de red sea correcta e intenta de nuevo.
+w	769	d6455cac948ac26b	Ocurrieron errores durante la actualización. Verifica que tu configuración de red sea correcta e inténtalo de nuevo.
 w	770	41f848fbb361b471	Hay que reiniciar %S para completar esta actualización.
 w	771	bf9c5c5a8e5efad4	Falló
 w	772	5312973a9f139943	Vol. efectos
@@ -700,9 +702,9 @@ w	782	9f650daa8068041e	Vol. de música
 w	783	85db98000bfd6e2f	No se encontró el archivo "Your Network Configuration".
 w	785	9117fb5195e75151	Aviso
 w	786	091d5d07b5b33dcf	OK
-w	787	d47fa8f7bf45729f	Una o más actualizaciones no pasaron la autenticación. Verifica que tu configuración de red sea correcta e intenta de nuevo.
+w	787	d47fa8f7bf45729f	Una o más actualizaciones no pasaron la autenticación. Verifica que tu configuración de red sea correcta e inténtalo de nuevo.
 w	788	463b8c4e92751ba5	Opciones
-w	789	4e2ebbdc784b54d8	Msjs. de actualización
+w	789	4e2ebbdc784b54d8	Avisos de versión
 w	790	cd105819b5a10243	Jugar
 w	791	ba0118191a6fc9a3	JUGAR
 w	792	767e8a7f6400a2a1	Leyendo datos del juego
@@ -720,7 +722,7 @@ w	803	5d5304ab9f2c700f	Estado:
 w	804	5c73b6a46de9972d	Estéreo
 w	805	417a5c1a6fb8f7b9	Atada
 w	806	38c3fbcb21c8d19b	El archivo "Your Network Configuration" se creó en otra consola y no se puede usar.
-w	807	b7243a5f2131a119	No se pudo establecer la conexión. Sal e intenta de nuevo con otra configuración de red.
+w	807	b7243a5f2131a119	No se pudo establecer la conexión. Sal e inténtalo de nuevo con otra configuración de red.
 w	808	61dc48be26093af0	Se perdió la conexión de red.
 w	809	f6fd99b753466f51	El dispositivo de red se ha desconectado.
 w	810	a9c772dfffafbd9e	Esto cerrará tu conexión de red. ¿Seguro que quieres continuar?
@@ -743,7 +745,7 @@ w	826	5b14cf4d17d0e73b	Comando no reconocido
 w	828	ab57d9e287293454	Error: nombre inválido
 w	829	4d3cb04ad1cc314a	Error: el nombre ya está en uso
 w	830	0f595a56809efa0a	Despedir mascota
-w	831	abecfb50bc2cdba2	Carrera ráp.
+w	831	abecfb50bc2cdba2	Carrera veloz
 w	832	34a4b9f413cdf77c	Ciclo día-noche
 w	833	cf582063374820d1	Luz personal
 w	835	0de6238f20a96f66	Error de gremio
@@ -802,8 +804,9 @@ w	899	2a1c3acd37add00e	Elegir servidor
 w	900	c8da3cc71de63832	Usuario
 w	901	f6e1665c7022a1f8	Contraseña
 w	902	5afcaa918bbb91b2	Servidor
-w	903	34e354eecc67c15e	Dirección del serv.
+w	903	34e354eecc67c15e	Dirección servidor
 w	904	03f42eea72154959	Usuario
+w	909	d8f923198e0c5c6a	Fin
 w	910	82e87957c32a5e12	Miembro
 w	911	04159ae694088e67	Aire
 w	912	04e77eb150b64d4c	Ya has memorizado esta habilidad.
@@ -846,7 +849,7 @@ w	949	050b17f46b4ee3d8	Ocurrió un error al preparar la memory card (PS2) de la 
 w	950	51f2068fd1d10cfb	Error de autenticación
 w	951	f9371e4e6cee0917	Comprobando la memory card (PS2) de la ranura 1 para MEMORY CARD. No retires la memory card (PS2) ni reinicies o apagues la consola.
 w	952	3afbc487c554f99d	Error de comunicación
-w	953	8b6ecaa931b966ac	HDD diferente.
+w	953	8b6ecaa931b966ac	El HDD es diferente.
 w	954	d1399ad7e97f3dcb	La sesión en línea de DNAS caducó; reintentando.
 w	955	f64c8521df445c6c	%S no puede continuar sin una memory card (PS2) en la ranura 1 para MEMORY CARD.
 w	956	f0048742e045ae84	%S necesita 3,000 KB de espacio libre para guardar datos.
@@ -888,18 +891,18 @@ w	997	7c361cce58eb9a41	Privacidad
 w	998	359b4fd3ef13b8ff	Ignorar gritos
 w	999	08262e38b6c01fed	Restaurar gritos
 w	1000	8c326880fd177c7f	Asistir al líder
-w	1001	e42327b815e9664f	M.: pasiva
-w	1002	8a6e98ee8fa624db	M.: defensiva
-w	1003	54ce4a70be8f9412	M.: agresiva
-w	1004	24b4120eef56a4d5	M.: neutral
-w	1005	81c319135f9ec2de	M.: despedir
-w	1006	5cae7855d89ff5ee	M.: parar
-w	1007	fefc18a46b94f7d6	M.: atacar
+w	1001	e42327b815e9664f	Masc.: pasiva
+w	1002	8a6e98ee8fa624db	Masc.: defensiva
+w	1003	54ce4a70be8f9412	Masc.: agresiva
+w	1004	24b4120eef56a4d5	Masc.: neutral
+w	1005	81c319135f9ec2de	Masc.: despedir
+w	1006	5cae7855d89ff5ee	Masc.: parar
+w	1007	fefc18a46b94f7d6	Masc.: atacar
 w	1008	2f8d6945d575cefc	Ignorar gremio
 w	1009	cf296dadf609703e	Restaurar gremio
 w	1010	889331bb38ac62ab	Asistir objetivo
 w	1011	39a7354aa695962b	Dar objeto
-w	1012	828ebbed362c227c	Intenta más tarde
+w	1012	828ebbed362c227c	Inténtalo más tarde
 w	1013	878f003bcfb3e87e	Alternar NPC
 w	1014	6fc7ea8d52bcae09	Ese jugador todavía está cargando.
 w	1015	8af9bf1fbf41bc2a	Solo puedes invitar a jugadores.
@@ -912,7 +915,7 @@ w	1021	a6c38cb8c5ac61da	No tienes mascota.
 w	1022	9a73a77b05a4d0b9	%s todavía está cargando.
 w	1023	ecb5d3a89fd80bc0	%s ya está en tu grupo.
 w	1024	35cac84e3f6f1be3	Un administrador ha apagado el servidor.
-w	1025	d5bdce843142b950	Estado ayuda
+w	1025	d5bdce843142b950	Estado de ayuda
 w	1026	9fda59cb05ff9ebb	no está conectado.
 w	1027	2c4a06c92fdb5add	Nombre del gremio
 w	1028	7622be2b5d9eccc5	Estatuto del gremio
@@ -924,7 +927,7 @@ w	1033	5e43d8fe836e619b	Fin espionaje
 w	1035	1ee4fc834a4cd7af	Quitar 1 deuda
 w	1036	dffb68414083dd4f	Quitar toda la deuda
 w	1037	7e79723ed007f20b	Disolver gremio
-w	1038	b9faec5f1c829f0c	Disolver gremio: ingresa el nombre de un miembro del gremio
+w	1038	b9faec5f1c829f0c	Disolver gremio: introduce el nombre de un miembro del gremio
 w	1039	c5bd76e2005e1d17	CONTROLES
 w	1040	3206621315ca57b6	SALIR
 w	1041	b908072483257561	Un administrador del servidor ha disuelto el gremio.
@@ -937,7 +940,7 @@ w	1195	d536bca3947d9f14	Debes elegir a un miembro del grupo para seguirlo.
 w	1196	61b19675db2a59a5	Te superan. No es buena idea volver a atacar.
 w	1197	48e186fb300e5464	Hora
 w	1198	cd93bdcb7863611a	Alarma
-w	1199	591e3ff890a16e95	Ingresa el tiempo de juego en HH:MM
+w	1199	591e3ff890a16e95	Introduce el tiempo de juego en HH:MM
 w	1200	d39b650354f69689	Alarma programada para dentro de %d hora(s) y %d minuto(s).
 w	1201	132d68ed047b705c	Saludos. Esta es la alarma del juego que pediste.  Llevas jugando %02d:%02d horas desde que la pediste.
 w	1202	d33cf996b3709165	Alarma desactivada.
@@ -950,14 +953,14 @@ w	1208	3ec069de9b6abf64	Cuenta cancelada correctamente
 w	1209	bedadb19c054cdc2	Agregar tarjeta de juego
 w	1210	223022508c063aab	Dirección:
 w	1211	48f7aeb7316f2a97	¿Seguro que quieres cancelar tu cuenta?  Ya no podrás jugar EverQuest Online Adventures.
-w	1212	b5527180d0797d1f	¿Seguro que quieres desconectarte?  Esto cortará tu conexión de red.  Presiona |x para desconectarte o |t para seguir conectado.
+w	1212	b5527180d0797d1f	¿Seguro que quieres desconectarte?  Esto cortará tu conexión de red.  Pulsa |x para desconectarte o |t para mantener la conexión.
 w	1213	9d8937c66a1e6847	Página incorrecta
 w	1214	ef3837b8ca2645e8	Datos de pago
 w	1215	0a05b29a867ee3fd	Método de pago
 w	1216	efa95066f85e65e7	Plan de pago:
-w	1217	4e9ad6f6a4347748	Día de nacim.
-w	1218	eab5e2bcd85023fc	Mes de nacim.
-w	1219	77f9883ba67c4d47	Año de nacim.
+w	1217	4e9ad6f6a4347748	Día nacimiento
+w	1218	eab5e2bcd85023fc	Mes nacimiento
+w	1219	77f9883ba67c4d47	Año nacimiento
 w	1220	92013183712ed420	Cancelar cuenta
 w	1221	bf165180a8c12850	N.º tarjeta:
 w	1222	f9963b24a2f7800d	Tipo tarjeta:
@@ -982,7 +985,7 @@ w	1240	9cf7402fe920f7d1	País
 w	1241	321c03399a143242	Crear cuenta
 w	1242	416dd960aa6841f7	Crear usuario
 w	1243	a53e417e842dc416	Datos de tarjeta
-w	1244	49d9f0805e17f262	Tarj. de crédito
+w	1244	49d9f0805e17f262	Tarjeta crédito
 w	1245	7e336ae576640a94	La contraseña actual no es correcta.
 w	1246	6441545b3926728b	Contraseña actual:
 w	1247	a7166e0e1d66de5d	Plan actual:
@@ -991,12 +994,12 @@ w	1249	9423d70d9d37f49e	Atención al cliente
 w	1250	05c5850afbd19d76	No cancelar la cuenta
 w	1251	84a496f651763183	No gastar esta tarjeta de juego
 w	1252	ed0fdd07ca05c131	Descargando las suscripciones disponibles, espera un momento.
-w	1253	31deab535d0ef070	Correo electrónico
-w	1254	2e3cc30841b394da	Ocurrió un error al actualizar los datos de tu cuenta.  Intenta más tarde.
+w	1253	31deab535d0ef070	Correo
+w	1254	2e3cc30841b394da	Ocurrió un error al actualizar los datos de tu cuenta.  Inténtalo más tarde.
 w	1255	6cc298918ea3d50d	Clave de cuenta
-w	1256	643c831208feab21	Ingresar tarjeta
+w	1256	643c831208feab21	Introducir tarjeta
 w	1257	752003e234b0b3da	Código de alquiler
-w	1258	c01826a30720de08	Ingresa tu usuario y contraseña para iniciar sesión. Si no tienes usuario, elige la opción Crear usuario. Si olvidaste tu contraseña, elige la opción Olvidé mi contraseña.
+w	1258	c01826a30720de08	Introduce tu usuario y contraseña para iniciar sesión. Si no tienes usuario, elige la opción Crear usuario. Si olvidaste tu contraseña, elige la opción Olvidé mi clave.
 w	1260	4b9ddf18e37d479e	Noticias EQOA
 w	1261	1689516ccc1f0dc0	Error al cancelar la cuenta
 w	1262	cbad28889386dad0	Error al descargar la lista de suscripciones.
@@ -1004,8 +1007,8 @@ w	1264	1ae864cde45fe82f	Error, contenido de página inválido
 w	1265	db9646e77fc8647e	Mes de venc.:
 w	1266	7d183a695cece583	Año de venc.:
 w	1267	2c57913ffd36d298	Nombre
-w	1268	6e5fcf02ba4abee7	Olvidé mi contraseña
-w	1269	4a8b4010d0e99e9f	Tarj. de juego
+w	1268	6e5fcf02ba4abee7	Olvidé mi clave
+w	1269	4a8b4010d0e99e9f	Tarjeta juego
 w	1270	ba5daeeac7ffe5c0	Tarjeta no encontrada
 w	1271	8a6c0085cb6c64a0	Género
 w	1272	1d86433a0c6e744a	Pedir ayuda
@@ -1015,7 +1018,7 @@ w	1275	7f2d086e6f0d3cc4	Obteniendo noticias...
 w	1276	f7e82cdbcacab21e	Estoy en la beta de EQOA
 w	1277	00077fdf181ffa24	Crear ID
 w	1278	991ebfd7aa9ddd13	Si participas en la beta de EQOA, elige Estoy en la beta de EQOA.  Si no participas en la beta de EQOA, sal ahora.
-w	1279	89d2009712fee119	Si quieres cambiar tu contraseña, ingresa la anterior en el campo Contraseña actual. Luego ingresa la nueva en los campos Contraseña nueva y Repite la contraseña nueva.
+w	1279	89d2009712fee119	Si quieres cambiar tu contraseña, introduce la anterior en el campo Contraseña actual. Luego introduce la nueva en los campos Contraseña nueva y Repite la contraseña nueva.
 w	1280	7cf2d2e0d81bbdaa	Si quieres gastar esta tarjeta de juego, elige el botón Gastar esta tarjeta de juego.
 w	1281	4376145db55d0c95	Si quieres pagar con tarjeta de crédito, elige el botón Tarjeta de crédito.  Si quieres pagar con tarjeta de juego, elige el botón Tarjeta de juego.  El primer mes es gratis para las cuentas nuevas, pero se requieren los datos de pago.
 w	1282	2c21c8bfb6ac6262	Si quieres informar de un problema a atención al cliente, elige 'Pedir ayuda'.  Si quieres ver el estado de tus tickets, elige 'Estado de ayuda'.
@@ -1026,7 +1029,7 @@ w	1286	adfd12126c8e066d	Correo electrónico inválido
 w	1287	57d517610dd6cb48	Tarjeta inválida
 w	1288	ebc233ed86ce990c	Datos inválidos
 w	1289	5a7215d053c92b2f	Clave inválida
-w	1290	da96bcbf422ea74f	Clave inválida; verifica que la hayas ingresado tal cual.
+w	1290	da96bcbf422ea74f	Clave inválida; verifica que la hayas escrito tal cual.
 w	1291	c65e5c6154c7820f	Contenido de página inválido
 w	1292	7f4c8b95cccfcd39	Contraseña inválida
 w	1293	14f790e07156d2a4	Código postal inválido
@@ -1044,25 +1047,25 @@ w	1304	86cfce44f9bad6dc	Inicial 2.º nombre
 w	1305	c2370c8a2c409dc2	Faltan parámetros.
 w	1306	c79025c32c19986c	Red desconectada
 w	1307	42cb9918901f79d8	Contraseña nueva:
-w	1308	55c2b619d6561f7c	Las contraseñas nuevas no coinciden.  Ingresa la misma contraseña dos veces.
-w	1309	c9713f788cd1dfca	Aún no se ha ingresado ninguna clave de cuenta.  ¿Ingresaste una clave equivocada?
-w	1310	715c8354fa25492e	Uno o más de los datos que ingresaste son inválidos.  Están resaltados en rojo.  Corrígelos y vuelve a enviarlos.
+w	1308	55c2b619d6561f7c	Las contraseñas nuevas no coinciden.  Introduce la misma contraseña dos veces.
+w	1309	c9713f788cd1dfca	Aún no se ha introducido ninguna clave de cuenta.  ¿Introdujiste una clave equivocada?
+w	1310	715c8354fa25492e	Uno o más de los datos que introdujiste son inválidos.  Están resaltados en rojo.  Corrígelos y vuelve a enviarlos.
 w	1311	c673285805cec2c5	La contraseña solo puede tener letras y números.
 w	1312	a8068d00f3198a34	El usuario solo puede tener letras y números.
 w	1313	ab69e022bf9f8e2f	Recuperar contraseña
-w	1314	5c5e14f4d7e0e852	Las contraseñas no coinciden.  Ingresa la misma contraseña dos veces.
+w	1314	5c5e14f4d7e0e852	Las contraseñas no coinciden.  Introduce la misma contraseña dos veces.
 w	1315	b5c8d6dbaca139e1	Jugar EverQuest Online Adventures
-w	1316	670cc738dd33ea93	Ingresa los datos de pago para crear una suscripción nueva.
-w	1317	70908848fbacda26	Ingresa en el campo de texto el número de la tarjeta de juego que compraste.  Si el número está impreso con espacios, no los ingreses.
-w	1318	58710ab2c29b5460	Ingresa tu código de alquiler en el campo de texto.
-w	1319	f71c950420f7e7c8	Para activar tu cuenta, ingresa la clave que aparece en la portada de tu manual de EverQuest Online Adventures.  También puedes ingresar una clave de alquiler o promocional para jugar.
-w	1320	2515de7d550ff712	Ingresa estos datos exactamente como lo hiciste al registrarte.  Si no diste un correo electrónico al registrarte, llama al 1-858-537-0898
-w	1321	5eb7e4c59935be3b	Ingresa los datos de tu tarjeta de crédito.
-w	1322	aa40ac3ec48c0c15	Ingresa el número de tu tarjeta de crédito y la dirección de facturación asociada.  No hace falta poner espacios en el número de la tarjeta.
-w	1323	eeae93c4f39da2c0	Ingresa tus datos para crear una cuenta.  Todos los campos son obligatorios excepto Correo electrónico, aunque ingresarlo facilitará mucho cualquier gestión futura con atención al cliente.
-w	1324	1d79aa51cb65de8c	Ingresa tus datos para crear una cuenta.  Escribe la misma contraseña en los campos Contraseña y Repite la contraseña.  Todos los campos son obligatorios excepto Inicial 2.º nombre.
-w	1325	a522f2d107885b2a	Ingresa tus datos actualizados.  Todos los campos son obligatorios excepto Correo electrónico, aunque ingresarlo facilitará mucho cualquier gestión futura con atención al cliente.
-w	1326	c760d698011ba303	Vuelve a ingresar el número de tu tarjeta de crédito.  Usa solo números, sin espacios
+w	1316	670cc738dd33ea93	Introduce los datos de pago para crear una suscripción nueva.
+w	1317	70908848fbacda26	Introduce en el campo de texto el número de la tarjeta de juego que compraste.  Si el número está impreso con espacios, no los pongas.
+w	1318	58710ab2c29b5460	Introduce tu código de alquiler en el campo de texto.
+w	1319	f71c950420f7e7c8	Para activar tu cuenta, introduce la clave que aparece en la portada de tu manual de EverQuest Online Adventures.  También puedes introducir una clave de alquiler o promocional para jugar.
+w	1320	2515de7d550ff712	Introduce estos datos exactamente como lo hiciste al registrarte.  Si no diste un correo electrónico al registrarte, llama al 1-858-537-0898
+w	1321	5eb7e4c59935be3b	Introduce los datos de tu tarjeta de crédito.
+w	1322	aa40ac3ec48c0c15	Introduce el número de tu tarjeta de crédito y la dirección de facturación asociada.  No hace falta poner espacios en el número de la tarjeta.
+w	1323	eeae93c4f39da2c0	Introduce tus datos para crear una cuenta.  Todos los campos son obligatorios excepto Correo, aunque darlo facilitará mucho cualquier gestión futura con atención al cliente.
+w	1324	1d79aa51cb65de8c	Introduce tus datos para crear una cuenta.  Escribe la misma contraseña en los campos Contraseña y Repite la contraseña.  Todos los campos son obligatorios excepto Inicial 2.º nombre.
+w	1325	a522f2d107885b2a	Introduce tus datos actualizados.  Todos los campos son obligatorios excepto Correo, aunque darlo facilitará mucho cualquier gestión futura con atención al cliente.
+w	1326	c760d698011ba303	Vuelve a introducir el número de tu tarjeta de crédito.  Usa solo números, sin espacios
 w	1327	3039408fb55ba92d	Elige tu plan de pago en el menú desplegable.  El primer mes de suscripción es gratis para las cuentas nuevas, pero se requieren los datos de pago.
 w	1328	c9446ac9849aa293	Código postal
 w	1329	dd873fb56a691505	Comprando
@@ -1083,21 +1086,21 @@ w	1343	305ec25c366bf539	Suscripción comprada
 w	1344	89fc02a4a0fc2b31	Contraseña cambiada correctamente
 w	1345	f5b120ec8fdb4b13	Los datos de tu cuenta se actualizaron correctamente
 w	1346	3e8387be9f6ffc99	Cuenta suspendida
-w	1347	f62cf254049d347c	La dirección que ingresaste es demasiado larga.  Abréviala.
-w	1348	07613aa8f57f4ff9	El nombre de la ciudad que ingresaste es demasiado largo.  Abrévialo.
-w	1349	0311e4b3dabeec83	El país que ingresaste es inválido o no coincide con el estado y el código postal.
+w	1347	f62cf254049d347c	La dirección que introdujiste es demasiado larga.  Abréviala.
+w	1348	07613aa8f57f4ff9	El nombre de la ciudad que introdujiste es demasiado largo.  Abrévialo.
+w	1349	0311e4b3dabeec83	El país que introdujiste es inválido o no coincide con el estado y el código postal.
 w	1350	8f193ddc05f584c4	La tarjeta de crédito fue rechazada por un problema con el banco.
 w	1351	b2ddc770cf83d8bc	La tarjeta de crédito fue rechazada.
-w	1352	9a2f3d6d97b417ec	La fecha de vencimiento que ingresaste es inválida.
-w	1353	33924fb7f5eec64c	Los datos que ingresaste no coinciden con nuestros registros.  Llama a atención al cliente.
+w	1352	9a2f3d6d97b417ec	La fecha de vencimiento que introdujiste es inválida.
+w	1353	33924fb7f5eec64c	Los datos que introdujiste no coinciden con nuestros registros.  Llama a atención al cliente.
 w	1354	f69e540c2fcefb30	El código postal debe tener 5 caracteres, todos números (ej. 92128)
 w	1355	0c8aae87b029d713	La compra no se completó.  Verifica que todos los datos de pago sean correctos.  Si el problema continúa, prueba con otra tarjeta.
 w	1356	d72f1dc0e9389773	La suscripción ya está cerrada.
-w	1357	3c751f8e45241457	El código postal que ingresaste es inválido.
+w	1357	3c751f8e45241457	El código postal que introdujiste es inválido.
 w	1358	9855ddbabae4294f	Esta tarjeta de juego ya se ha gastado.
 w	1359	eb10ac8a4d487858	Esta clave está bloqueada
 w	1360	95ba020d4ae0a141	Esta clave no es una clave de %S
-w	1361	20e2dae89583515a	En esta página puedes cambiar tu contraseña, cambiar tus datos de pago o cancelar tu cuenta. Si olvidaste tu contraseña, no podrás cambiarla aquí.  Vuelve a la página principal y elige el botón Olvidé mi contraseña
+w	1361	20e2dae89583515a	En esta página puedes cambiar tu contraseña, cambiar tus datos de pago o cancelar tu cuenta. Si olvidaste tu contraseña, no podrás cambiarla aquí.  Vuelve a la página principal y elige el botón Olvidé mi clave
 w	1362	62f441341b4e6d73	Para gastar otra tarjeta de juego en esta cuenta, elige 'Agregar tarjeta de juego'.  Si quieres pagar esta cuenta con tarjeta de crédito, elige 'Usar tarjeta de crédito'.
 w	1364	229ef62c0333e03d	Error desconocido al iniciar sesión.
 w	1365	12b78ab77a6d79b1	Actualizar datos de cuenta
@@ -1113,9 +1116,9 @@ w	1374	0e69d795edf50d9a	Clave válida, comprobando datos de suscripción
 w	1375	40be54461e4c4552	Eres cliente de alquiler, no se te cobrará.
 w	1376	613bc761f5b17bb0	Vas a crear un usuario y una contraseña nuevos.  Anótalos y guárdalos en un lugar seguro.  Los empleados de Sony nunca te pedirán que reveles tu contraseña.
 w	1377	4e7dc6248e3db479	Estás en un período de alquiler y no puedes actualizar los datos de pago.
-w	1378	74f540fe61532ff3	No tienes una suscripción a EQOA; ingresa los datos de pago para suscribirte
+w	1378	74f540fe61532ff3	No tienes una suscripción a EQOA; introduce los datos de pago para suscribirte
 w	1379	0a66f4e3422c573f	No tienes una suscripción a EQOA
-w	1380	cb16778327bd8ff5	No tienes una cuenta activa de %S.  Ingresa los datos de pago para comprar una suscripción
+w	1380	cb16778327bd8ff5	No tienes una cuenta activa de %S.  Introduce los datos de pago para comprar una suscripción
 w	1381	e43dc1f726c97980	Te quedan %i días en tu cuenta.  Si quieres seguir jugando EQOA después de ese plazo, actualiza tu pago.
 w	1382	90cbc68bd4dceae9	Ya has cancelado tu cuenta.  No puedes cancelarla otra vez.
 w	1383	746daad59005b629	No has configurado tu método de pago.  Elige uno
@@ -1130,13 +1133,13 @@ w	1391	cc58b05f98a65fa6	Tu correo electrónico no contiene un '.'
 w	1392	cda5c05f99c15c24	Tu correo electrónico no contiene una '@'
 w	1393	4d7af7e5874765f0	Tu correo electrónico termina en '.'
 w	1394	5bf5abe7a81f2967	No se pudo iniciar sesión.  Si no tienes cuenta, elige el botón Crear usuario
-w	1395	a377a0af7a6e0103	Se perdió tu conexión de red.  Presiona |x para volver a la pantalla de configuración.
+w	1395	a377a0af7a6e0103	Se perdió tu conexión de red.  Pulsa |x para volver a la pantalla de configuración.
 w	1396	f6863e9d3fca816b	Te enviamos tu nueva contraseña por correo electrónico.
-w	1397	8fcc132c3edf74b9	Tu período de alquiler ha terminado.  Ingresa una nueva clave de alquiler o una clave de cuenta.
-w	1398	69cbac8d356a058f	Tu suscripción está cerrada.  Ingresa los datos de pago para reactivar la cuenta
+w	1397	8fcc132c3edf74b9	Tu período de alquiler ha terminado.  Introduce una nueva clave de alquiler o una clave de cuenta.
+w	1398	69cbac8d356a058f	Tu suscripción está cerrada.  Introduce los datos de pago para reactivar la cuenta
 w	1399	4e6dc6b72b6a6dd9	Tu suscripción ya es gratuita.
-w	1400	d7947c0de54402b1	Tu prueba ha terminado.  Ingresa los datos de pago para crear una suscripción a %S.
-w	1401	39fdc32a19238f3c	Tu período de prueba ha terminado.  Tendrás que ingresar los datos de pago para seguir jugando
+w	1400	d7947c0de54402b1	Tu prueba ha terminado.  Introduce los datos de pago para crear una suscripción a %S.
+w	1401	39fdc32a19238f3c	Tu período de prueba ha terminado.  Tendrás que introducir los datos de pago para seguir jugando
 w	1402	7b2ad131b7be02d8	Hora de alarma inválida.
 w	1403	f455b958f61832a4	Info objetivo
 w	1404	7eed26c5361a2f82	Acción del objetivo
@@ -1164,7 +1167,7 @@ w	1466	0450e62ca1882c05	Tu caña necesita reparación
 w	1467	af63b1436123eb22	Congelar
 w	1468	397f9eb7345df3a2	Congelar: nombre del jugador
 w	1469	c646378ad3ee7913	Enviar reporte
-w	1470	d3f480fa87fee497	Reportar acoso: ingresa el nombre del jugador
+w	1470	d3f480fa87fee497	Reportar acoso: introduce el nombre del jugador
 w	1471	3e14870f77861393	No puedes reportarte a ti mismo por acoso
 w	1472	b7a03bc70c43a663	¿Seguro que quieres reportar a este jugador por acoso? (Esto envía tu registro de conversación a atención al cliente de Sony Online Entertainment)
 w	1473	4814e72ded89ed22	Oficio
@@ -1185,11 +1188,11 @@ w	1487	2857fb0d28cdfa50	Electro
 w	1488	c416c97e0d3218b3	Oro
 w	1489	de6ae01f9b449355	Platino
 w	1490	d4c0aa4aee3ce5d1	Adamantita
-w	1491	c7e6ac1b9d2cc5ba	Mitril
 w	1492	b057fd493968608a	Hierro crudo
 w	1493	743a04846fe21f0a	Latón
-w	1494	f3f656efbc685a8e	Piel pétrea
+w	1494	f3f656efbc685a8e	Cuero pétreo
 w	1495	e9389bf6c05b727d	Acero Combine
+w	1496	a09f48cd186cbc2d	Brelio
 w	1497	a05f071918cdb448	Seralita
 w	1498	6469a02a53a5c0c1	Abedul
 w	1499	f9fcc119a048b13f	Fresno
@@ -1200,13 +1203,13 @@ w	1503	d8f218198e062b0b	Olmo
 w	1504	5f4c040b5b6f3246	Arce
 w	1505	0737540edcfd7560	Sicómoro
 w	1506	3044b819bfaea412	Roble
-w	1507	f182f7c9315eb87a	Palo fierro
+w	1507	f182f7c9315eb87a	Palo de hierro
 w	1508	f299a0199c760e22	Pelaje
 w	1509	3a5a9cdd55c72d82	Algodón
 w	1510	9b0c100237f7edf0	Lana
-w	1511	786d3c65d169a498	Piel raída
+w	1511	786d3c65d169a498	Pellejo andrajoso
 w	1512	3529ffd86114e843	Cáñamo
-w	1513	9df212d89cab196d	Piel
+w	1513	9df212d89cab196d	Pellejo
 w	1514	0a87a67820968321	Ramio
 w	1515	ee49be1ab54951fb	Gamuza
 w	1516	9ffe1bbe64712bf1	Lona
@@ -1217,7 +1220,7 @@ w	1520	78b58524e7bcb1a4	Seda
 w	1521	229d418ce39505f3	Nobuk
 w	1522	3aab55e5588da3e1	Sarga élfica
 w	1523	df8c66e15b7d747a	Cuero del valle
-w	1524	c7edb6e4642e931b	Seda de mitril
+w	1524	c7edb6e4642e931b	Seda de mithril
 w	1525	6ad32c37ab8fda00	Crear objeto
 w	1526	149ce29007baef52	Agua salada
 w	1527	03138904a8bf8938	Agua dulce
@@ -1268,13 +1271,13 @@ w	1571	3834f179af71ce47	Ingredientes
 w	1572	d63296e0333f2a66	Reactivos
 w	1573	635f3a3e30c35450	equipado
 w	1574	82f4128efb68dd8d	Nivel del producto
-w	1575	41940d416fae82ef	Atrib. producto
+w	1575	41940d416fae82ef	Atributos producto
 w	1576	4e2425f5e8b5fcde	Canción 6
 w	1577	4e2426f5e8b5fe91	Canción 7
 w	1578	4e241ff5e8b5f2ac	Canción 8
 w	1579	4e2420f5e8b5f45f	Canción 9
 w	1580	7d7360da6d450525	Canción 10
-w	1581	e3054c9da38bdcc0	Ingresa los datos de tu tarjeta de crédito.  Si eres de Canadá, elige 'OT - Other (Non USA)' como estado.
+w	1581	e3054c9da38bdcc0	Introduce los datos de tu tarjeta de crédito.  Si eres de Canadá, elige 'OT - Other (Non USA)' como estado.
 w	1582	35b0acfe0f5d6373	Clave de cuenta
 w	1583	823cb8d55246e801	Armero (armaduras)
 w	1584	b7b291025b592d4c	Armero (armas)
@@ -1302,13 +1305,13 @@ w	1606	80d5b17dd18fbc70	Ningún servidor está disponible en este momento.
 w	1607	12f6b3b9aa6fe76c	Recomendado
 w	1608	9c13a2548d254014	Listo
 w	1609	6e1a51fd91b25b64	¡Error al guardar!
-w	1610	027753842e39f1b9	Revisa la memory card (PS2) de la ranura 1 para MEMORY CARD e intenta de nuevo.
+w	1610	027753842e39f1b9	Revisa la memory card (PS2) de la ranura 1 para MEMORY CARD e inténtalo de nuevo.
 w	1611	cdf3f702415870d4	No se pueden guardar las opciones porque no hay una memory card (PS2) insertada en la ranura 1 para MEMORY CARD.
 w	1612	6211307f75ab5e8f	No se pueden guardar las opciones porque se cambió la memory card (PS2) de la ranura 1 para MEMORY CARD.
 w	1613	31580862b8fe69c2	¿Quieres continuar sin guardar?
 w	1614	8df272d2717513f9	Selección de idioma
 w	1615	68d3b01e09834c43	Guardando las opciones del juego. No retires la memory card (PS2) ni reinicies o apagues la consola.
-w	1616	893d7e611c2ac71e	¡Error al guardar! Revisa la memory card (PS2) de la ranura 1 para MEMORY CARD e intenta de nuevo.
+w	1616	893d7e611c2ac71e	¡Error al guardar! Revisa la memory card (PS2) de la ranura 1 para MEMORY CARD e inténtalo de nuevo.
 w	1617	28b091c788d85a62	Subasta
 w	1618	db39578b5ec654da	¡Subiste de rango en Creación de armaduras!
 w	1619	06a86889e2f322c1	¡Subiste de rango en Creación de armas!
@@ -1317,7 +1320,7 @@ w	1621	576eb503a0792469	¡Subiste de rango en Carpintería!
 w	1622	de74d2de86a58398	¡Subiste de rango en Sastrería!
 w	1623	a4e930a8fef08b9a	¡Subiste de rango en Alquimia!
 w	1624	1a7a6ef21bcede97	No se pudo conectar a la red.
-w	1625	c7285a103357cd59	Revisa las conexiones e intenta de nuevo.
+w	1625	c7285a103357cd59	Revisa las conexiones e inténtalo de nuevo.
 w	1626	03c497d44b58ea3f	No hay una memory card (PS2) insertada.
 w	1627	3df7556c60641a58	Has ganado %d puntos de maestría.
 w	1628	efb5f8192ebae581	Has ganado 1 punto de maestría.
@@ -1328,10 +1331,10 @@ w	1632	7f1ddcb86cf7c67f	No indicaste un destinatario.
 w	1633	2b36598809597bc6	Guardar opciones
 w	1634	268ecd1cef45a9a8	¿Seguro?
 w	1635	5092694117d64920	Configurar red
-w	1636	5fb5f9ff68085833	El servidor de autenticación de red está ocupado. Intenta más tarde.
+w	1636	5fb5f9ff68085833	El servidor de autenticación de red está ocupado. Inténtalo más tarde.
 w	1637	74ed45e7da55ae87	Este título no está en servicio.
 w	1638	e0111fbeda832418	El servidor de autenticación de red no está en servicio.
-w	1639	55722bbf0f62cb5e	Se agotó el tiempo de conexión con el servidor de autenticación de red. Intenta más tarde.
+w	1639	55722bbf0f62cb5e	Se agotó el tiempo de conexión con el servidor de autenticación de red. Inténtalo más tarde.
 w	1640	ca5f2c233b19c70e	Ocurrió un error del sistema de autenticación de red.
 w	1641	ef3ef8551054aaf1	Ocurrió un error de descarga.
 w	1642	a16a731a5f7830de	Ocurrió un error en los datos de hardware de la PlayStation(r)2.
@@ -1345,18 +1348,18 @@ w	1652	55dcf7b7c26ac4d6	Maestrías
 w	1655	6de3b4f17bdcdc4c	Arquetipo
 w	1656	58c8b146fd018813	Clase maestra
 w	1657	e877235ec99ce697	Inspeccionar
-w	1658	18270756a35c280d	Ptos. de maestría
+w	1658	18270756a35c280d	Puntos de maestría
 w	1659	38c6db7c7aaa7dc1	Requisitos
-w	1660	a027ab492330f24f	Debes ingresar una clave de cuenta de EverQuest Online Adventures: Frontiers para jugar Frontiers.
-w	1661	a3d39a318b7eff8c	Aunque estás registrado para jugar EverQuest Online Adventures: Frontiers, no estás usando un disco de Frontiers. Por eso, algunas características de Frontiers estarán restringidas. Si quieres acceso completo a Frontiers, inserta una copia de EverQuest Online Adventures: Frontiers y reinicia tu consola.
-w	1662	c5def71ec0df6d52	Aunque estás registrado para jugar EverQuest Online Adventures: Frontiers, no estás usando un disco de Frontiers. No puedes acceder a personajes que estén en zonas de Frontiers o tengan allí su punto de retorno. Si quieres acceso completo a Frontiers, inserta una copia de EverQuest Online Adventures: Frontiers y reinicia tu consola.
+w	1660	a027ab492330f24f	Debes introducir una clave de cuenta de EverQuest Online Adventures: Frontiers para jugar Frontiers.
+w	1661	a3d39a318b7eff8c	Aunque tu cuenta incluye EverQuest Online Adventures: Frontiers, no estás usando un disco de Frontiers. Por eso, algunas características de Frontiers estarán restringidas. Si quieres acceso completo a Frontiers, inserta una copia de EverQuest Online Adventures: Frontiers y reinicia tu consola.
+w	1662	c5def71ec0df6d52	Aunque tu cuenta incluye EverQuest Online Adventures: Frontiers, no estás usando un disco de Frontiers. No puedes acceder a personajes que estén en zonas de Frontiers o tengan allí su punto de retorno. Si quieres acceso completo a Frontiers, inserta una copia de EverQuest Online Adventures: Frontiers y reinicia tu consola.
 w	1663	31bcb2b3c3956caa	Comprar maestría
 w	1664	07c58465253eabd5	¿Seguro que quieres comprar esta maestría?
 w	1665	2d0eeb6ed891e94c	Quitar maestría
 w	1666	2f04c2c343c5f36f	¿Seguro que quieres quitar esta maestría?
 w	1667	43080cd2c1229fcf	Obteniendo receta
 w	1668	094d861e2dd56c74	Obteniendo recetas
-w	1669	e5da06730d1af460	No se pudieron autenticar el usuario y la contraseña. Verifica que los datos sean correctos e intenta de nuevo.
+w	1669	e5da06730d1af460	No se pudieron autenticar el usuario y la contraseña. Verifica que los datos sean correctos e inténtalo de nuevo.
 w	1670	adde9095fad3ee8b	%S necesita una memory card (PS2) formateada en la ranura 1 para MEMORY CARD con 3,000 KB de espacio libre para continuar.
 w	1671	b8e70e39a45b6fa8	El servidor DNAS no responde.
 w	1672	fc61c70d87a10ae3	Subastas
@@ -1367,17 +1370,17 @@ w	1676	7bd9675e12bbc936	Inspeccionar
 w	1677	85a54bdfcfa5fc16	Info de subasta
 w	1678	326efaa542242ee4	Buscar subastas
 w	1679	d7efe38f1f5912f3	Filtros de búsqueda
-w	1680	ef73fe18e351eb35	Palabras
+w	1680	ef73fe18e351eb35	Texto
 w	1681	c02a7a68cb690029	Nivel mín.
 w	1682	23ae26ac1ec2ceaf	Nivel máx.
-w	1683	301107725d0d4441	Tipo de equipo
-w	1684	9178a10eeb048c8a	Tipo de ataque
+w	1683	301107725d0d4441	Equipo
+w	1684	9178a10eeb048c8a	Ataque
 w	1685	7c07576e97d4ae46	Precio mín.
 w	1686	89c1c7bbf2a92a48	Precio máx.
 w	1687	9a21e7ed6d66f53f	(Minutos)
 w	1688	1f7698c061c208c9	Abierta
 w	1689	6dbbe2646b239ca5	Cerrada
-w	1690	432eeca5117f5f30	Del vendedor
+w	1690	432eeca5117f5f30	Vendedor
 w	1691	30c846da66b392d4	(12-72 h)
 w	1692	afec7f1a369755f0	Ant.
 w	1693	970de9ba0cf07677	Buscando
@@ -1388,7 +1391,7 @@ w	1697	165d2e19b108d9a0	Puja
 w	1698	8563cda82e6ee778	Fijar puja autom.
 w	1699	491c83817629a286	Enviar puja automática
 w	1700	091d3407b5b2f824	O
-w	1701	f7665a3a090feb8d	Adquirir ya por %d tunares
+w	1701	f7665a3a090feb8d	Adquirir ya por %d tunar
 w	1702	0d541dca2ce88599	Elige clase
 w	1703	82042c8d08d9dd7a	Elige raza
 w	1704	344730d2e88b821b	Elige tipo de equipo
@@ -1476,16 +1479,16 @@ w	1800	5d5653c9c611a2db	Olvidar todo
 w	1801	68c1474204ab5b97	Para jugar %S hay que crear un archivo de guardado en la memory card (PS2) (requiere 3000KB).
 w	1804	fb382ff91abdc616	Noticias de EQOA:Frontiers
 w	1805	19359b5453bce6f5	El control analógico (DUALSHOCK(r)2) se ha desconectado.
-w	1806	64ff42790b1569ba	El sistema de correo está ocupado.  Intenta más tarde.
+w	1806	64ff42790b1569ba	El sistema de correo está ocupado.  Inténtalo más tarde.
 w	1807	6e80f4120f258671	Advertencia: solo puedes tener una "Clase maestra" a la vez.
 w	1808	0306c263c186c2da	No indicaste un asunto.
-w	1809	65a431ec8a1c217e	La solicitud caducó. Intenta de nuevo.
+w	1809	65a431ec8a1c217e	Se agotó el tiempo de la solicitud. Inténtalo de nuevo.
 w	1810	e643f6f889d30db6	Espera, esto puede tardar unos momentos...
 w	1811	ecbe647873baa136	Obteniendo lista de maestrías
 w	1812	d736f660748cf0c2	Obteniendo info de maestría
 w	1813	6777524f05f0adf5	El logotipo de DNAS es una marca registrada de Sony Computer Entertainment Inc.
-w	1814	043b0f82df480401	No se detecta el control analógico (DUALSHOCK(r)2). Conecta un control analógico (DUALSHOCK(r)2) al puerto de control 1 y presiona el botón |x para continuar.
-u	   (postage {} tunar with anything attached)	   (franqueo de {} tunares con cualquier adjunto)
+w	1814	043b0f82df480401	No se detecta el control analógico (DUALSHOCK(r)2). Conecta un control analógico (DUALSHOCK(r)2) al puerto de control 1 y pulsa el botón |x para continuar.
+u	   (postage {} tunar with anything attached)	   (franqueo de {} tunar con cualquier adjunto)
 u	   |sTrack	   |sSeguir
 u	   |sUntrack	   |sNo seguir
 u	  Off	  No
@@ -1524,12 +1527,12 @@ u	, off on this server	, desactivado en este servidor
 u	, then {}	, luego {}
 u	, {} community markers	, {} marcadores de la comunidad
 u	/autocast: your auto slots; /autocast <slot number or spell name> [attack|buff|pet|heal|off]; /autocast on|off|clear. Right-click a quick-bar slot (long-press on touch, hold ○ or E a second) to turn it.	/autocast: tus ranuras automáticas; /autocast <slot number or spell name> [attack|buff|pet|heal|off]; /autocast on|off|clear. Haz clic derecho en una ranura de la barra rápida (pulsación larga en pantalla táctil, o mantén ○ o E un segundo) para cambiarla.
-u	/cast a1: the first gem on your first spell bar (a to d, 1 to 10). /cast u1: a utility slot (u1 to u8). /cast w1: a weapon set (w1 to w5, 5 bare hands). /cast <spell name> works too.	/cast a1: la primera gema de tu primera barra de hechizos (de a a d, de 1 a 10). /cast u1: una ranura de utilidad (de u1 a u8). /cast w1: un juego de armas (de w1 a w5; 5 es sin armas). /cast <spell name> también funciona.
+u	/cast a1: the first gem on your first spell bar (a to d, 1 to 10). /cast u1: a utility slot (u1 to u8). /cast w1: a weapon set (w1 to w5, 5 bare hands). /cast <spell name> works too.	/cast a1: la primera gema de tu primera barra de hechizos (de a a d, de 1 a 10). /cast u1: una ranura de utilidad (de u1 a u8). /cast w1: un conjunto de armas (de w1 a w5; 5 es sin armas). /cast <spell name> también funciona.
 u	/cast needs a slot, such as a1, u1 or w1	/cast necesita una ranura, como a1, u1 o w1
 u	/dps: the DPS meter's other view; /dps fight, /dps overall, /dps reset, /dps on, /dps off; /dps damage, /dps hps, /dps power, /dps taken (ranked by it), /dps columns	/dps: la otra vista del medidor DPS; /dps fight, /dps overall, /dps reset, /dps on, /dps off; /dps damage, /dps hps, /dps power, /dps taken (ordena por ese dato), /dps columns
 u	/focus: your target as your focus (again, or with no target, lets it go); /focus target targets it; /focus clear lets it go	/focus: tu objetivo pasa a ser tu foco (otra vez, o sin objetivo, lo suelta); /focus target lo elige como objetivo; /focus clear lo suelta
 u	/freecam: Freecam on or off; /freecam on, /freecam off	/freecam: activa o desactiva la cámara libre; /freecam on, /freecam off
-u	/macro opens the macro editor; /macro stop ends a macro that is running. Or open the quick chat (Z or L2), hold a direction, and choose Edit Action, then Macro.	/macro abre el editor de macros; /macro stop termina el macro en marcha. O abre el chat rápido (Z o L2), mantén una dirección y elige Editar acción y luego Macro.
+u	/macro opens the macro editor; /macro stop ends a macro that is running. Or open the quick chat (Z or L2), hold a direction, and choose Edit Action, then Macro.	/macro abre el editor de macros; /macro stop termina la macro en marcha. O abre el chat rápido (Z o L2), mantén una dirección y elige Editar acción y luego Macro.
 u	/macrogem: your macro gems; /macrogem clear <gem number>; /macrogem clear. To make one, hold a quick chat choice (Z or L2) and choose Put on Spell Bar, then click a spell bar slot, press its key, or select it and press Circle or E (Escape or Triangle lets it go). Hold a gem two seconds to move it; right-click away from the bars to drop it.	/macrogem: tus gemas de macro; /macrogem clear <gem number>; /macrogem clear. Para crear una, mantén una opción del chat rápido (Z o L2) y elige Poner en la barra; luego haz clic en una ranura de la barra, pulsa su tecla, o selecciónala y pulsa Círculo o E (Escape o Triángulo la suelta). Mantén una gema dos segundos para moverla; haz clic derecho fuera de las barras para quitarla.
 u	/stats: the Stat Window shown or hidden; /stats on, /stats off	/stats: muestra u oculta la ventana de atributos; /stats on, /stats off
 u	/track faction <name>: show a faction's standing on screen; /track off: stop; or pick one in the faction window (a faction's box, Track)	/track faction <name>: muestra en pantalla tu nivel con una facción; /track off: lo quita; o elige una en la ventana de facciones (el cuadro de la facción, Seguir)
@@ -1542,9 +1545,9 @@ u	< Off >	< No >
 u	< On >	< Sí >
 u	< Page	< Pág.
 u	<{}'s Mercenary>	<Mercenario de {}>
-u	A button macro (Options, Macros) can't start this one: press it yourself.	Un macro de botones (Opciones, Macros) no puede iniciar este: púlsalo tú.
-u	A camp	Un campam.
-u	A coach on no route of the coach map	Una diligencia sin ruta en el mapa de diligencias
+u	A button macro (Options, Macros) can't start this one: press it yourself.	Una macro de botones (Opciones, Macros) no puede iniciar esta: púlsala tú.
+u	A camp	Un campamento
+u	A coach on no route of the coach map	Un carruaje sin ruta en el mapa de carruajes
 u	A controller's button put here does what this key does, and no longer what it did in the game.	Un botón del control puesto aquí hace lo que hace esta tecla, y ya no lo que hacía en el juego.
 u	A danger	Un peligro
 u	A host name or an IPv4 address	Un nombre de host o una dirección IPv4
@@ -1552,6 +1555,8 @@ u	A landmark	Un hito
 u	A line for any tab wakes the chat	Una línea en cualquier pestaña despierta el chat
 u	A line for the tab shown wakes its pane	Una línea en la pestaña visible despierta su panel
 u	A marker needs a name of 2 to 40 letters: nothing was sent.	El marcador necesita un nombre de 2 a 40 letras: no se envió nada.
+u	A master looter can type /abandon to let every item on the corpse go to everyone.	El maestro despojador puede escribir /abandon para que todos los objetos del cadáver queden para todos.
+u	A master looter can type /assign and an item's number and a name to give that item away.	El maestro despojador puede escribir /assign, el número de un objeto y un nombre para entregar ese objeto.
 u	A mercenary keeps its book in its own order.	Un mercenario mantiene su libro en su propio orden.
 u	A mercenary stays in its owner's group: move its owner instead.	Un mercenario se queda en el grupo de su dueño: mueve a su dueño.
 u	A merchant	Un mercader
@@ -1559,6 +1564,11 @@ u	A new version is ready	Hay una versión nueva
 u	A note on it, or none: Enter sends it	Una nota, o ninguna: Enter lo envía
 u	A place	Un lugar
 u	A quest's place	Un lugar de misión
+u	A raid's leader can type /raidassist and a name to choose the main assist, and anyone can type /raidassist to assist them.	El líder de la banda puede escribir /raidassist y un nombre para elegir el asistente principal, y cualquiera puede escribir /raidassist para asistirlo.
+u	A raid's leader can type /raidhelper and a name to choose a helper who may invite and kick.	El líder de la banda puede escribir /raidhelper y un nombre para elegir un ayudante que pueda invitar y expulsar.
+u	A raid's leader can type /raidloot to choose free for all, need before greed or master looter.	El líder de la banda puede escribir /raidloot para elegir botín libre, necesidad sobre codicia o maestro despojador.
+u	A raid's leader or helper can type /raidkick and a name to take a member out of the raid.	El líder o un ayudante de la banda puede escribir /raidkick y un nombre para sacar a un miembro de la banda.
+u	A raid's leader or helper can type /raidswap and two names to trade those members' groups.	El líder o un ayudante de la banda puede escribir /raidswap y dos nombres para intercambiar los grupos de esos miembros.
 u	A stick pushed past the run's edge ends it.	Empujar un stick más allá del borde de carrera lo termina.
 u	A way to travel	Una forma de viajar
 u	A/D Keys	Teclas A/D
@@ -1566,20 +1576,24 @@ u	AGI MAX	AGI MÁX.
 u	ARCANE RESIST	RES. ARCANA
 u	Abandon	Abandonar
 u	Abandon this corpse's loot? Anyone may then loot anything on it, and you are no longer its master looter.	¿Abandonar el botín de este cadáver? Cualquiera podrá saquear lo que tenga, y dejarás de ser su maestro despojador.
-u	Ability Bars	Barras de habil.
+u	Ability Bars	Barras habilidades
 u	Accept	Aceptar
 u	Accessibility	Accesibilidad
 u	Account full ({} sets)	Cuenta llena ({} perfiles)
-u	Acquire now for %d Tunar	Adquirir ya por %d tunares
+u	Acquire now for %d Tunar	Adquirir ya por %d tunar
 u	Action Bars	Barras de acción
+u	Action Menu	Menú de acciones
+u	Actions	Acción
 u	Active	Activo
 u	Active Tab	Activa
 u	Active effect	Efecto activo
 u	Add a Trigger	Agregar activador
+u	Add a note (optional)	Añade una nota (opcional)
 u	Add an alt of {}	Agregar un alt de {}
 u	Add to Instance	Agregar a instancia
 u	Address	Dirección
 u	Adds Abilities	Agrega habilidades
+u	Advanced Weather	Clima avanzado
 u	Adventure	Aventura
 u	Again, it closes the quick chat.	Otra vez cierra el chat rápido.
 u	Again, or Escape, closes it. With Extended's Map off it does nothing.	Otra vez, o Escape, lo cierra. Con el Mapa de Extendido desactivado no hace nada.
@@ -1587,40 +1601,45 @@ u	Aggressive	Agresiva
 u	Alchemist	Alquimista
 u	All	Todo
 u	All Quests	Todas
+u	All Shown	Todas
 u	All files	Todos
 u	All files | *	Todos | *
 u	Allow anyone in my group to invite	Permitir que cualquiera de mi grupo invite
 u	Also adjustable by dragging in Move HUD	También se ajusta arrastrando en Mover HUD
 u	Always	Siempre
-u	Always on in Heroic Raids	Siempre en bandas heroicas
+u	Always on in Heroic Raids	Siempre en incursiones heroicas
 u	Amber	Ámbar
-u	Ambient Effects	Efec. ambiente
+u	Ambient Effects	Ambiente
 u	Ambient Occlusion	Oclusión ambiental
 u	Android asks you to confirm, then closes the game to install it: open it again after.	Android te pide confirmar y luego cierra el juego para instalarla: ábrelo otra vez después.
 u	Announcement	Anuncio
 u	Another server	Otro servidor
-u	Another trigger: any one of them runs the macro (PCSX2's Shift+click).	Otro activador: cualquiera de ellos ejecuta el macro (el Shift+clic de PCSX2).
+u	Another trigger: any one of them runs the macro (PCSX2's Shift+click).	Otro activador: cualquiera de ellos ejecuta la macro (el Shift+clic de PCSX2).
 u	Answers	Respuestas
 u	Any Tab	Cualquiera
+u	Anyone	Cualquiera
 u	Applicants	Solicitudes
 u	Applicants ({})	Solicitudes ({})
 u	Applicants to {}: {}	Solicitudes para {}: {}
-u	Applied	Solicitó
+u	Applied	Solicitado
 u	Apply	Aplicar
-u	Apply to join	Pedir entrar
+u	Apply to join	Solicitar ingreso
 u	Apr	Abr
-u	Aqua	Agua
+u	Aqua	Aguamarina
 u	Are you interested in some of the great items I have for sale?	¿Te interesan algunos de los grandes objetos que tengo a la venta?
-u	Are you ready?	¿Listo?
+u	Are you ready?	¿Todo listo?
+u	Are you sure you want to cancel your account?  You will no longer be able to play Everquest Online Adventures: Frontiers	¿Seguro que quieres cancelar tu cuenta?  Ya no podrás jugar Everquest Online Adventures: Frontiers
 u	Armor	Armadura
 u	Arrows, WASD or drag Pan	Flechas, WASD o arrastrar Mover
 u	Art: Frontiers' (F9: the 2002 disc's)	Arte: el de Frontiers (F9: el del disco de 2002)
 u	Art: Frontiers' or 2002's	Arte: de Frontiers o de 2002
 u	Art: the 2002 disc's (F9: Frontiers')	Arte: el del disco de 2002 (F9: el de Frontiers)
-u	Asked too often: try again in a moment.	Demasiadas consultas: intenta en un momento.
+u	Ask	Pedir
+u	Asked too often: try again in a moment.	Demasiadas consultas: inténtalo en un momento.
 u	Assign	Asignar
 u	Assign to:	Asignar a:
 u	Assign {} to {}?	¿Asignar {} a {}?
+u	Assist	Asistir
 u	Assist Main Assist	Asistir al principal
 u	Assist Target	Asistir objetivo
 u	At level {}, {} CM{}	En el nivel {}, {} CM{}
@@ -1628,13 +1647,17 @@ u	Attach	Adjuntar
 u	Attach:	Adjuntar:
 u	Attack	Atacar
 u	Attack %4!	¡Ataquen a %4!
-u	Attack With Abilities	Atacar al usar hab.
+u	Attack With Abilities	Atacar con habilidad
 u	Attacks & Weapons	Ataques y armas
 u	Auction	Subasta
 u	Aug	Ago
 u	Auto Download	Descarga automática
 u	Auto Weapon Swap	Autocambio de arma
-u	Auto follows mode or contrast	Auto sigue el modo o el contraste
+u	Auto follows mode or contrast	Auto: modo o contraste
+u	Auto join	Unión auto
+u	Auto join: Off	Unión auto: no
+u	Auto join: On	Unión auto: sí
+u	Auto join: players who fit join without asking.	Unión auto: quienes encajen se unen sin pedirlo.
 u	Auto target is off.	Autoobjetivo desactivado.
 u	Auto target is on: with no target, the nearest creature fighting you (or your pet or group) is targeted.	Autoobjetivo activado: si no tienes objetivo, se elige la criatura más cercana que luche contra ti (o tu mascota o grupo).
 u	Auto-Cast	Autolanzar
@@ -1646,12 +1669,12 @@ u	Auto-Target	Autoobjetivo
 u	Auto-Target Swap	Cambiar autoobjetivo
 u	Auto-cast and auto target are off on this server.	El autolanzado y el autoobjetivo están desactivados en este servidor.
 u	Auto-cast can't tell when to use {}: type /autocast {} attack, buff, pet or heal.	El autolanzado no sabe cuándo usar {}: escribe /autocast {} attack, buff, pet o heal.
-u	Auto-cast can't use {}: you pay for it with your own health, and it could kill you.	El autolanzado no puede usar {}: se paga con tu propia vida y podría matarte.
+u	Auto-cast can't use {}: you pay for it with your own health, and it could kill you.	El autolanzado no puede usar {}: se paga con tu propia salud y podría matarte.
 u	Auto-cast is off: no slot is used by itself.	Autolanzado desactivado: ninguna ranura se usa sola.
 u	Auto-cast is on.	Autolanzado activado.
-u	Auto-cast is {}; {} auto slot{}.{}	Autolanzado: {}; ranuras en auto: {}{}.{}
-u	Auto-cast off: {} (you pay for it with your own health, and it could kill you).	Autolanzado desactivado: {} (se paga con tu propia vida y podría matarte).
-u	Auto-cast off: {}.	Autolanzado no: {}.
+u	Auto-cast is {}; {} auto slot{}.{}	Autolanzado: {}; {} ranura{} en auto.{}
+u	Auto-cast off: {} (you pay for it with your own health, and it could kill you).	Autolanzado desactivado: {} (se paga con tu propia salud y podría matarte).
+u	Auto-cast off: {}.	Autolanzado desactivado: {}.
 u	Auto-cast on: {} ({}, {}).	Autolanzado activado: {} ({}, {}).
 u	Auto-cast: every slot off.	Autolanzado: todas las ranuras desactivadas.
 u	Auto-cast: no ability "{}" on your bars.	Autolanzado: no hay ninguna habilidad "{}" en tus barras.
@@ -1664,7 +1687,7 @@ u	Back	Atrás
 u	Back off	No atacar
 u	Back off of %3.	Dejen de atacar a %3.
 u	Back saves your changes	Atrás guarda tus cambios
-u	Bag Sort	Orden bolsas
+u	Bag Sort	Orden de bolsas
 u	Bags	Bolsas
 u	Bags  {}/{}	Bolsas  {}/{}
 u	Bags Only	Solo bolsas
@@ -1673,6 +1696,7 @@ u	Bank Order	Orden de banco
 u	Banker	Banquero
 u	Bankers	Banqueros
 u	Bar	Barra
+u	Bar (spell bar)	Barra
 u	Bar 1	Barra 1
 u	Bar 1: slot 1	Barra 1: ranura 1
 u	Bar 1: slot 2	Barra 1: ranura 2
@@ -1695,19 +1719,21 @@ u	Bar 4: slot 2	Barra 4: ranura 2
 u	Bar 4: slot 3	Barra 4: ranura 3
 u	Bar 4: slot 4	Barra 4: ranura 4
 u	Bar 4: slot 5	Barra 4: ranura 5
-u	Bar Counts	Conteos barra
+u	Bar Counts	Conteo en barras
 u	Bar markers	Marcas de barras
 u	Bar {}	Barra {}
 u	Bar {}: Gem {}	Barra {}: gema {}
 u	Barbarian	Bárbaro
 u	Barbarians	Bárbaros
 u	Bard	Bardo
+u	Bars 1 and 2	Barras 1 y 2
 u	Basics only: no map, minimap, item links, mouse or touch. Cannot be undone.	Solo lo básico: sin mapa, minimapa, enlaces de objetos, mouse ni táctil. No se puede deshacer.
 u	Battle {}	Batalla {}
 u	Battle {} (Frontiers)	Batalla {} (Frontiers)
 u	Below	Debajo
 u	Berry	Frambuesa
 u	Beside {}	Junto a {}
+u	Best with Sun Shadows	Mejor con Sombras del sol
 u	Bestiary	Bestiario
 u	Bind	Retorno
 u	Blacksmith	Herrero
@@ -1721,6 +1747,7 @@ u	Bottom	Abajo
 u	Bottom: Start and Select between the sticks	Abajo: Start y Select entre los sticks
 u	Bounce	Rebote
 u	Bow	Arco
+u	Bow (weapon)	Arco
 u	Breath	Aire
 u	Brightness	Brillo
 u	Bring this mercenary out to see its stats.	Saca a este mercenario para ver sus atributos.
@@ -1731,26 +1758,32 @@ u	Button Layout	Orden de botones
 u	Button Size	Tamaño de botón
 u	Buttons drawn at {}% here	Botones dibujados al {}% aquí
 u	Buy all available ranks	Comprar todos los rangos
-u	Buy all now for %d Tunar each	Comprar todo ya por %d tunares cada uno
-u	Buy now for %d Tunar	Comprar ya por %d tunares
+u	Buy all now for %d Tunar each	Comprar todo ya por %d tunar cada uno
+u	Buy now for %d Tunar	Comprar ya por %d tunar
 u	CHA MAX	CHA MÁX.
 u	CINDER BRAND	CENIZA
 u	COLD RESIST	RES. FRÍO
-u	CRAFTING	CREACIÓN
+u	CRAFTING	ARTESANÍA
 u	Cache: {} MB on disk	Caché: {} MB en disco
 u	Camera	Cámara
 u	Camera Distance	Distancia de cámara
+u	Camera Down	Bajar cámara
+u	Camera Left	Cámara izq.
+u	Camera Right	Cámara der.
+u	Camera Up	Subir cámara
+u	Camera and Steps	Cámara y pasos
 u	Camera down	Cámara abajo
 u	Camera left	Cámara izq.
 u	Camera right	Cámara der.
 u	Camera style	Estilo de cámara
 u	Camera up	Cámara arriba
-u	Camp	Campam.
-u	Camp & Coach Markers	Campos y diligencias
+u	Camp	Campamento
+u	Camp & Coach Markers	Campamentos/carruajes
 u	Camp level filter off.	Sin filtro de nivel de campamento.
 u	Camp level {}: the map lights the camps whose creatures are level {}.	Nivel de campamento {}: el mapa ilumina los campamentos con criaturas de nivel {}.
 u	Camp level: type a creature level from 1 to 75, or nothing to clear it.	Nivel del campamento: escribe un nivel de criatura del 1 al 75, o nada para borrarlo.
 u	Camps for level {}: {} on this map lit ({}Level to change)	Campamentos para nivel {}: {} iluminados en este mapa ({}Nivel para cambiar)
+u	Can cause nausea: press again	Puede causar náuseas: pulsa de nuevo
 u	Cancel	Cancelar
 u	Cancel duel?	¿Cancelar duelo?
 u	Cannot be removed	No se puede quitar
@@ -1760,7 +1793,9 @@ u	Cape	Capa
 u	Capture Controller	Capturar control
 u	Carried	Lleva
 u	Carries:	Lleva:
-u	Casting & Targeting	Lanzar y objetivos
+u	Caster	Lanzador
+u	Casting & Targeting	Hechizos y objetivos
+u	Casts	Lanza
 u	Category:	Categoría:
 u	Center	Centrar
 u	Chalice	Cáliz
@@ -1769,13 +1804,15 @@ u	Character Record	Ficha de personaje
 u	Character Reflections	Reflejo de personajes
 u	Character name	Nombre de personaje
 u	Characters	Personajes
-u	Characters Shown	Pers. visibles
+u	Characters Shown	Personajes visibles
 u	Characters show in water	Se reflejan en el agua
 u	Characters: {}	Personajes: {}
 u	Chat Always Shown	Chat siempre visible
 u	Chat Fade Delay	Espera del chat
+u	Chat History	Historial chat
+u	Chat History Key	Tecla historial chat
 u	Chat Mode: LFG.	Modo de chat: LFG.
-u	Chat Opacity	Opacidad chat
+u	Chat Opacity	Opacidad del chat
 u	Chat Rows	Filas del chat
 u	Chat Tab 1	Pestaña 1
 u	Chat Tab 2	Pestaña 2
@@ -1787,10 +1824,11 @@ u	Chat Width	Ancho del chat
 u	Chat Window	Ventana de chat
 u	Chat tab {} is named after what it shows.	La pestaña de chat {} toma el nombre de lo que muestra.
 u	Chat tab {} is named {}.	La pestaña de chat {} se llama {}.
-u	Chat tags	Etiq. de chat
+u	Chat tags	Etiquetas chat
 u	Cheer	Vitorear
-u	Choose a user name and a password, and enter the password twice. Next you give your e-mail address. The greyed fields are not needed.	Elige un usuario y una contraseña, e ingresa la contraseña dos veces. Después darás tu correo electrónico. Los campos en gris no son necesarios.
+u	Choose a user name and a password, and enter the password twice. Next you give your e-mail address. The greyed fields are not needed.	Elige un usuario y una contraseña, y escribe la contraseña dos veces. Después darás tu correo electrónico. Los campos en gris no son necesarios.
 u	Choose it	Elegirlo
+u	Choose your EverQuest Online Adventures (USA) disc image (SLUS-20470), for its 2002 art	Elige tu imagen de disco de EverQuest Online Adventures (USA) (SLUS-20470), para usar su arte de 2002
 u	Choose your EverQuest Online Adventures: Frontiers disc image (SLUS-20744)	Elige tu imagen de disco de EverQuest Online Adventures: Frontiers (SLUS-20744)
 u	Choose your old server first.	Primero elige tu antiguo servidor.
 u	City	Ciudad
@@ -1799,16 +1837,17 @@ u	Class Mastery	Maestrías
 u	Class Mastery Points	Puntos de maestría de clase
 u	Class/Level	Clase/nivel
 u	Classic	Clásico
+u	Clear Target	Quitar objetivo
 u	Clear Triggers	Borrar activadores
-u	Clears every macro: no triggers, nothing pressed, PCSX2's settings.	Borra todos los macros: sin activadores, sin nada pulsado, con los ajustes de PCSX2.
+u	Clears every macro: no triggers, nothing pressed, PCSX2's settings.	Borra todas las macros: sin activadores, sin nada pulsado, con los ajustes de PCSX2.
 u	Cleric	Clérigo
 u	Click or Q Waypoint	Clic o Q Marca
 u	Close	Cerrar
 u	Close the list	Cerrar la lista
 u	Closed	Cerrado
-u	Coach	Diligencia
-u	Coach Talk on Arrival	Hablar al cochero
-u	Coach: {}	Diligencia: {}
+u	Coach	Carruaje
+u	Coach Talk on Arrival	Cochero al llegar
+u	Coach: {}	Carruaje: {}
 u	Coachman	Cochero
 u	Coachmen	Cocheros
 u	Code loaded	Código cargado
@@ -1816,24 +1855,25 @@ u	Color Vision	Visión del color
 u	Colorblind Mode	Modo daltónico
 u	Combat	Combate
 u	Combat (tab)	Lucha
-u	Combat Record	Récord de combate
+u	Combat Record	Registro de combate
 u	Combat Text	Texto de combate
 u	Combat signs	Signos de combate
 u	Combat {}	Combate {}
 u	Command	Comando
 u	Commands	Comandos
 u	Compare Gear	Comparar equipo
-u	Component: %S	Componente: %S
+u	Component: {}	Componente: {}
 u	Con labels	Dificultad
-u	Confused	Confundido
+u	Confused	Confusión
 u	Connecting to Customer Service...	Conectando con atención al cliente...
 u	Connecting to server...	Conectando al servidor...
 u	Connecting to the Customer Service Server.  Please wait.	Conectando al servidor de atención al cliente.  Espera, por favor.
-u	Connection to server lost.  Please try again.	Se perdió la conexión con el servidor.  Intenta de nuevo.
+u	Connection to server lost.  Please try again.	Se perdió la conexión con el servidor.  Inténtalo de nuevo.
 u	Consumables	Consumibles
 u	Controller	Control
 u	Controller Focus	Foco del control
 u	Controls	Controles
+u	Controls page changes its keys	Sus teclas se cambian en Controles
 u	Conversation	Conversación
 u	Copied to the clipboard	Copiado al portapapeles
 u	Copies keys and macros	Copia teclas y macros
@@ -1845,24 +1885,30 @@ u	Copy Settings Code	Copiar ajustes
 u	Copy UI Code	Copiar interfaz
 u	Corpse	Cadáver
 u	Cost	Costo
-u	Could not connect to the server. Please verify that your network connection is intact.  If the problem persists, return to network setup and try again.	No se pudo conectar al servidor. Verifica que tu conexión de red funcione.  Si el problema continúa, vuelve a la configuración de red e intenta de nuevo.
+u	Could not connect to the server. Please verify that your network connection is intact.  If the problem persists, return to network setup and try again.	No se pudo conectar al servidor. Verifica que tu conexión de red funcione.  Si el problema continúa, vuelve a la configuración de red e inténtalo de nuevo.
+u	Could not save item quickbar: {}	No se pudo guardar la barra de objetos: {}
+u	Could not save the interface selection: {}	No se pudo guardar la selección de interfaz: {}
+u	Could not save window positions: {}	No se pudo guardar la posición de las ventanas: {}
 u	Could not save. Tap Save to retry.	No se pudo guardar. Toca Guardar para reintentar.
 u	Country	País
-u	Craft	Crear
-u	Crafting	Creación
+u	Country:	País:
+u	Craft	Oficio
+u	Crafting	Artesanía
 u	Create %s as a Hardcore [OG] character? Death is final, and the basic upgrades only: no map, minimap or item links, no mouse or touch. It can never be undone.	¿Crear a %s como personaje Hardcore [OG]? La muerte es definitiva y solo hay mejoras básicas: sin mapa, minimapa ni enlaces de objetos, sin mouse ni táctil. Nunca se puede deshacer.
 u	Create %s as a Hardcore character? Death is final: no respawn, no resurrection. It can never be undone.	¿Crear a %s como personaje Hardcore? La muerte es definitiva: sin reaparición ni resurrección. Nunca se puede deshacer.
 u	Create %s as an [OG] character? The basic upgrades only: no map, minimap or item links, and no mouse or touch in the world. It can never be undone.	¿Crear a %s como personaje [OG]? Solo las mejoras básicas: sin mapa, minimapa ni enlaces de objetos, y sin mouse ni táctil en el mundo. Nunca se puede deshacer.
 u	Creature level: its camps lit (empty clears)	Nivel de criatura: ilumina sus campamentos (vacío lo borra)
+u	Credit Card Number	N.º tarjeta crédito
 u	Current	Actual
+u	Current Password	Contraseña actual
 u	Cursor Size	Tamaño cursor
-u	Custom	Propio
-u	Custom Chat	Chat propio
-u	Custom Combat	Combate propio
-u	Custom Con Colors	Dificultad propia
-u	Custom Map	Mapa propio
-u	Custom Names	Nombres propios
-u	Custom setup	Configurar
+u	Custom	A medida
+u	Custom Chat	Chat a medida
+u	Custom Combat	Combate a medida
+u	Custom Con Colors	Colores de dificultad
+u	Custom Map	Mapa a medida
+u	Custom Names	Nombres a medida
+u	Custom setup	Personalizar
 u	Cyan	Cian
 u	DEF MOD	MOD. DEF.
 u	DEX MAX	DEX MÁX.
@@ -1874,6 +1920,7 @@ u	DPS Meter Columns	Columnas DPS
 u	DPS Meter Lines	Líneas del DPS
 u	DPS Meter Shows	Medidor DPS muestra
 u	DPS Meter Sort	Orden del DPS
+u	Damage	Daño
 u	Damage Dealt	Daño hecho
 u	Damage Numbers	Números de daño
 u	Damage Taken	Daño recibido
@@ -1890,17 +1937,18 @@ u	Death is final. Cannot be undone.	La muerte es definitiva. No se puede deshace
 u	Debuff Icons	Iconos de debuff
 u	Dec	Dic
 u	Decline	Rechazar
-u	Default	Original
-u	Defaults	Originales
+u	Default	Por defecto
+u	Defaults	Restablecer
 u	Defensive	Defensiva
 u	Delete	Borrar
 u	Delete "{}"	Borrar "{}"
-u	Delete this set?	¿Borrar este juego?
+u	Delete this set?	¿Borrar este conjunto?
 u	Description	Descripción
 u	Desktop	Escritorio
 u	Destroy item "%S"?	¿Destruir "%S"?
+u	Detach chat in PC mode	Separar el chat en modo PC
 u	Deuteranopia	Deuteranopía
-u	Directions	Direcciones
+u	Directions	Indicaciones
 u	Disconnect	Desconectar
 u	Disconnected (reason {}).	Desconectado (motivo {}).
 u	Disconnected.	Desconectado.
@@ -1911,6 +1959,8 @@ u	Display Mode	Modo de pantalla
 u	Distance: {}	Distancia: {}
 u	Do you need help?	¿Necesitas ayuda?
 u	Documents	Documentos
+u	Done	Listo
+u	Down	Abajo
 u	Download error for {}\n	Error al descargar {}\n
 u	Download failed: pick it again	Falló la descarga: elígelo otra vez
 u	Downloading	Descargando
@@ -1918,6 +1968,7 @@ u	Downloading the update ({}): {}%	Descargando la actualización ({}): {}%
 u	Downloading: {}%	Descargando: {}%
 u	Downloads	Descargas
 u	Drag a control. Pinch to resize.	Arrastra un control. Pellizca para cambiar el tamaño.
+u	Drag to move or drag a corner to resize.	Arrastra para mover o arrastra una esquina para cambiar el tamaño.
 u	Drag, pin or unpin each piece	Arrastra, ancla o suelta cada pieza
 u	Draw Distance	Distancia visual
 u	Drawing the map: {} of {} areas	Dibujando el mapa: {} de {} zonas
@@ -1933,11 +1984,12 @@ u	Dwarf	Enano
 u	Dwarves	Enanos
 u	Dye	Tinte
 u	Dynamic Lighting	Iluminación dinámica
+u	EARLY ALPHA: USE WITH CARE	ALFA TEMPRANA: CUIDADO
 u	Each merc's own row requires a newer server	La fila propia de cada merc requiere un servidor más nuevo
 u	Each press the next of the player, the group and the pet; held, aim as with Tab. On the map |7 zooms out.	Cada pulsación pasa al siguiente entre tú, el grupo y la mascota; si la mantienes, apunta como con Tab. En el mapa |7 aleja el zoom.
-u	Edge Margin	Margen
+u	Edge Margin	Margen del borde
 u	Edge Smoothing	Suavizar bordes
-u	Editing enables Custom	Editar activa Propio
+u	Editing enables Custom	Editar activa "A medida"
 u	Effect marks	Marcas de efectos
 u	Effects	Efectos
 u	Elf	Elfo
@@ -1947,12 +1999,11 @@ u	Empty item slot	Ranura de objeto vacía
 u	Empty slot	Ranura vacía
 u	Empty spell slot	Ranura de hechizo vacía
 u	Enchanter	Encantador
-u	English only in this build	Esta versión solo tiene inglés
 u	Enter or click Choose it	Enter o clic Elegirlo
 u	Enter or click Show it	Enter o clic Mostrarlo
-u	Enter this account's password.	Ingresa la contraseña de esta cuenta.
-u	Enter your e-mail address. We send a link to it to verify your account.	Ingresa tu correo electrónico. Te enviaremos un enlace para verificar tu cuenta.
-u	Enter your e-mail address: we send a link to it to verify your account. The greyed fields are not needed.	Ingresa tu correo electrónico: te enviaremos un enlace para verificar tu cuenta. Los campos en gris no son necesarios.
+u	Enter this account's password.	Introduce la contraseña de esta cuenta.
+u	Enter your e-mail address. We send a link to it to verify your account.	Introduce tu correo electrónico. Te enviaremos un enlace para verificar tu cuenta.
+u	Enter your e-mail address: we send a link to it to verify your account. The greyed fields are not needed.	Introduce tu correo electrónico: te enviaremos un enlace para verificar tu cuenta. Los campos en gris no son necesarios.
 u	Epic & Path	Épica y senda
 u	Equipment	Equipo
 u	Equipment Switch	Cambio de equipo
@@ -1964,7 +2015,7 @@ u	Escape or P Close the list	Escape o P Cerrar la lista
 u	Evacuate	Evacuar
 u	Every key and button is back where it began, and out of the macros' triggers.	Todas las teclas y botones están como al principio y fuera de los activadores de macros.
 u	Every key and button is back where it began.	Todas las teclas y botones están como al principio.
-u	Every macro is cleared.{}	Se borraron todos los macros.{}
+u	Every macro is cleared.{}	Se borraron todas las macros.{}
 u	Every trigger off: their keys free, their buttons the game's again.	Quita todos los activadores: sus teclas quedan libres y sus botones vuelven al juego.
 u	Everything drawn swaps between Frontiers' art and the 2002 disc's (EverQuest Online Adventures, USA, SLUS-20470), at once; the first time, it asks for that disc.	Todo lo dibujado cambia al instante entre el arte de Frontiers y el del disco de 2002 (EverQuest Online Adventures, USA, SLUS-20470); la primera vez pide ese disco.
 u	Everything off	Todo desactivado
@@ -1978,27 +2029,32 @@ u	FREECAM	CÁMARA LIBRE
 u	Facing	Hacia
 u	Faction	Facción
 u	Faction Standing	Nivel de facción
-u	Faction Tracker	Seg. de facciones
+u	Faction Tracker	Facciones seguidas
 u	Faction Tracker Style	Estilo de facciones
 u	Factions	Facciones
 u	Failed	Falló
 u	Fallen {}	Cayó {}
+u	Far off	Lejos
 u	Faydark Leaf	Hoja de Faydark
 u	Feed	Nutrirse
 u	Feet on Slopes	Pies en pendientes
 u	Field of View	Campo de visión
 u	Fight	Pelea
+u	Fill Window	Llenar ventana
 u	Fills an empty slot	Llena una ranura vacía
 u	Filter: {}	Filtro: {}
+u	Find a Group	Buscar un grupo
+u	Find a Guild	Buscar gremio
 u	Find old friends	Encuentra viejos amigos
 u	Fires and spells glow	Fuegos y hechizos brillan
+u	First Name:	Nombre:
 u	First Person Body	Cuerpo en 1.ª persona
-u	First person, and back.	Primera persona, y de vuelta.
+u	First person, and back.	Cambia a primera persona y vuelve.
 u	Fist	Puño
 u	Flame	Llama
 u	Floating numbers mercs make	Números flotantes de los mercs
 u	Focus	Foco
-u	Focus Target	Objetivo de foco
+u	Focus Target	Foco
 u	Focus target cleared.	Foco borrado.
 u	Focus target: {}.	Foco: {}.
 u	Fog	Niebla
@@ -2014,19 +2070,21 @@ u	Footprints	Huellas
 u	For Traced Light Bounce	Para Rebote de luz trazado
 u	For level {}: not yet	Para nivel {}: aún no
 u	For videos and screenshots: the camera leaves your character and flies on its own, up to 56 away (31 bodies) and never through a wall. WASD and the left stick move it along the look, the mouse, I/J/K/L and the right stick look round, Page Up and Page Down rise and fall, Shift slows it. Your character stands where it is and can still be attacked. Again, or /freecam, brings the camera back; a notice at the top says so, which H hides.	Para videos y capturas: la cámara deja a tu personaje y vuela sola, hasta 56 de distancia (31 cuerpos) y nunca a través de una pared. WASD y el stick izquierdo la mueven hacia donde mira; el mouse, I/J/K/L y el stick derecho giran la vista; Page Up y Page Down suben y bajan; Shift la frena. Tu personaje se queda donde está y aún pueden atacarlo. Otra vez, o /freecam, devuelve la cámara; un aviso arriba lo indica, y H lo oculta.
-u	Forgot Password	Olvidé mi contraseña
+u	Forgot Password	Olvidé mi clave
 u	Frame Rate Limit	Límite de FPS
 u	Free for All	Libre para todos
 u	Freecam	Cámara libre
-u	Freecam: not while dead.	Cámara libre: no estando muerto.
+u	Freecam: not while dead.	Cámara libre: no disponible tras morir.
 u	Freecam: off. The camera is back on your character.	Cámara libre: no. La cámara vuelve a tu personaje.
 u	Freecam: on. The camera flies free of your character, which stands where it is and can still be attacked. {}.	Cámara libre: sí. La cámara vuela libre de tu personaje, que se queda donde está y aún puede ser atacado. {}.
 u	Frequency	Frecuencia
 u	Fri	Vie
 u	Friends	Amigos
 u	Full	Completo
-u	Full Screen	Completa
+u	Full Screen	Pantalla completa
 u	Fun	Ocio
+u	Game Card Number	N.º tarjeta juego
+u	Game Card:	Tarjeta juego:
 u	Game Window	Ventana de juego
 u	Game's painted light kept	Conserva la luz pintada del juego
 u	Gameplay	Juego
@@ -2035,16 +2093,19 @@ u	Gear	Equipo
 u	Gems	Gemas
 u	Gender	Género
 u	General Requirements	Requisitos generales
-u	Getting your combat record...	Obteniendo tu historial de combate...
+u	Getting your combat record...	Obteniendo tu registro de combate...
 u	Give	Dar
 u	Give to	Dar a
 u	Give to Merc	Dar al merc
 u	Give to {}	Dar a {}
-u	Glow	Brillo
+u	Glow	Resplandor
 u	Glow over bright things too	Resplandor también sobre lo brillante
 u	Glow round bright things	Resplandor alrededor de lo brillante
 u	Gnome	Gnomo
 u	Gnomes	Gnomos
+u	Go To	Ir a
+u	Go To Target	Ir al objetivo
+u	Go To Target Stops	Parada al ir al objetivo
 u	Gold	Oro
 u	Graphics	Gráficos
 u	Grass and ray tracing too	Con hierba y trazado
@@ -2052,23 +2113,29 @@ u	Gray	Gris
 u	Greed	Codicia
 u	Green	Verde
 u	Green con	Dif. verde
+u	Grip	Agarre
 u	Ground Fog Style	Niebla del suelo
 u	Group	Grupo
 u	Group & Raid	Grupo y banda
 u	Group (tab)	Grupo
 u	Group Buffs	Buffs de grupo
+u	Group Finder	Buscador de grupo
+u	Group Finder Button	Botón Buscador de grupo
 u	Group Mercs	Mercs del grupo
+u	Group and Targets	Grupo y objetivos
 u	Group {}	Grupo {}
 u	Group: {}	Grupo: {}
+u	Groups looking for players	Grupos que buscan jugadores
 u	Guild	Gremio
 u	Guild (optional)	Gremio (opcional)
 u	Guild (tab)	Gremio
-u	Guild List	Lista de gremios
 u	Guilds	Gremios
 u	Guilds taking applications: {}	Gremios abiertos: {}
+u	HAPPY NEW YEAR	FELIZ AÑO NUEVO
 u	HD Map	Mapa HD
 u	HDR Lighting	Iluminación HDR
 u	HDR, water and material detail	HDR, agua y detalle de material
+u	HOT	HoT
 u	HP FACTOR	FACTOR HP
 u	HP MAX	HP MÁX.
 u	HUD Art Filter	Filtro del HUD
@@ -2082,11 +2149,13 @@ u	Halfling	Mediano
 u	Halflings	Medianos
 u	Happy	Alegre
 u	Have fun!	¡Diviértete!
+u	Heal Below	Curar bajo
+u	Healer	Sanador
 u	Healing	Curación
-u	Healing Done	Curación hecha
-u	Healing Taken	Curación recibida
-u	Health	Vida
-u	Health Numbers	Números de vida
+u	Healing Done	Cura hecha
+u	Healing Taken	Cura recibida
+u	Health	Salud
+u	Health Numbers	Números de salud
 u	Heavy: for 12 GB+ cards	Pesado: tarjetas de 12 GB+
 u	Heavy: {} MB on this card	Pesado: {} MB en esta tarjeta
 u	Help	Ayuda
@@ -2108,10 +2177,11 @@ u	High Contrast	Alto contraste
 u	High bid	Puja más alta
 u	Hint	Pista
 u	Hit points {}/{} ({}%)	Puntos de vida {}/{} ({}%)
-u	Hits on You	Golpes a ti
+u	Hits on You	Golpes recibidos
+u	Hold	Mantener
 u	Hold its keys, buttons or sticks (four at most, together for a chord), then let one go. Esc gives up{}. {}	Mantén sus teclas, botones o sticks (máximo cuatro, juntos para un acorde) y luego suelta uno. Esc cancela{}. {}
 u	Hold to Scroll	Mantener para mover
-u	Hotkey Label Size	Tam. de atajos
+u	Hotkey Label Size	Tamaño atajos
 u	How far a stick, or L2 or R2, in a trigger must go to count. A key or a button counts unless it is 100%.	Cuánto debe moverse un stick, L2 o R2 en un activador para que cuente. Una tecla o un botón cuenta salvo que sea 100%.
 u	How far it pushes a stick: under 24% the game reads it at rest, from 24% a walk, from 60% a run. A button is pressed at any.	Cuánto empuja un stick: por debajo de 24% el juego lo lee en reposo, desde 24% caminando, desde 60% corriendo. Un botón se pulsa con cualquier valor.
 u	Human	Humano
@@ -2125,7 +2195,7 @@ u	I need healing!	¡Necesito curación!
 u	I need help!	¡Necesito ayuda!
 u	I need power!	¡Necesito poder!
 u	I need to get out of here!	¡Tengo que salir de aquí!
-u	I'm not sure.	No estoy seguro.
+u	I'm not sure.	No lo tengo claro.
 u	INT MAX	INT MÁX.
 u	Icon: {}	Icono: {}
 u	Ignore Guild	Ignorar gremio
@@ -2135,6 +2205,10 @@ u	Ignore Target	Ignorar objetivo
 u	Image Quality	Calidad de imagen
 u	Improved Sky	Cielo mejorado
 u	Improved Water	Agua mejorada
+u	Improved Water left off: this browser's graphics (WebGL2) would not take it. The rest of the game draws as before.	Agua mejorada quedó desactivada: los gráficos de este navegador (WebGL2) no la admiten. El resto del juego se dibuja como antes.
+u	In a VR headset (Windows, Extended > System > VR (Early Alpha)): where you look now becomes straight ahead, for the world and the HUD together, level with the ground. The headset's own recentring does it too.	En un visor de VR (Windows, Extendido > Sistema > VR (alfa temprana)): hacia donde miras ahora pasa a ser el frente, para el mundo y el HUD a la vez, nivelado con el suelo. El recentrado propio del visor también lo hace.
+u	In a VR headset with Extended > System > VR (Early Alpha) > Voice Commands on: hold it and say one command, such as "next target" or "use slot one". "Voice help" lists them in the chat. The microphone is open only while you hold it, and what you say stays on this PC. On motion controllers, hold the walking stick pressed in.	Con un visor de VR y Extendido > Sistema > VR (alfa temprana) > Comandos de voz activado: manténlo pulsado y di un comando en inglés, como "next target" o "use slot one". "Voice help" los muestra en el chat. El micrófono solo está abierto mientras lo mantienes, y lo que dices se queda en este equipo. Con mandos de movimiento, mantén presionado el stick de caminar.
+u	In a VR headset: lets go of View Lock at once, or puts it back on. It is first turned on in Extended > System > VR (Early Alpha). With it on, moving your head moves nothing, and the stick or the mouse does all the turning: it can cause nausea. Holding the camera's button (Select, or the stick you point with pressed in) does the same.	Con un visor de VR: suelta al instante el Bloqueo de vista, o lo vuelve a poner. Se activa primero en Extendido > Sistema > VR (alfa temprana). Con él, mover la cabeza no mueve nada, y todo el giro lo hacen el stick o el mouse: puede causar náuseas. Mantener pulsado el botón de la cámara (Select, o el stick con el que apuntas, presionado) hace lo mismo.
 u	In a window E is |x {}, as Enter is.	En una ventana E es |x {}, igual que Enter.
 u	In a window Enter is |x {}; in a trade, its chat line (/, T and R too). Over the quick chat, the chat line. On the map: |x.	En una ventana Enter es |x {}; en un comercio, su línea de chat (/, T y R también). Sobre el chat rápido, la línea de chat. En el mapa: |x.
 u	In a window Escape is |t {}. Escape also cancels a key being chosen here.	En una ventana Escape es |t {}. Escape también cancela la elección de una tecla aquí.
@@ -2162,15 +2236,16 @@ u	Invalid target.	Objetivo inválido.
 u	Inventory	Inventario
 u	Inventory Style	Estilo de inventario
 u	Invite	Invitar
+u	Invited	Invitado
 u	Invites the target.	Invita al objetivo.
-u	It is more polite to send a tell before sending a group invite.  Tell them about where you want to hunt, who is with you already, etc. and then ask if they want to group.	Es más cortés enviar un susurro antes de invitar a un grupo.  Cuéntales dónde quieres cazar, quién va contigo, etc., y luego pregunta si quieren agruparse.
+u	It is more polite to send a tell before sending a group invite.  Tell them about where you want to hunt, who is with you already, etc. and then ask if they want to group.	Es más cortés enviar un susurro antes de invitar a alguien a un grupo.  Cuéntale dónde quieres cazar, quién va contigo, etc., y luego pregúntale si quiere unirse.
 u	Item	Objeto
 u	Item Bar 2 slot 1	Barra objetos 2: ranura 1
 u	Item Bar 2 slot 2	Barra objetos 2: ranura 2
 u	Item Bar 2 slot 3	Barra objetos 2: ranura 3
 u	Item Bar 2 slot 4	Barra objetos 2: ranura 4
 u	Item Inspection	Inspección de objeto
-u	Item Links	Enlaces objetos
+u	Item Links	Enlaces de objetos
 u	Item Quickbars	Barras de objetos
 u	Item Slot Icons	Iconos de objetos
 u	Item slot 1	Objeto 1
@@ -2183,6 +2258,7 @@ u	Its region's drops:	Botín de su región:
 u	J Quests	J Misiones
 u	J or 	J o 
 u	Jan	Ene
+u	Join	Unirse
 u	Jump	Saltar
 u	Keep it	Conservar
 u	Keeps your graphics	Conserva tus gráficos
@@ -2192,13 +2268,14 @@ u	Kick	Expulsar
 u	Knowledge	Conocimiento
 u	L Camp level	L Nivel de camp.
 u	L or 	L o 
-u	L stick {}	Stick I{}
+u	L stick {}	Stick I {}
 u	L2's menus on every character of the account	Los menús de L2 en todos los personajes de la cuenta
 u	LFG is closed. Type /l on to open it.	LFG está cerrado. Escribe /l on para abrirlo.
 u	LFG, any zone	LFG, cualquier zona
 u	LIGHTNING RESIST	RES. RAYO
 u	Language	Idioma
 u	Last Fight	Última pelea
+u	Last Name:	Apellido:
 u	Later	Más tarde
 u	Layout {}	Diseño {}
 u	Leader	Líder
@@ -2206,13 +2283,21 @@ u	Leave Group	Dejar grupo
 u	Leave Raid	Dejar banda
 u	Leave the menu and drag the pieces; the minimap's corner resizes it	Sal del menú y arrastra las piezas; la esquina del minimapa cambia su tamaño
 u	Leave the menu, drag controls, then tap Save	Sal del menú, arrastra los controles y toca Guardar
+u	Left	Izquierda
+u	Left Controller	Control izq.
+u	Left Hand	Mano izquierda
+u	Left Keys	Teclas izq.
 u	Less shimmer at a slant	Menos parpadeo en ángulo
 u	Let the target go	Soltar el objetivo
 u	Level	Nivel
 u	Level of Detail	Nivel de detalle
 u	Level {} {}	Nivel {} {}
 u	Level {} {}, con {}	Nivel {} {}, dificultad {}
+u	Level: High to Low	Mayor nivel
+u	Level: Low to High	Menor nivel
 u	Level: {}	Nivel: {}
+u	Levels: Any	Niveles: todos
+u	Levels: {} to {}	Niveles: {} a {}
 u	Light Blue	Azul claro
 u	Light Shadows	Sombras de luces
 u	Light Shadows need Dynamic Lighting	Sombras de luces requiere Iluminación dinámica
@@ -2224,6 +2309,7 @@ u	Lilac	Lila
 u	Lime	Lima
 u	Line {}: {}	Línea {}: {}
 u	Link Item	Enlazar objeto
+u	List my group	Anunciar mi grupo
 u	Load	Cargar
 u	Load HUD Layout	Cargar diseño HUD
 u	Load from Account	Cargar de la cuenta
@@ -2239,24 +2325,28 @@ u	Logged out.	Sesión cerrada.
 u	Long-press to remove	Mantén pulsado para quitar
 u	Longer	Más larga
 u	Look for	Buscar
+u	Look for group	Buscar grupo
+u	Looking for a group	Buscando grupo
+u	Looking...	Buscando...
 u	Loot	Botín
 u	Loot & Inventory	Botín e inventario
 u	Loot Rules	Reglas de botín
 u	Loot tables:	Tablas de botín:
 u	Low	Bajo
+u	Lower button	Botón inferior
 u	Lute	Laúd
 u	M Close	M Cerrar
 u	M World map	M Mapa del mundo
 u	MOVEMENT RATE	VEL. DE MOV.
-u	Macro not run. {}.	Macro no ejecutado. {}.
-u	Macro stopped.	Macro detenido.
-u	Macro stopped: no target.	Macro detenido: sin objetivo.
-u	Macro {} has no trigger now.{}	El macro {} ya no tiene activador.{}
-u	Macro {} is let go and pressed every {} frames.	El macro {} se suelta y se pulsa cada {} cuadros.
-u	Macro {} is not set: |x to set it.	El macro {} no está configurado: |x para configurarlo.
+u	Macro not run. {}.	La macro no se ejecutó. {}.
+u	Macro stopped.	Macro detenida.
+u	Macro stopped: no target.	Macro detenida: sin objetivo.
+u	Macro {} has no trigger now.{}	La macro {} ya no tiene activador.{}
+u	Macro {} is let go and pressed every {} frames.	La macro {} se suelta y se pulsa cada {} cuadros.
+u	Macro {} is not set: |x to set it.	La macro {} no está configurada: |x para configurarla.
 u	Macro {} keeps {} triggers: take one off first.	La macro {} admite {} activadores: quita uno primero.
-u	Macro {} presses {} {}{}. |x to change it.	El macro {} pulsa {} {}{}. |x para cambiarlo.
-u	Macro {}'s Frequency is Off: held while it runs.	La frecuencia del macro {} es No: se mantiene pulsado mientras corre.
+u	Macro {} presses {} {}{}. |x to change it.	La macro {} pulsa {} {}{}. |x para cambiarla.
+u	Macro {}'s Frequency is Off: held while it runs.	La frecuencia de la macro {} es No: se mantiene pulsada mientras corre.
 u	Macro {}: {} taken off.{}	Macro {}: {} quitado.{}
 u	Macro: five lines, run once	Macro: cinco líneas, se ejecuta una vez
 u	Macros {} and {}	Macros {} y {}
@@ -2264,12 +2354,13 @@ u	Magician	Mago
 u	Magnus Jaeger's high-collared black cape	la capa negra de cuello alto de Magnus Jaeger
 u	Mail	Correo
 u	Mail them	Escribirle
-u	Main	Principal
-u	Main (tab)	General
+u	Main	General
+u	Main (tab)	Gral.
+u	Main Menu	Menú principal
 u	Make Helper	Hacer ayudante
 u	Make Leader	Hacer líder
-u	Make Main Assist	Hacer asist. princ.
-u	Makes your target your focus target, shown in its own window above the target box (its name in its con colour, its health, how far it is). Again on the same target, or with no target, lets the focus go; it goes by itself when the creature dies or leaves. /focus does the same. No controller button until you give it one.	Convierte tu objetivo en tu foco, que se muestra en su propia ventana sobre el cuadro del objetivo (su nombre en el color de su dificultad, su vida, a qué distancia está). Otra vez sobre el mismo objetivo, o sin objetivo, suelta el foco; se va solo cuando la criatura muere o se aleja. /focus hace lo mismo. Sin botón del control hasta que le des uno.
+u	Make Main Assist	Hacer asist. principal
+u	Makes your target your focus target, shown in its own window above the target box (its name in its con colour, its health, how far it is). Again on the same target, or with no target, lets the focus go; it goes by itself when the creature dies or leaves. /focus does the same. No controller button until you give it one.	Convierte tu objetivo en tu foco, que se muestra en su propia ventana sobre el cuadro del objetivo (su nombre en el color de su dificultad, su salud, a qué distancia está). Otra vez sobre el mismo objetivo, o sin objetivo, suelta el foco; se va solo cuando la criatura muere o se aleja. /focus hace lo mismo. Sin botón del control hasta que le des uno.
 u	Map	Mapa
 u	Map & Quests	Mapa y misiones
 u	Map Pointer	Puntero del mapa
@@ -2289,10 +2380,11 @@ u	Maybe	Tal vez
 u	Medium	Medio
 u	Melton, in Druid's Watch	Melton, en Druid's Watch
 u	Members	Miembros
+u	Menu	Menú
 u	Menu Arrow	Flecha de menú
 u	Merc Damage	Daño de merc
-u	Merc Heals	Cura de merc
-u	Merc Names	Nombres mercs
+u	Merc Heals	Curas de merc
+u	Merc Names	Nombres de mercs
 u	Mercenaries	Mercenarios
 u	Mercenary	Mercenario
 u	Mercenary Equipment	Equipo de mercenario
@@ -2318,6 +2410,7 @@ u	Monk	Monje
 u	Moon	Luna
 u	More	Más
 u	More...	Más...
+u	Motion Controllers	Mandos de movimiento
 u	Mouseover Casting	Lanzar al apuntar
 u	Mouseover First	Cursor primero
 u	Move	Mover
@@ -2331,27 +2424,32 @@ u	Move left	Ir a la izq.
 u	Move right	Ir a la der.
 u	Move to Group	Mover a grupo
 u	Movement & Travel	Movimiento y viajes
+u	Moving your head moves nothing	Mover la cabeza no mueve nada
 u	Multi-boxing	Varias ventanas
 u	Multiple	Varios
 u	Music Player	Reproductor
 u	Music track	Pista
 u	My Class	Mi clase
+u	My Group	Mi grupo
+u	My Group ({})	Mi grupo ({})
+u	My Pet	Mi mascota
+u	Myself	Yo
 u	N Suggest	N Sugerir
 u	NAME CONFIGURATION	CONFIGURAR NOMBRE
 u	Name	Nombre
 u	Name Distance	Alcance nombres
 u	Name Plate	Nombre
-u	Name Plate Size	Tam. de nombres
+u	Name Plate Size	Tamaño nombre
 u	Name Plates	Nombres
-u	Name Tags	Etiq. de nombre
+u	Name Tags	Etiquetas
 u	Name a marker for everyone's map	Nombra un marcador para el mapa de todos
-u	Name a tab in chat: /tabname 1 Loot	Nombra una pestaña en el chat: /tabname 1 Loot
+u	Name a tab in chat: /tabname 1 Loot	Nombre: /tabname 1 Loot
 u	Name must be at least three characters long.	El nombre debe tener al menos tres letras.
-u	Name the new spell set	Nombra el nuevo juego de hechizos
+u	Name the new spell set	Nombra el nuevo conjunto de hechizos
 u	Name: 	Nombre: 
 u	Nearest	Más cercano
 u	Necromancer	Nigromante
-u	Need	Necesidad
+u	Need	Nec.
 u	Need Before Greed	Necesidad sobre codicia
 u	Needs	Necesito
 u	Needs Dynamic Lighting	Requiere Iluminación dinámica
@@ -2360,32 +2458,42 @@ u	Needs Ray Tracing on	Requiere Trazado de rayos
 u	Needs Sun Shadows on	Requiere Sombras del sol
 u	Needs Vulkan	Requiere Vulkan
 u	Needs Vulkan; tries it	Requiere Vulkan; lo intenta
+u	Needs Weather above 0	Requiere Clima mayor que 0
 u	Needs the desktop game	Requiere el juego de escritorio
 u	Neriak Fang	Colmillo de Neriak
 u	New	Nuevo
 u	New Layout	Diseño nuevo
+u	New Password	Contraseña nueva
 u	New Places	Lugares nuevos
+u	Next	Sig.
+u	Next page	Pág. siguiente
 u	Nightmare	Pesadilla
 u	No HUD layout is named "{}" (/hud list names them).	Ningún diseño de HUD se llama "{}" (/hud list los enumera).
 u	No HUD layout is named "{}".	Ningún diseño de HUD se llama "{}".
 u	No HUD layouts saved: /hud save <name> keeps the HUD as it is now.	No hay diseños de HUD guardados: /hud save <name> guarda el HUD como está ahora.
+u	No VR headset is connected.	No hay ningún visor de VR conectado.
+u	No VR runtime is installed (no active OpenXR runtime).	No hay ningún runtime de VR instalado (ningún runtime OpenXR activo).
+u	No black bars on the PC screen	Sin franjas negras en la pantalla del PC
+u	No clipboard here	Aquí no hay portapapeles
 u	No disc image is at hand.	No hay ninguna imagen de disco a mano.
 u	No dye	Sin tinte
 u	No faction is tracked.	No se sigue ninguna facción.
 u	No fight yet	Sin peleas aún
 u	No fights yet	Sin peleas aún
 u	No folder here	No hay carpeta aquí
+u	No groups are looking for players right now.	Ningún grupo busca jugadores ahora mismo.
 u	No guild is taking applications yet.	Ningún gremio acepta solicitudes todavía.
 u	No loot is known for it.	No se le conoce ningún botín.
 u	No macro gems. {}	No hay gemas de macro. {}
-u	No macro is running.	No hay ningún macro en marcha.
+u	No macro is running.	No hay ninguna macro en marcha.
 u	No one	Nadie
+u	No one else is looking for a group.	Nadie más busca grupo.
 u	No one has sent you a tell to reply to.	Nadie te ha enviado un susurro que puedas responder.
 u	No one here matches.	Nadie coincide aquí.
 u	No one is asking to join.	Nadie pide entrar.
-u	No one is here yet. Be the first: register at the board.	Aún no hay nadie aquí. Sé el primero: regístrate en el tablón.
+u	No one is here yet. Be the first: register at the board.	Aún no hay nadie aquí. Estrénalo: regístrate en el tablón.
 u	No output now	Sin salida ahora
-u	No server is set. Select Network Setup to enter the address of the server to play on.	No hay servidor configurado. Elige Configurar red para ingresar la dirección del servidor donde jugar.
+u	No server is set. Select Network Setup to enter the address of the server to play on.	No hay servidor configurado. Elige Configurar red para introducir la dirección del servidor donde jugar.
 u	No shadow maps drawn	No se dibujan mapas de sombras
 u	No stats	Sin atributos
 u	No such chat tab. The tabs: {}.	No existe esa pestaña de chat. Las pestañas: {}.
@@ -2399,17 +2507,21 @@ u	Northern Ro, in Muniel's Tea Garden	Northern Ro, en Muniel's Tea Garden
 u	Not a settings code	No es un código de ajustes
 u	Not in your group or raid	Fuera de tu grupo o banda
 u	Not kept by the server	El servidor no lo guardó
-u	Not on this server	No en este servidor
+u	Not on this server	No disponible
 u	Not translated yet	Aún sin traducir
+u	Not your class	No es tu clase
+u	Not your level	No es tu nivel
 u	Note	Nota
 u	Nothing is known of it.	No se sabe nada de esto.
 u	Nothing matches: try other words	Nada coincide: prueba otras palabras
-u	Nothing runs Macro {} yet: |x, then hold a key, a button or a stick (several for a chord) and let one go.	Nada ejecuta aún el macro {}: |x, luego mantén una tecla, un botón o un stick (varios para un acorde) y suelta uno.
+u	Nothing runs Macro {} yet: |x, then hold a key, a button or a stick (several for a chord) and let one go.	Nada ejecuta aún la macro {}: |x, luego mantén una tecla, un botón o un stick (varios para un acorde) y suelta uno.
 u	Nothing was bound: hold its keys or buttons, then let one go.	No se asignó nada: mantén sus teclas o botones y luego suelta uno.
 u	Notice	Aviso
+u	Num Enter	Intro num.
 u	Number	Número
 u	Number Colors	Color de números
-u	Number Sizes	Tamaño de nums.
+u	Number Pad	Teclado num.
+u	Number Sizes	Tamaño de números
 u	Numbers & DPS Meter	Números y medidor DPS
 u	O, Q held or Shift+click Group waypoint	O, Q mantenida o Shift+clic Marca de grupo
 u	OFF MOD	MOD. OF.
@@ -2417,7 +2529,7 @@ u	Off	No
 u	Off by default on this server	No por defecto en este servidor
 u	Off on this server	No en este servidor
 u	Off: held while it runs. N: let go and pressed every N frames, 60 a second; the game, at 30, sees 2 as 15 presses a second, 4 as 7.5. |x types any number.	No: se mantiene pulsado mientras corre. N: se suelta y se pulsa cada N cuadros, a 60 por segundo; el juego, a 30, ve 2 como 15 pulsaciones por segundo y 4 como 7.5. |x permite escribir cualquier número.
-u	Off: in its hirer's row	No: en la fila de su jefe
+u	Off: in its hirer's row	No: en la fila de su dueño
 u	Off: no fade; otherwise fades after inactivity	No: sin desvanecer; si no, se desvanece tras inactividad
 u	Ogre	Ogro
 u	Ogres	Ogros
@@ -2427,21 +2539,34 @@ u	On the map, in a group: a waypoint for every member, said in the group's chat,
 u	On the map: pan down.	En el mapa: mover abajo.
 u	On the map: zoom in.	En el mapa: acercar.
 u	On the map: zoom out.	En el mapa: alejar.
-u	On: a press starts the macro and the next stops it. Off: it runs while a trigger is held.	Sí: una pulsación inicia el macro y la siguiente lo detiene. No: corre mientras se mantiene un activador.
+u	On this server the Smart Button shows your next ability. To have it cast, ask for control assistance under Support.	En este servidor, el Botón inteligente muestra tu próxima habilidad. Para que la lance, pide asistencia de control en Soporte.
+u	On-Screen Button Size	Tamaño de botones
+u	On-Screen Buttons	Botones en pantalla
+u	On: a press starts the macro and the next stops it. Off: it runs while a trigger is held.	Sí: una pulsación inicia la macro y la siguiente la detiene. No: corre mientras se mantiene un activador.
 u	One	Uno
-u	One macro at a time: let it finish, then wait a moment before the next.	Un macro a la vez: deja que termine y espera un momento antes del siguiente.
+u	One macro at a time: let it finish, then wait a moment before the next.	Una macro a la vez: deja que termine y espera un momento antes de la siguiente.
+u	One press uses the next ability that is ready on your bars, at the target you picked. Extended > Accessibility > One-Handed sets it up.	Una pulsación usa la siguiente habilidad lista de tus barras, sobre el objetivo que elegiste. Se configura en Extendido > Accesibilidad > A una mano.
+u	One-Handed	A una mano
+u	One-Handed Buttons	Botones a una mano
+u	One-Handed Mode	Modo a una mano
+u	Online	En línea
 u	Only in the world	Solo en el mundo
 u	Only lamps light the dark	Solo las lámparas iluminan la oscuridad
+u	Only your group's leader can invite.	Solo el líder de tu grupo puede invitar.
 u	Opacity	Opacidad
-u	Open	Abierta
+u	Open	Abrir
 u	Open Texture Folder	Carpeta de texturas
+u	Open {}	Abrir {}
+u	Open {}: {}	Abrir {}: {}
 u	Opening your bestiary...	Abriendo tu bestiario...
 u	Opening {}...	Abriendo {}...
 u	Opening...	Abriendo...
 u	Opens Settings from play.	Abre Ajustes desde el juego.
+u	Opens large buttons for everything else: jump, map, chat, your group, your spells and your items. Again, it closes.	Abre botones grandes para todo lo demás: saltar, mapa, chat, tu grupo, tus hechizos y tus objetos. Otra pulsación lo cierra.
 u	Opens the chat line with / begun.	Abre la línea de chat con / ya escrito.
 u	Opens the chat line with /reply to the last tell.	Abre la línea de chat con /reply para el último susurro.
 u	Opens the chat line with /tell.	Abre la línea de chat con /tell.
+u	Opens this window straight from play, past the Start menu, and closes it again. No key until you give it one.	Abre esta ventana directamente desde el juego, sin pasar por el menú Start, y la vuelve a cerrar. Sin tecla hasta que le des una.
 u	Opponent	Oponente
 u	Options	Opciones
 u	Options > {}	Opciones > {}
@@ -2465,7 +2590,8 @@ u	Own DPS Meter Rows	Filas DPS propias
 u	Own Name Plate	Tu propio nombre
 u	Owned (|8)	Obtenidas (|8)
 u	P Places	P Lugares
-u	PC keyboard overrides are reset; shared bindings and macros are kept.	Se restablecieron las teclas propias de PC; se conservan las asignaciones compartidas y los macros.
+u	PC keyboard overrides are reset. Press Defaults again for the shared keys and the controller's buttons.	Los cambios de teclado de PC se han restablecido. Pulsa Restablecer otra vez para las teclas compartidas y los botones del control.
+u	PC keyboard overrides are reset; shared bindings and macros are kept.	Se restablecieron las teclas propias de PC; se conservan las asignaciones compartidas y las macros.
 u	PC spell row 3: slot 1	Hechizos PC, fila 3: ranura 1
 u	PC spell row 3: slot 10	Hechizos PC, fila 3: ranura 10
 u	PC spell row 3: slot 2	Hechizos PC, fila 3: ranura 2
@@ -2487,10 +2613,11 @@ u	PC spell row 4: slot 7	Hechizos PC, fila 4: ranura 7
 u	PC spell row 4: slot 8	Hechizos PC, fila 4: ranura 8
 u	PC spell row 4: slot 9	Hechizos PC, fila 4: ranura 9
 u	POISON RESIST	RES. VENENO
+u	POT	PoT
 u	PWR MAX	PWR MÁX.
-u	Pack Compression	Compresión de text.
-u	Pack Memory	Mem. texturas
-u	Pack Order	Orden bolsa
+u	Pack Compression	Compresión texturas
+u	Pack Memory	Memoria texturas
+u	Pack Order	Sin ordenar
 u	Pack textures: {} of {} MB{}	Texturas del paquete: {} de {} MB{}
 u	Page	Página
 u	Page >	Pág. >
@@ -2515,21 +2642,32 @@ u	Personal Light	Luz personal
 u	Pet	Mascota
 u	Pet Buffs	Buffs mascota
 u	Pet Damage	Daño de mascota
-u	Pet Heals	Cura mascota
+u	Pet Heals	Curas mascota
 u	Pet Procs	Procs mascota
 u	Pets	Mascotas
 u	Physical	Físico
+u	Pick a class...	Elige una clase...
 u	Pick a colour	Elige un color
 u	Pick a faction in the faction window (Track), or /track faction <name>	Elige una facción en la ventana de facciones (Seguir), o /track faction <name>
 u	Pick a place for your macro: tap a direction. A ? is an empty one.	Elige un lugar para tu macro: toca una dirección. Un ? es un lugar vacío.
-u	Pin	Anclar
+u	Pick a target first: Next Target, or a click.	Elige antes un objetivo: Sig. objetivo, o un clic.
+u	Pick one or more	Elige uno o más
+u	Pin	Fijar
 u	Pink	Rosa
 u	Places	Lugares
+u	Play EverQuest Online Adventures: Frontiers	Jugar EverQuest Online Adventures: Frontiers
+u	Play with it anyway?	¿Jugar con él de todos modos?
 u	PlayStation 2 disc image	Imagen de disco de PlayStation 2
 u	Playback Device	Salida de audio
 u	Player	Jugador
 u	Player Search	Buscar jugadores
+u	Players	Jugadores
+u	Players ({})	Jugadores ({})
+u	Players who fit will join without asking.	Los jugadores que encajen se unirán sin pedirlo.
+u	Playing	Jugando
 u	Plays on {}	Suena en {}
+u	Please enter the EverQuest Online Adventures: Frontiers account key to activate your account.	Para activar tu cuenta, introduce la clave de cuenta de EverQuest Online Adventures: Frontiers.
+u	Please enter your credit card number and the billing address associated with that card.  If you are from Canada, choose 'OT - Other (Non USA)' for the state.	Introduce el número de tu tarjeta de crédito y la dirección de facturación asociada a ella.  Si eres de Canadá, elige 'OT - Other (Non USA)' como estado.
 u	Please wait for the previous request to complete.	Espera a que termine la solicitud anterior.
 u	Point	Señalar
 u	Point Popups	Avisos de puntos
@@ -2538,20 +2676,24 @@ u	Points Spent:	Puntos usados:
 u	Port here, {}	Portal aquí, {}
 u	Port: {}	Portal: {}
 u	Position	Posición
+u	Postal Code:	Código postal:
 u	Power	Poder
 u	Power Bars	Barras de poder
 u	Precache Textures	Precargar texturas
 u	Precaching	Precargando
 u	Preset	Perfil
 u	Press	Pulsar
-u	Press To Toggle	Pulsar para alternar
+u	Press Next Target, or click it, to pick this target.	Pulsa Sig. objetivo, o haz clic en él, para elegir este objetivo.
+u	Press To Toggle	Alternar
 u	Press a key	Pulsa una tecla
+u	Press again if you accept	Pulsa otra vez si aceptas
 u	Press again to apply	Pulsa otra vez para aplicar
 u	Press again to rebuild	Pulsa otra vez para rehacer
 u	Press again to reset	Pulsa otra vez: restablecer
 u	Press the controller's button for {}. |t gives up.	Pulsa el botón del control para {}. |t cancela.
 u	Press the key (or a middle or side mouse button, or turn the wheel) for {}. Esc gives up.	Pulsa la tecla (o un botón central o lateral del mouse, o gira la rueda) para {}. Esc cancela.
 u	Press the key for {}. Esc gives up.	Pulsa la tecla para {}. Esc cancela.
+u	Press {}	Pulsa {}
 u	Press {} or type /freecam to bring the camera back	Pulsa {} o escribe /freecam para devolver la cámara
 u	Press... {}	Pulsa... {}
 u	Presses (all at once)	Pulsa (todo a la vez)
@@ -2561,11 +2703,12 @@ u	Privacy List	Privacidad
 u	Procedural Grass	Hierba procedural
 u	Profanity Filter	Filtro de groserías
 u	Protanopia	Protanopía
+u	Puddles, lit fog, lying snow	Charcos, niebla iluminada, nieve en el suelo
 u	Purple	Morado
 u	Pushed past the run's edge, a stick runs. On the map: pan up.	Empujado más allá del borde de carrera, el stick te hace correr. En el mapa: mover arriba.
 u	Put on Spell Bar	Poner en la barra
 u	Put {} on a spell gem ({} lets go)	Pon {} en una gema de hechizo ({} la suelta)
-u	Puts every key and button back as the game began. The macros (Options, Macros) keep what they press, and their triggers of keys no row has.	Deja todas las teclas y botones como al empezar el juego. Los macros (Opciones, Macros) conservan lo que pulsan y sus activadores con teclas que no están en ninguna fila.
+u	Puts every key and button back as the game began. The macros (Options, Macros) keep what they press, and their triggers of keys no row has.	Deja todas las teclas y botones como al empezar el juego. Las macros (Opciones, Macros) conservan lo que pulsan y sus activadores con teclas que no están en ninguna fila.
 u	Puts this layout on the HUD	Pone este diseño en el HUD
 u	Qeynos Crest	Emblema de Qeynos
 u	Quantity	Cantidad
@@ -2573,7 +2716,9 @@ u	Quest	Misión
 u	Quest Giver	Da misiones
 u	Quest Givers	Dan misiones
 u	Quest Helper	Guía de misiones
-u	Quest Tracker	Seg. de misiones
+u	Quest Helper off: quest marks and the tracker are hidden. Press the same key again to show them.	Guía de misiones desactivada: se ocultan las marcas y el seguimiento de misiones. Pulsa la misma tecla otra vez para mostrarlos.
+u	Quest Helper on: quest marks and the tracker are shown.	Guía de misiones activada: se muestran las marcas y el seguimiento de misiones.
+u	Quest Tracker	Misiones seguidas
 u	Quest giver	Da misiones
 u	Quest items:	Objetos de misión:
 u	Questions	Preguntas
@@ -2585,7 +2730,7 @@ u	Quick chat	Chat rápido
 u	Quick menu: down	Menú rápido: abajo
 u	Quick menu: up	Menú rápido: arriba
 u	Quick menu: {}	Menú rápido: {}
-u	R stick {}	Stick D{}
+u	R stick {}	Stick D {}
 u	R2 Changes Channel	R2 cambia el canal
 u	REASON UNKNOWN	MOTIVO DESCONOCIDO
 u	RIME MARK	ESCARCHA
@@ -2596,19 +2741,27 @@ u	Raid ({}) Groups {}-{}	Banda ({}) grupos {}-{}
 u	Raid ({}) {}-{}	Banda ({}) {}-{}
 u	Raid Flag	Marca de banda
 u	Raid List	Lista de banda
-u	Raid Mercs	Mercs de banda
+u	Raid Mercs	Mercs de la banda
 u	Raid Prompts	Avisos de banda
 u	Raid list rows, group cycling	Filas de lista de banda, ciclo de grupo
+u	Raise it if a stick drifts	Súbela si un stick se desvía solo
 u	Range	Alcance
 u	Ranged	A distancia
 u	Ranger	Guardabosque
 u	Rare: {}	Raro: {}
 u	Ray Tracing	Trazado de rayos
+u	Ray traced storms	Tormentas con RT
 u	Read the board again	Volver a leer el tablón
 u	Read the list again	Leer la lista otra vez
 u	Reading the board...	Leyendo el tablón...
 u	Reading the list...	Leyendo la lista...
 u	Reading {}	Leyendo {}
+u	Reads controller {}	Lee el control {}
+u	Reads controller {} in front	Lee control {} al frente
+u	Reads every controller	Lee todos los controles
+u	Reads none	No lee ninguno
+u	Reads none, not in front	No lee ninguno: no está al frente
+u	Reads none, window {} in front	No lee ninguno; al frente, ventana {}
 u	Ready: used after a restart	Listo: se usa al reiniciar
 u	Rebuild	Rehacer
 u	Rebuild Pack Cache	Rehacer caché
@@ -2621,20 +2774,22 @@ u	Red con	Dif. roja
 u	Refused by the server	Rechazado por el servidor
 u	Register	Registrarse
 u	Register a character	Registrar un personaje
-u	Registered	Registrado
+u	Registered	En la lista
 u	Registering...	Registrando...
 u	Relief and highlights	Relieve y brillos
 u	Remove from Instance	Quitar de instancia
 u	Removes Abilities	Quita habilidades
 u	Rename	Renombrar
-u	Rename the spell set	Renombra el juego de hechizos
+u	Rename the spell set	Renombra el conjunto de hechizos
+u	Rental Number	N.º de alquiler
 u	Repeat	Repetir
+u	Repeat New Password	Repite contraseña
 u	Replaces 	Reemplaza 
 u	Reply	Responder
 u	Reply All	Resp. a todos
-u	Request timed out, please try again.  If the problem persists, please ensure that your network cables are connected.	La solicitud caducó, intenta de nuevo.  Si el problema continúa, asegúrate de que tus cables de red estén conectados.
+u	Request timed out, please try again.  If the problem persists, please ensure that your network cables are connected.	Se agotó el tiempo de la solicitud, inténtalo de nuevo.  Si el problema continúa, asegúrate de que los cables de red estén conectados.
 u	Requests	Peticiones
-u	Required Abilities	Habilid. requeridas
+u	Required Abilities	Habilidades requeridas
 u	Required Masteries	Maestrías requeridas
 u	Requirements	Requisitos
 u	Reset	Reiniciar
@@ -2653,16 +2808,22 @@ u	Retail	Original
 u	Retail List	Lista original
 u	Retreat	Retirada
 u	Retreat! We can't win this one.	¡Retirada! Esta no la podemos ganar.
+u	Right	Derecha
+u	Right Controller	Control der.
+u	Right Hand	Mano derecha
+u	Right Keys	Teclas der.
 u	Right-click to remove	Clic derecho para quitar
 u	Rogue	Pícaro
 u	Rolls	Dados
 u	Rose	Rosado
 u	Round Shadows	Sombras redondas
-u	Runs Macro {} while held: {}. |x binds it again, |s takes it off.	Ejecuta el macro {} mientras se mantiene: {}. |x lo reasigna, |s lo quita.
+u	Run	Correr
+u	Runs Macro {} while held: {}. |x binds it again, |s takes it off.	Ejecuta la macro {} mientras se mantiene: {}. |x lo reasigna, |s lo quita.
 u	STA MAX	STA MÁX.
 u	STR MAX	STR MÁX.
 u	Sacrifice ({}/15)	Sacrificio ({}/15)
 u	Sad	Triste
+u	Said no	Rechazó
 u	Sand	Arena
 u	Sat	Sáb
 u	Saturation	Saturación
@@ -2670,16 +2831,17 @@ u	Save	Guardar
 u	Save HUD Layout	Guardar diseño HUD
 u	Save Over	Sobrescribir
 u	Save as New Set	Guardar como nuevo
-u	Save as New Set ({} of {}, full)	Guardar como juego nuevo ({} de {}, lleno)
+u	Save as New Set ({} of {}, full)	Guardar como conjunto nuevo ({} de {}, lleno)
 u	Save on a device first	Guarda antes en un equipo
-u	Save to Account	Guardar en la cuenta
+u	Save to Account	Guardar en cuenta
 u	Saved as {}	Guardado como {}
 u	Saves the HUD as it is now	Guarda el HUD actual
 u	Saves to your account	Se guarda en tu cuenta
 u	Saving & Sharing	Guardar y compartir
 u	Saving...	Guardando...
 u	Say	Decir
-u	Screen Shake	Temblor
+u	Say "voice help" for the list	Di "voice help" para ver la lista
+u	Screen Shake	Temblor pantalla
 u	Search	Buscar
 u	Search Options	Buscar opciones
 u	Search for Group	Buscar grupo
@@ -2695,12 +2857,12 @@ u	Server	Servidor
 u	Set Focus	Fijar foco
 u	Set Quantity	Fijar cantidad
 u	Set our message	Escribir nuestro mensaje
-u	Sets	Juegos
+u	Sets	Conjuntos
 u	Settings	Ajustes
 u	Settings can't be read	No se pueden leer los ajustes
 u	Settings…	Ajustes…
 u	Shade where sky is hidden	Sombra donde no se ve el cielo
-u	Shadow Distance	Dist. de sombras
+u	Shadow Distance	Alcance sombras
 u	Shadowknight	Caballero sombrío
 u	Shadows, terrain and rain	Sombras, terreno y lluvia
 u	Shaman	Chamán
@@ -2727,29 +2889,36 @@ u	Show this server	Ver este servidor
 u	Show to	Mostrar a
 u	Show to {}	Mostrar a {}
 u	Shown	Visible
-u	Shown with Stacked Spell Bars	Se ve con Barras de hechizos apiladas
+u	Shows Next	Muestra
 u	Shows or hides the Quest Helper (the quests' marks on the map and the minimap, and the quest tracker), as Extended's Quests page does, and keeps it.	Muestra u oculta la Guía de misiones (las marcas de misiones en el mapa y el minimapa, y el seguimiento de misiones), como la página Misiones de Extendido, y lo recuerda.
-u	Shows or hides the Stat Window (health, power, HoT, PoT, AC, the stats and the resists), as Extended's Status Windows page and /stats do, and keeps it.	Muestra u oculta la ventana de atributos (vida, poder, HoT, PoT, AC, los atributos y las resistencias), como la página Ventanas de estado de Extendido y /stats, y lo recuerda.
+u	Shows or hides the Stat Window (health, power, HoT, PoT, AC, the stats and the resists), as Extended's Status Windows page and /stats do, and keeps it.	Muestra u oculta la ventana de atributos (salud, poder, HoT, PoT, AC, los atributos y las resistencias), como la página Ventanas de estado de Extendido y /stats, y lo recuerda.
 u	Shows or hides the minimap, as Extended's Map page does, and keeps it. On the map: a community marker suggested.	Muestra u oculta el minimapa, como la página Mapa de Extendido, y lo recuerda. En el mapa: sugerir un marcador de la comunidad.
 u	Shuffle	Al azar
 u	Silver	Plata
 u	Size & Opacity	Tamaño y opacidad
 u	Size & Sharpness	Tamaño y nitidez
-u	Size applies to custom cursors	El tamaño se aplica a los cursores propios
-u	Skip	Saltar
+u	Size applies to custom cursors	El tamaño se aplica a los cursores personalizados
+u	Skip	Omitir
 u	Skull	Calavera
-u	Sky	Celeste
-u	Slain by {}	Muerto por {}
-u	Slain by {} in {}.	Muerto por {} en {}.
-u	Slain by {}.	Muerto por {}.
+u	Sky	Cielo
+u	Sky (light)	Cielo
+u	Slain by {}	Muerte a manos de {}
+u	Slain by {} in {}.	Muerte a manos de {} en {}.
+u	Slain by {}.	Muerte a manos de {}.
 u	Slot	Ranura
+u	Slot Highlight	Resaltar ranura
 u	Slow in Background	Lento en 2.º plano
+u	Smart Button	Botón inteligente
+u	Smart Button Uses	Botón intel. usa
+u	Smart Button Uses{}	Usa el Botón inteligente{}
 u	Smith	Herrero
 u	Smiths	Herreros
 u	Smooth	Suave
 u	Smooths jagged edges	Suaviza bordes dentados
+u	Snap Turn	Giro por pasos
 u	Snowflake	Copo de nieve
 u	Someone	Alguien
+u	Something is in the way. Walk round it and press Go To Target again.	Hay algo en medio. Rodéalo y pulsa Ir al objetivo otra vez.
 u	Sort	Ordenar
 u	Sort: {}	Orden: {}
 u	Sound	Sonido
@@ -2758,29 +2927,35 @@ u	Space Center	Space Centrar
 u	Speak with {}	Habla con {}
 u	Spell	Hechizo
 u	Spell Bar Layout	Barras de hechizos
-u	Spell Bar Opacity	Opac. de barras
+u	Spell Bar Opacity	Opacidad barras
 u	Spell Bar Rows	Filas de hechizos
-u	Spell Bar Size	Tam. de barras
+u	Spell Bar Size	Tamaño barras
 u	Spell Bars	Barras de hechizos
 u	Spell Book	Hechizos
 u	Spell Cooldowns	Recarga de hechizos
 u	Spell Effect Limit	Límite de efectos
 u	Spell Merchant	Mercader de hechizos
-u	Spell Merchants	Merc. de hechizos
-u	Spell Merchants Shown	Mercs. de hechizos
-u	Spell Sets: {}	Juegos: {}
+u	Spell Merchants	Venta de hechizos
+u	Spell Merchants Shown	Hechizos en venta
+u	Spell Range	Alcance hech.
+u	Spell Sets: {}	Conjuntos: {}
+u	Spell Tooltip	Detalle de hechizo
+u	Spell details appear here.	Los detalles del hechizo aparecen aquí.
 u	Spell gem {} holds no macro gem.	La gema de hechizo {} no tiene gema de macro.
 u	Spell gem {} holds {}: a macro gem goes on an empty slot.	La gema de hechizo {} tiene {}: una gema de macro va en una ranura vacía.
 u	Spell gem {}: {} ({})	Gema de hechizo {}: {} ({})
 u	Spell merchant	Mercader de hechizos
 u	Spellbar	Hechizos
 u	Spells	Hechizos
+u	Spells {}	Hechizos {}
 u	Split Rows	Separar filas
 u	Stacked	Apiladas
 u	Stacked Spell Bars	Barras de hechizos apiladas
 u	Start Menu	Menú Start
 u	Start menu	Menú Start
+u	Start my own group	Crear mi propio grupo
 u	Starting the update ({})	Iniciando la actualización ({})
+u	Starts the Attack	Inicia el ataque
 u	Stat Maximums	Máximos de atributos
 u	Stat Window	Atributos
 u	Stat {}	Atributo {}
@@ -2788,18 +2963,27 @@ u	State	Estado
 u	Stats	Atributos
 u	Status	Estado
 u	Status Windows	Ventanas de estado
+u	Steer	Girar
+u	Steering Lock	Fijar dirección
+u	Step Back	Paso atrás
+u	Stick Dead Zone	Zona muerta de sticks
 u	Stick Size	Tamaño de stick
+u	Stick pressed	Stick pulsado
 u	Sticks drawn at {}% here	Sticks dibujados al {}% aquí
 u	Sticks, drag, pinch: pan and zoom	Sticks, arrastrar, pellizcar: mover y zoom
 u	Stock	Reserva
 u	Stop Ignoring	Dejar de ignorar
 u	Stop Tracking	Dejar de seguir
+u	Stop listing	Quitar anuncio
+u	Stop looking	Dejar de buscar
 u	Stop taking applications	No aceptar solicitudes
+u	Storms lit by the world	Tormentas iluminadas por el mundo
 u	Strafe	Lateral
 u	Strafe Speed	Velocidad lateral
 u	Suggest	Sugerir
 u	Sun	Dom
 u	Sun Shadows	Sombras del sol
+u	Sun Shadows and Light Shadows are left off on iPhones and iPads for now: they stopped the game there. The rest draws as before.	Sombras del sol y Sombras de luces quedan desactivadas por ahora en iPhone y iPad: allí detenían el juego. Lo demás se dibuja como antes.
 u	Sun Shadows need Dynamic Lighting	Sombras del sol requiere Iluminación dinámica
 u	Sun and sky light traced	Luz del sol y el cielo trazada
 u	Surrender	Rendirse
@@ -2813,12 +2997,18 @@ u	Take	Tomar
 u	Take Back	Recuperar
 u	Take One	Tomar uno
 u	Take a Stack	Tomar una pila
+u	Take a few steps	Da unos pasos
 u	Take applications	Aceptar solicitudes
 u	Take back my application	Retirar mi solicitud
 u	Taken	Recibido
+u	Takes effect at next start	Se aplica al reiniciar el juego
 u	Takes the target out of the group.	Saca al objetivo del grupo.
-u	Takes up this weapon set, on a server that keeps weapon sets, as clicking it on the Utility Bars does. No key until you give it one.	Toma este juego de armas, en un servidor que los guarda, igual que al hacerle clic en las barras de utilidad. Sin tecla hasta que le des una.
+u	Takes up this weapon set, on a server that keeps weapon sets, as clicking it on the Utility Bars does. No key until you give it one.	Toma este conjunto de armas, en un servidor que los guarda, igual que al hacerle clic en las barras de utilidad. Sin tecla hasta que le des una.
+u	Talk	Hablar
 u	Talk (hold: {})	Hablar (mant.: {})
+u	Talk / Loot	Hablar / Saquear
+u	Tank	Tanque
+u	Tap	Pulsar
 u	Tap to cycle to the next creature the camera looks at, nearest the center first: from the camera, as the PS2 did, or in the PC interface from your character, so zooming does not change it. Those on your own level come before those on a floor above or below. Hold to aim with the crosshair. In a window Tab is |8. On the map |8 zooms in.	Toca para pasar a la siguiente criatura que mira la cámara, primero la más cercana al centro: medido desde la cámara, como en la PS2, o en la interfaz de PC desde tu personaje, así que el zoom no lo cambia. Las de tu mismo piso van antes que las de un piso superior o inferior. Mantén para apuntar con la mira. En una ventana Tab es |8. En el mapa |8 acerca el zoom.
 u	Tap: waypoint	Tocar: marca
 u	Tap: waypoint, hold: the group's	Tocar: marca; mantener: la del grupo
@@ -2827,7 +3017,7 @@ u	Target Details	Datos del objetivo
 u	Target First	Objetivo primero
 u	Target Focus	Apuntar al foco
 u	Target Level	Nivel del objetivo
-u	Target Window	Vent. de objetivo
+u	Target Window	En objetivo
 u	Target a player to inspect them.	Elige a un jugador como objetivo para inspeccionarlo.
 u	Target of Target	Objetivo del objetivo
 u	Target: group 2	Objetivo: grupo 2
@@ -2839,17 +3029,17 @@ u	Target: {}	Objetivo: {}
 u	Target: {}, group, {}	Objetivo: {}, grupo, {}
 u	Targets your focus target. /focus target does the same. No controller button until you give it one.	Elige tu foco como objetivo. /focus target hace lo mismo. Sin botón del control hasta que le des uno.
 u	Teal	Turquesa
-u	Teleport	Teleportar
+u	Teleport	Teletransporte
 u	Tell	Susurro
 u	Tells	Susurros
-u	Tells (tab)	Priv.
+u	Tells (tab)	Susur.
 u	Terrain Blending	Mezcla del terreno
-u	Test Roll {}	Dados de prueba {}
-u	Text Entry	Texto
+u	Test Roll {}	Tirada de prueba {}
+u	Text Entry	Entrada de texto
 u	Text Filter	Filtro de texto
 u	Texture Filtering	Filtro de texturas
-u	Texture Packs	Texturas propias
-u	That is not a server address. Enter a host name (eqoa.example.com) or an IPv4 address (192.0.2.10), or leave it blank for none.	Eso no es una dirección de servidor. Ingresa un nombre de host (eqoa.example.com) o una dirección IPv4 (192.0.2.10), o déjalo vacío para no usar ninguno.
+u	Texture Packs	Paquetes texturas
+u	That is not a server address. Enter a host name (eqoa.example.com) or an IPv4 address (192.0.2.10), or leave it blank for none.	Eso no es una dirección de servidor. Escribe un nombre de host (eqoa.example.com) o una dirección IPv4 (192.0.2.10), o déjalo vacío para no usar ninguno.
 u	That mercenary must be active to edit its spellbar.	Ese mercenario debe estar activo para editar su barra de hechizos.
 u	That world has no map	Ese mundo no tiene mapa
 u	That world is not on this disc	Ese mundo no está en este disco
@@ -2879,19 +3069,29 @@ u	The PS2 shows 24 at once	La PS2 muestra 24 a la vez
 u	The PS2's own spell visuals	Los efectos de hechizo de la PS2
 u	The Prophet of Envar's tower	La torre del Profeta de Envar
 u	The Stat Window is off on this server.	La ventana de atributos está desactivada en este servidor.
+u	The VR runtime won't load: {}.	No se puede cargar el runtime de VR: {}.
+u	The VR session isn't running.	La sesión de VR no está en marcha.
+u	The VR session was lost: {}.	Se perdió la sesión de VR: {}.
 u	The blue menu arrow, pointing up and left	La flecha azul del menú, hacia arriba y la izquierda
-u	The browser can no longer read your disc image: it was moved, renamed or changed, or is on a drive or cloud folder that went away. Reload the page and choose it again, best from a folder on this computer. ({})	El navegador ya no puede leer tu imagen de disco: se movió, cambió de nombre o se modificó, o está en una unidad o carpeta en la nube que ya no está. Recarga la página y elígela otra vez, mejor desde una carpeta de esta computadora. ({})
+u	The browser can no longer read your disc image: it was moved, renamed or changed, or is on a drive or cloud folder that went away. Reload the page and choose it again, best from a folder on this computer. ({})	El navegador ya no puede leer tu imagen de disco: se movió, cambió de nombre o se modificó, o está en una unidad o carpeta en la nube que ya no está disponible. Recarga la página y elígela otra vez, mejor desde una carpeta de este equipo. ({})
+u	The chat size could not be saved: {}	No se pudo guardar el tamaño del chat: {}
+u	The chosen slot on the bars	La ranura elegida en las barras
 u	The client cannot open {} (its name is not Unicode): rename it or move it.	El cliente no puede abrir {} (su nombre no es Unicode): cámbiale el nombre o muévelo.
 u	The client is made for EverQuest Online Adventures: Frontiers (USA), SLUS-20744	El cliente está hecho para EverQuest Online Adventures: Frontiers (USA), SLUS-20744
 u	The disc image chosen last time cannot be used: {}.	La imagen de disco elegida la última vez no se puede usar: {}.
 u	The duel invitation has expired.	La invitación a duelo ha caducado.
 u	The game has no key for it: a key put here presses |t. In a window |t is {}, Escape or Backspace on the keyboard.	El juego no tiene tecla para esto: una tecla puesta aquí pulsa |t. En una ventana |t es {}, Escape o Backspace en el teclado.
 u	The game has no key for this: its button only.	El juego no tiene tecla para esto: solo su botón.
+u	The game is on the wrong graphics card for the headset: {}.	El juego usa una tarjeta gráfica que no es la del visor: {}.
 u	The game's Assist Target: whom the target is targeting, as the server answers.	El Asistir objetivo del juego: a quién apunta tu objetivo, según responda el servidor.
 u	The game's folder is read-only	La carpeta del juego es de solo lectura
 u	The game's size is {}	El tamaño del juego es {}
 u	The guild list	La lista de gremios
-u	The move into {} failed ({}). You were logged out where the server has you: log in again.	Falló el traslado a {} ({}). Se cerró tu sesión donde te tiene el servidor: vuelve a entrar.
+u	The hand that points	La mano que apunta
+u	The layout's keys and buttons are back where they began; macros are kept.	Las teclas y botones de la disposición han vuelto a su estado inicial; las macros se conservan.
+u	The marker list answered {}: nothing was kept.	La lista de marcadores respondió {}: no se guardó nada.
+u	The mouse steers with no button held. Again, or Escape, gives the pointer back.	El mouse gira sin mantener ningún botón. Otra pulsación, o Escape, devuelve el puntero.
+u	The move into {} failed ({}). You were logged out where the server has you: log in again.	Falló el traslado a {} ({}). Se cerró tu sesión donde el servidor te registró: vuelve a entrar.
 u	The orbiting camera's.	De la cámara orbital.
 u	The orbiting camera's. On the map: |x.	De la cámara orbital. En el mapa: |x.
 u	The password page is opening in your web browser: {}  Ask for a new password there; a GM sends it to you. A password you know is changed there too.	La página de contraseñas se está abriendo en tu navegador: {}  Pide allí una contraseña nueva; un GM te la enviará. Si conoces tu contraseña, también puedes cambiarla allí.
@@ -2903,9 +3103,12 @@ u	The sticks stay sticks.	Los sticks siguen siendo sticks.
 u	The update server did not answer. Playing with the files {} sent on {} UTC.	El servidor de actualización no respondió. Se juega con los archivos que {} envió el {} UTC.
 u	The weather preview ended: another world.	La vista previa del clima terminó: otro mundo.
 u	The weather preview is off.	La vista previa del clima está desactivada.
+u	The world change to {} failed: {}	Falló el cambio al mundo {}: {}
+u	The world could not be swapped for the other art's: {}	No se pudo cambiar el mundo por el del otro arte: {}
 u	Their drops: {}	Su botín: {}
 u	Theme	Tema
 u	There are no chat tabs: {} sends a kind of line to one.	No hay pestañas de chat: {} envía un tipo de línea a una.
+u	They want to join	Quieren unirse
 u	This European disc of 2003 already has nearly all of Frontiers' art: {}.	Este disco europeo de 2003 ya tiene casi todo el arte de Frontiers: {}.
 u	This Hardcore character has fallen and cannot enter the world.	Este personaje Hardcore ha caído y no puede entrar al mundo.
 u	This Hardcore character's journey is over.	El viaje de este personaje Hardcore ha terminado.
@@ -2914,7 +3117,7 @@ u	This disc starts {}, which is not EverQuest Online Adventures: {}.	Este disco 
 u	This disc starts {}, which is not Frontiers. {}.	Este disco inicia {}, que no es Frontiers. {}.
 u	This image has no SYSTEM.CNF, so it is not a PlayStation 2 disc. {}.	Esta imagen no tiene SYSTEM.CNF, así que no es un disco de PlayStation 2. {}.
 u	This image has no SYSTEM.CNF, so it is not a PlayStation 2 disc: {}.	Esta imagen no tiene SYSTEM.CNF, así que no es un disco de PlayStation 2: {}.
-u	This image is cut short (a dump or a copy that stopped early): it has {} of its {} bytes, and {} of the disc's {} incomplete, so parts of the game will not load. Dump or copy it again.	Esta imagen está cortada (un volcado o una copia que se detuvo antes de tiempo): tiene {} de sus {} bytes, y {} de los {} a medias en el disco, así que partes del juego no se cargarán. Vuelve a volcarla o copiarla.
+u	This image is cut short (a dump or a copy that stopped early): it has {} of its {} bytes, and {} of the disc's {} incomplete, so parts of the game will not load. Dump or copy it again.	Esta imagen está incompleta (un volcado o una copia que se detuvo antes de tiempo): tiene {} de sus {} bytes, y {} de los {} a medias en el disco, así que partes del juego no se cargarán. Vuelve a volcarla o copiarla.
 u	This is a 2002 beta of EverQuest Online Adventures, its files laid out apart: {}.	Esta es una beta de 2002 de EverQuest Online Adventures, con los archivos en otro orden: {}.
 u	This is the Frontiers beta: {}.	Esta es la beta de Frontiers: {}.
 u	This is the Frontiers disc the game runs off: {}.	Este es el disco de Frontiers con el que funciona el juego: {}.
@@ -2933,18 +3136,20 @@ u	This server's meter counts damage alone	El medidor de este servidor solo cuent
 u	This server: {} within {}	Este servidor: {} dentro de {}
 u	Thu	Jue
 u	Ticket #	Ticket n.º
+u	Tilt Down	Inclinar -
+u	Tilt Up	Inclinar +
 u	Tilt down, zoom out	Inclinar abajo, alejar
 u	Tilt up, zoom in	Inclinar arriba, acercar
 u	Tilts the camera, or brings the orbit in.	Inclina la cámara o acerca la órbita.
 u	Tilts the camera, or takes the orbit out.	Inclina la cámara o aleja la órbita.
 u	Tip	Consejo
-u	To name a chat tab: /tabname 1 Loot (tabs 1 to 3, eight characters at most).	Para nombrar una pestaña de chat: /tabname 1 Loot (pestañas 1 a 3, máximo ocho caracteres).
 u	To name a chat tab: /tabname 1 Loot (tabs 1 to 4, eight characters at most).	Para nombrar una pestaña de chat: /tabname 1 Loot (pestañas 1 a 4, máximo ocho caracteres).
-u	To sort the results page, use |7 and |8 to switch between different columns of results. This will sort those columns as well.	Para ordenar la página de resultados, usa |7 y |8 para cambiar entre las columnas. Eso también las ordena.
+u	To sort the results page, use |7 and |8 to switch between different columns of results. This will sort those columns as well.	Para ordenar la página de resultados, usa |7 y |8 para cambiar de columna. Eso también la ordena.
 u	To {}	A {}
 u	Too big for a code	Muy grande para un código
 u	Too big for this server	Muy grande para este servidor
 u	Too big to save ({} KB)	Muy grande ({} KB)
+u	Too far for Go To Target. Walk closer first.	Demasiado lejos para Ir al objetivo. Acércate antes.
 u	Too many tries; wait	Demasiados intentos; espera
 u	Torches Only	Solo antorchas
 u	Touch	Táctil
@@ -2959,8 +3164,8 @@ u	Tracking faction: {} (this server keeps no faction tracker; it shows on server
 u	Tracking faction: {}.	Siguiendo la facción: {}.
 u	Tracking {}	Siguiendo {}
 u	Trade	Comercio
-u	Trainer	Instructor
-u	Trainers	Instructores
+u	Trainer	Entrenador
+u	Trainers	Entrenadores
 u	Tranquility	Tranquilidad
 u	Triangle	Triángulo
 u	Trigger	Activador
@@ -2971,6 +3176,7 @@ u	Try /cast a1, /cast u1, /wait 1 or /assist	Prueba /cast a1, /cast u1, /wait 1 
 u	Tue	Mar
 u	Turn	Girar
 u	Turn on to move each stick or button	Actívalo para mover cada stick o botón
+u	Turning in the headset	Cómo se gira con el visor
 u	Turns or steps aside, as the camera has it. On the map: pan left.	Gira o da un paso lateral, según la cámara. En el mapa: mover a la izquierda.
 u	Turns or steps aside, as the camera has it. On the map: pan right.	Gira o da un paso lateral, según la cámara. En el mapa: mover a la derecha.
 u	Type	Tipo
@@ -2990,16 +3196,18 @@ u	Unmemorize	Olvidar
 u	Unpin	Soltar
 u	Unregister	Retirarse
 u	Unstacked, a page after the items	Sin apilar: tras los objetos
+u	Up	Arriba
 u	Up and down scroll a line. Tap Tab to cycle chat tabs and panes. In PC, Left and Right page through chat, and Shift with either keeps its link or channel action. Z (L2) gives the buff bar the arrows: Enter (|x) selects a buff, Backspace (|s) removes it, Escape (|t) or Z again lets go. With the mouse, left-click a buff to select it, right-click (long-press on touch) to remove it. In a window C is |c (the factions' next page).	Arriba y abajo desplazan una línea. Toca Tab para recorrer las pestañas y paneles del chat. En PC, Left y Right pasan páginas del chat, y Shift con cualquiera conserva su acción de enlace o canal. Z (L2) da las flechas a la barra de buffs: Enter (|x) elige un buff, Backspace (|s) lo quita, Escape (|t) o Z otra vez la suelta. Con el mouse, clic izquierdo en un buff para elegirlo, clic derecho (pulsación larga en pantalla táctil) para quitarlo. En una ventana C es |c (la página siguiente de las facciones).
 u	Up, down: a filter	Arriba, abajo: un filtro
 u	Up, down: a place	Arriba, abajo: un lugar
 u	Update Notices	Avisos de versión
 u	Update the game for it	Actualiza el juego para usarlo
 u	Update to load these	Actualiza para cargarlos
-u	Updates & Loading	Versión y carga
+u	Updates & Loading	Versiones y carga
 u	Upper Left	Arriba izq.
+u	Upper button	Botón superior
 u	Usage	Uso
-u	Usage: /weatherpreview rain|snow|sand|whiteout|clear [light|moderate|heavy], or off (on this client only).	Uso: /weatherpreview rain|snow|sand|whiteout|clear [light|moderate|heavy], u off (solo en este cliente).
+u	Usage: /weatherpreview rain, snow, sand, whiteout or clear, then light, moderate or heavy; or off (on this client only).	Uso: /weatherpreview rain, snow, sand, whiteout o clear, y luego light, moderate o heavy; u off (solo en este cliente).
 u	Use Save to Account	Usa Guardar en la cuenta
 u	Use eqoaclassic.com	Usar eqoaclassic.com
 u	Used after a restart	Se usa al reiniciar
@@ -3008,22 +3216,53 @@ u	Uses the equipped spell in this slot. Memorize it in the spell book and wait f
 u	Uses the equipped spell in this slot. PC mode defaults 1 through 0 to Bar 1. Bind other gems to keys or combinations such as Shift+1 or Ctrl+2. Spell Bar Rows controls the PC rows.	Usa el hechizo equipado en esta ranura. El modo PC asigna de 1 a 0 a la Barra 1. Asigna otras gemas a teclas o combinaciones como Shift+1 o Ctrl+2. Filas de hechizos controla las filas de PC.
 u	Uses the item on this quick slot, as clicking it on the Utility Bars does (Extended > HUD > Action Bars > Stacked Spell Bars shows them). No key until you give it one.	Usa el objeto de esta ranura rápida, igual que al hacerle clic en las barras de utilidad (Extendido > HUD > Barras de acción > Barras de hechizos apiladas las muestra). Sin tecla hasta que le des una.
 u	Uses this slot when the second item quickbar is visible. Choose 2 under Extended > HUD > Action Bars > Item Quickbars.	Usa esta ranura cuando la segunda barra de objetos está visible. Elige 2 en Extendido > HUD > Barras de acción > Barras de objetos.
-u	Uses your usual pointer and size	Usa tu puntero y tamaño habituales
+u	Uses your usual pointer and size	Usa tu puntero habitual
 u	Utility Bar Layout	Barras de utilidad
 u	Utility Bars	Barras de utilidad
+u	VR (Early Alpha)	VR (alfa temprana)
+u	VR Headset	Visor de VR
+u	VR can't use Vulkan: {}.	La VR no puede usar Vulkan: {}.
+u	VR closed: the game goes on on the screen	VR cerrada: el juego sigue en pantalla
+u	VR error: {}.	Error de VR: {}.
+u	VR graphics error: {}.	Error gráfico de VR: {}.
+u	VR is unfinished and may have bugs, freezes or flicker. It may cause nausea, dizziness or eye strain: stop at once if you feel unwell. You can't see the room around you: clear your play area and be aware of your surroundings.	La VR está sin terminar y puede tener errores, congelarse o parpadear. Puede causar náuseas, mareo o vista cansada: para enseguida si te sientes mal. No ves la habitación: despeja la zona y cuidado con lo que te rodea.
+u	VR needs Direct3D 12: {}.	La VR necesita Direct3D 12: {}.
+u	VR: View Lock	VR: Bloqueo de vista
+u	VR: only the first game window uses the headset. This is window {}: it starts on the screen alone.	VR: solo la primera ventana del juego usa el visor. Esta es la ventana {}: se inicia solo en pantalla.
+u	VR: recentre	VR: recentrar
+u	VR: recentred	VR: recentrada
+u	VR: the graphics device was lost: the game goes on on the screen	VR: se perdió el dispositivo gráfico: el juego sigue en pantalla
+u	VR: the headset is paused	VR: el visor está en pausa
+u	VR: the headset or its runtime went away: the game goes on on the screen	VR: el visor o su runtime ya no está: el juego sigue en pantalla
+u	VR: the last start with the headset stopped before its first picture: this one is on the screen alone, and the next tries the headset again.	VR: el último inicio con el visor se detuvo antes de la primera imagen: este va solo en pantalla, y el próximo volverá a probar el visor.
+u	VR: voice (hold)	VR: voz (mantener)
+u	VR: {} The game goes on on the screen.	VR: {} El juego sigue en pantalla.
 u	Version	Versión
+u	Vibration	Vibración
+u	View Lock	Bloqueo de vista
+u	View Lock is off. To turn it on: Options > Extended > System > VR (Early Alpha).	El Bloqueo de vista está desactivado. Para activarlo: Opciones > Extendido > Sistema > VR (alfa temprana).
+u	View Lock is off: the view follows your head again.	Bloqueo de vista desactivado: la vista vuelve a seguir tu cabeza.
+u	View Lock is on: moving your head moves nothing. Hold the camera button to turn it off. Stop if you feel unwell.	Bloqueo de vista activado: mover la cabeza no mueve nada. Mantén el botón de la cámara para desactivarlo. Para si te sientes mal.
 u	Violet	Violeta
 u	Visibility	Visibilidad
 u	Visit the password page in a web browser: {}  Ask for a new password there; a GM sends it to you. A password you know is changed there too.	Visita la página de contraseñas en un navegador: {}  Pide allí una contraseña nueva; un GM te la enviará. Si conoces tu contraseña, también puedes cambiarla allí.
+u	Voice Commands	Comandos de voz
+u	Voice Commands stopped: {} Turn them off and on to try again.	Los Comandos de voz se detuvieron: {} Desactívalos y actívalos para intentarlo de nuevo.
+u	Voice Commands: hold the voice button, then say one of these.	Comandos de voz: mantén el botón de voz y di uno de estos, en inglés.
+u	Voice: I didn't catch that. Say "voice help" for the list.	Voz: no te he entendido. Di "voice help" para ver la lista.
 u	Vulkan failed; Off, On retries	Vulkan falló; No y Sí para reintentar
+u	WARNING: CAUSES LAG. An 8gb graphics card is the recommended minimum, 12gb is recommended. With 12gb+, set pack memory to 8gb. Under 8gb, use at your own risk: it will lag.	AVISO: CAUSA LAG. El mínimo recomendado es una tarjeta gráfica de 8gb; lo ideal, 12gb. Con 12gb+, pon la memoria de texturas en 8gb. Con menos de 8gb, úsalo bajo tu propio riesgo: irá con lag.
 u	WIS MAX	WIS MÁX.
 u	Wager	Apuesta
 u	Wait a few seconds before the next group waypoint.	Espera unos segundos antes de la siguiente marca de grupo.
 u	Walk Through Pets	Atravesar mascotas
 u	Walk Through Players	Atravesar jugadores
+u	Walk and turn	Caminar y girar
 u	Walk back	Retroceder
 u	Walk forward	Avanzar
+u	Walks straight to your target and stops within reach. Any step of your own ends it.	Camina directo hacia tu objetivo y se detiene al alcance. Cualquier paso tuyo lo interrumpe.
 u	Wand	Varita
+u	Wanted: {}	Se busca: {}
 u	Warning	Advertencia
 u	Warrior	Guerrero
 u	Water mirrors by a ray	El agua refleja con un rayo
@@ -3032,16 +3271,16 @@ u	Waypoint	Marca
 u	Waypoint in 	Marca en 
 u	Waypoint, held: the group's	Marca, mantener: la del grupo
 u	Weapon Swap Back	Volver al arma previa
-u	Weapon set 1	Juego de armas 1
-u	Weapon set 2	Juego de armas 2
-u	Weapon set 3	Juego de armas 3
-u	Weapon set 4	Juego de armas 4
-u	Weapon set: bare hands	Juego de armas: sin armas
+u	Weapon set 1	Conjunto de armas 1
+u	Weapon set 2	Conjunto de armas 2
+u	Weapon set 3	Conjunto de armas 3
+u	Weapon set 4	Conjunto de armas 4
+u	Weapon set: bare hands	Conjunto de armas: sin armas
 u	Weather	Clima
-u	Weather preview (on this client only): {} at {}. /weatherpreview off ends it.	Vista previa del clima (solo en este cliente): {}, {}. /weatherpreview off la termina.
+u	Weather preview (on this client only): {} at {}. /weatherpreview off ends it.	Vista previa del clima (solo en este cliente): {}, intensidad {}. /weatherpreview off la termina.
 u	Wed	Mié
 u	Welcome	Bienvenida
-u	Were Form Armor	Armadura de forma bestial
+u	Were Form Armor	Armadura de licántropo
 u	Weres & Vampires	Licántropos y vampiros
 u	Wet Surfaces	Suelo mojado
 u	What is new in it could not be read here. The release page lists it: {}	No se pudieron leer aquí sus novedades. La página de la versión las indica: {}
@@ -3059,8 +3298,16 @@ u	Which server?	¿Qué servidor?
 u	White	Blanco
 u	White con	Dif. blanca
 u	Who	Quién
+u	Who do you want?	¿A quién buscas?
 u	Window	Ventana
-u	With Auto Attack on, a toggle; on a corpse, its loot. In a window |x is {}; G is |x too in the corpse's window, and |( in the others (a trade's {}). Space does all of it too wherever it makes no jump (Jump's row).	Con el autoataque, lo activa o desactiva; en un cadáver, su botín. En una ventana |x es {}; G también es |x en la ventana del cadáver, y |( en las demás ({} en un comercio). Space también hace todo eso donde no salta (fila de Saltar).
+u	Window {}: controller {}	Ventana {}: control {}
+u	Window {}: controller {} in front	Ventana {}: control {} al frente
+u	Window {}: every controller	Ventana {}: todos los controles
+u	Window {}: none	Ventana {}: ninguno
+u	Window {}: none, not in front	Ventana {}: ninguno, no está al frente
+u	Window {}: none, window {} in front	Ventana {}: ninguno; al frente, la {}
+u	With Auto Attack on, a toggle; on a corpse, its loot. In a window |x is {}; G is |x too in the corpse's window, and |( in the others (a trade's {}). Space does all of it too wherever it makes no jump (Jump's row).	Con Autoataque activado, inicia o detiene el ataque; en un cadáver, abre su botín. En una ventana |x es {}; G también es |x en la ventana del cadáver, y |( en las demás ({} en un comercio). Space también hace todo eso donde no salta (fila de Saltar).
+u	With chat tabs set up, you can hold R2 and press Square to go to the next tab (or hold C and press Tab).	Con pestañas de chat configuradas, puedes mantener R2 y pulsar Square para pasar a la siguiente (o mantener C y pulsar Tab).
 u	Wizard	Hechicero
 u	World	Mundo
 u	World Art	Arte del mundo
@@ -3069,7 +3316,7 @@ u	World map	Mapa del mundo
 u	World {}	Mundo {}
 u	Worn	Puesto
 u	X Markers	X Marcadores
-u	XP camp	Camp. de XP
+u	XP camp	Campamento XP
 u	Yellow	Amarillo
 u	Yellow con	Dif. amarilla
 u	Yes	Sí
@@ -3080,12 +3327,81 @@ u	You	Tú
 u	You are in {}	Estás en {}
 u	You are not a group leader.	No eres líder de un grupo.
 u	You are not in a group.	No estás en un grupo.
+u	You can Shift+click an item to link it in chat for others to see.	Puedes hacer Shift+clic en un objeto para enlazarlo en el chat y que otros lo vean.
+u	You can change every key and button in the Options window's Controls page, or press F1 in play.	Puedes cambiar todas las teclas y botones en la página Controles de la ventana de Opciones, o pulsando F1 mientras juegas.
+u	You can choose the colours of your damage and healing numbers in Options > Extended > UI > Number Colors.	Puedes elegir los colores de tus números de daño y curación en Opciones > Extendido > Interfaz > Color de números.
+u	You can click the compass to open the map.	Puedes hacer clic en la brújula para abrir el mapa.
+u	You can hold R2 and press L2 to walk your buffs, then press Square to remove one (or hold C, press Z, and use Backspace).	Puedes mantener R2 y pulsar L2 para recorrer tus buffs, y luego pulsar Square para quitar uno (o mantener C, pulsar Z y usar Backspace).
+u	You can hold R2, or C, to scroll back through the chat.	Puedes mantener R2, o C, para retroceder en el chat.
+u	You can hold a quick bar's ability, or right-click it, to have it cast by itself.	Puedes mantener pulsada una habilidad de una barra rápida, o hacerle clic derecho, para que se lance sola.
+u	You can left-click one of your buffs to see how long it has left, and right-click it (long-press on touch) to remove it.	Puedes hacer clic izquierdo en uno de tus buffs para ver cuánto le queda, y clic derecho (pulsación larga en táctil) para quitarlo.
+u	You can make loading screens instant in Options > Extended > Other > General.	Puedes hacer que las pantallas de carga sean instantáneas en Opciones > Extendido > Otros > General.
 u	You can only bid the buy-it-now price if you bid on all %d items in the stack.	Solo puedes pujar el precio de compra inmediata si pujas por los %d objetos de la pila.
 u	You can only inspect a player near you.	Solo puedes inspeccionar a un jugador cercano.
+u	You can play several characters at once, each in its own window, with a controller for each.	Puedes jugar con varios personajes a la vez, cada uno en su ventana y con su propio control.
+u	You can press 1 to 6 to target yourself, your group and your pet.	Puedes pulsar del 1 al 6 para elegirte como objetivo a ti, a tu grupo y a tu mascota.
+u	You can press F to assist: target whatever your target is fighting.	Puedes pulsar F para asistir: eliges como objetivo aquello contra lo que lucha tu objetivo.
+u	You can press F11, or Alt+Enter, to play full screen.	Puedes pulsar F11, o Alt+Enter, para jugar en pantalla completa.
+u	You can press F9 to see the world in the art of the 2002 disc.	Puedes pulsar F9 para ver el mundo con el arte del disco de 2002.
+u	You can press H to hide everything over the world for a clean view.	Puedes pulsar H para ocultar todo lo que se dibuja sobre el mundo y tener una vista limpia.
+u	You can press M to open the map, and N to show or hide the minimap.	Puedes pulsar M para abrir el mapa, y N para mostrar u ocultar el minimapa.
+u	You can press Space to jump.	Puedes pulsar Space para saltar.
+u	You can press X, or L3, to run without holding the stick.	Puedes pulsar X, o L3, para correr sin mantener la palanca.
+u	You can press Z, or L2, to open the quick chat menus.	Puedes pulsar Z, o L2, para abrir los menús de chat rápido.
 u	You can register or unregister in chat with:	Puedes registrarte o retirarte en el chat con:
-u	You can set Min and Max Level to a default level range of characters you could hunt with and receive EXP by entering -1.	Puedes dejar el nivel mínimo y máximo en el rango predeterminado de personajes con los que podrías cazar y recibir EXP si ingresas -1.
+u	You can select chat lines with the mouse and copy them.	Puedes seleccionar líneas del chat con el mouse y copiarlas.
+u	You can set Min and Max Level to a default level range of characters you could hunt with and receive EXP by entering -1.	Si pones -1, el nivel mínimo y el máximo quedan en el rango predeterminado de personajes con los que podrías cazar y recibir EXP.
+u	You can set up macros, PCSX2's way, in the Options window's Macros page.	Puedes configurar macros, al estilo de PCSX2, en la página Macros de la ventana de Opciones.
+u	You can target a player and type /inspect to see the gear they are wearing.	Puedes elegir a un jugador como objetivo y escribir /inspect para ver el equipo que lleva puesto.
+u	You can turn on Dynamic Lighting, Sun Shadows and Ambient Occlusion in Options > Extended > Graphics > Lighting.	Puedes activar Iluminación dinámica, Sombras del sol y Oclusión ambiental en Opciones > Extendido > Gráficos > Luces y sombras.
+u	You can turn the DPS meter on in Options > Extended > UI > DPS Meter.	Puedes activar el medidor DPS en Opciones > Extendido > Interfaz > Medidor DPS.
+u	You can turn the graphics up in Options > Extended > Graphics.	Puedes subir los gráficos en Opciones > Extendido > Gráficos.
+u	You can type /alarm and a time, or a number of minutes, to set an alarm.	Puedes escribir /alarm y una hora, o una cantidad de minutos, para poner una alarma.
+u	You can type /autocast to list or set the abilities your quick bars fire by themselves.	Puedes escribir /autocast para ver o fijar las habilidades que tus barras rápidas lanzan solas.
+u	You can type /autotarget to have whatever is attacking you targeted whenever you have no target.	Puedes escribir /autotarget para que se elija como objetivo a quien te ataque cuando no tengas objetivo.
+u	You can type /bug and a few words, or press F3, to send a bug report to the GMs.	Puedes escribir /bug y unas palabras, o pulsar F3, para enviar un reporte de error a los GM.
+u	You can type /campfix to report a hunting camp that needs fixing.	Puedes escribir /campfix para reportar un campamento de caza que necesita arreglo.
+u	You can type /ctf to see the capture the flag arena's match and sign up for it.	Puedes escribir /ctf para ver la partida de la arena de captura la bandera e inscribirte.
+u	You can type /dps to show the DPS meter, and /dps reset to start it over.	Puedes escribir /dps para mostrar el medidor DPS, y /dps reset para reiniciarlo.
+u	You can type /duel to challenge your target to a duel.	Puedes escribir /duel para retar a tu objetivo a un duelo.
+u	You can type /familiar to see or dismiss your familiar.	Puedes escribir /familiar para ver o despedir a tu familiar.
+u	You can type /filter to turn the profanity filter on or off.	Puedes escribir /filter para activar o desactivar el filtro de groserías.
+u	You can type /fish to cast a line with the fishing pole in your hand.	Puedes escribir /fish para lanzar el sedal con la caña que tienes en la mano.
+u	You can type /follow to follow your target.	Puedes escribir /follow para seguir a tu objetivo.
+u	You can type /group (or /g) to speak to your group.	Puedes escribir /group (o /g) para hablar con tu grupo.
+u	You can type /guild (or /gu) to speak to your guild.	Puedes escribir /guild (o /gu) para hablar con tu gremio.
+u	You can type /help to list the commands everyone can use.	Puedes escribir /help para ver los comandos que todos pueden usar.
+u	You can type /home to visit your own home and invite guests to it.	Puedes escribir /home para visitar tu propia casa e invitar a gente a ella.
+u	You can type /hud to drag the pieces of your HUD wherever you like, and /hud reset to put them back.	Puedes escribir /hud para arrastrar las piezas de tu HUD a donde quieras, y /hud reset para devolverlas a su sitio.
+u	You can type /invite and a name to invite a player to your group.	Puedes escribir /invite y un nombre para invitar a un jugador a tu grupo.
+u	You can type /lfg on to let others know you are looking for a group.	Puedes escribir /lfg on para avisar a los demás que buscas grupo.
+u	You can type /mark to mark a spot in your open camp report.	Puedes escribir /mark para marcar un punto en tu reporte de campamento abierto.
+u	You can type /merc to give orders to your mercenary.	Puedes escribir /merc para dar órdenes a tu mercenario.
+u	You can type /need, /greed or /pass to answer a loot roll.	Puedes escribir /need, /greed o /pass para responder a un sorteo de botín.
+u	You can type /pvp to turn your player-versus-player flag on or off.	Puedes escribir /pvp para activar o desactivar tu marca de jugador contra jugador.
+u	You can type /raid to invite everyone nearby who is not in a group to your raid.	Puedes escribir /raid para invitar a tu banda a todos los cercanos que no estén en un grupo.
+u	You can type /raidgroup to list your raid's groups, and its leader can move members between them.	Puedes escribir /raidgroup para ver los grupos de tu banda, y su líder puede mover miembros entre ellos.
+u	You can type /raidinvite and a name to invite a player, or your target, to your raid.	Puedes escribir /raidinvite y un nombre para invitar a un jugador, o a tu objetivo, a tu banda.
+u	You can type /raidleader and a name to hand your raid's lead to another member.	Puedes escribir /raidleader y un nombre para pasar el liderazgo de tu banda a otro miembro.
+u	You can type /raidleave to leave your raid or your group.	Puedes escribir /raidleave para salir de tu banda o de tu grupo.
+u	You can type /ready or /notready to answer a ready check.	Puedes escribir /ready o /notready para responder a una comprobación de listos.
+u	You can type /readycheck to ask your group or raid whether everyone is ready.	Puedes escribir /readycheck para preguntar a tu grupo o banda si todos están listos.
+u	You can type /record to see your combat record, or /record and a name to see someone else's.	Puedes escribir /record para ver tu registro de combate, o /record y un nombre para ver el de otra persona.
+u	You can type /reply (or /r), or press R, to answer the last tell you received.	Puedes escribir /reply (o /r), o pulsar R, para responder al último susurro que recibiste.
+u	You can type /roll to roll a random number everyone near you can see.	Puedes escribir /roll para sacar un número al azar que todos los cercanos pueden ver.
+u	You can type /rsay to talk to your whole raid.	Puedes escribir /rsay para hablar con toda tu banda.
+u	You can type /say to speak one line aloud to those near you.	Puedes escribir /say para decir una frase en voz alta a quienes estén cerca.
+u	You can type /shout (or /s) to call out to everyone in the zone.	Puedes escribir /shout (o /s) para gritar a todos en la zona.
+u	You can type /stuck to return to your bind point when you cannot move.	Puedes escribir /stuck para volver a tu punto de retorno cuando no puedas moverte.
+u	You can type /tar (or /target) and a name to target the nearest one by that name.	Puedes escribir /tar (o /target) y un nombre para elegir como objetivo al más cercano con ese nombre.
+u	You can type /tell (or /t) and a name to send someone a private message.	Puedes escribir /tell (o /t) y un nombre para enviar a alguien un mensaje privado.
+u	You can type /testinvis to keep creatures from attacking you on sight while you test.	Puedes escribir /testinvis para que las criaturas no te ataquen al verte mientras haces pruebas.
+u	You can type /time to see the time in the world.	Puedes escribir /time para ver la hora del mundo.
+u	You can type /tutorial to read the welcome guide again.	Puedes escribir /tutorial para volver a leer la guía de bienvenida.
+u	You can type /who to see who is in the world.	Puedes escribir /who para ver quién está en el mundo.
+u	You can use PCSX2 texture packs in Options > Extended > Graphics > Textures.	Puedes usar paquetes de texturas de PCSX2 en Opciones > Extendido > Gráficos > Paquetes texturas.
 u	You cannot duel yourself.	No puedes batirte a duelo contigo mismo.
-u	You cannot enter slash commands in this mode.	No puedes ingresar comandos con barra en este modo.
+u	You cannot enter slash commands in this mode.	No puedes introducir comandos con barra en este modo.
 u	You cannot possess more than one Master Class at a time.	No puedes tener más de una Clase maestra a la vez.
 u	You cannot wear this	No puedes llevar esto
 u	You have fallen.	Has caído.
@@ -3095,6 +3411,12 @@ u	You have no focus target.	No tienes foco.
 u	You have no target to focus.	No tienes objetivo para fijar como foco.
 u	You have no target.	No tienes objetivo.
 u	You may be seeing this error message because this petition has been addressed.  If further assitance is needed, please submit a new petition.  Thank you.	Quizá veas este mensaje de error porque esta petición ya se atendió.  Si necesitas más ayuda, envía una nueva petición.  Gracias.
+u	You'll say yes or no to each player who asks.	Dirás sí o no a cada jugador que lo pida.
+u	You'll see players here when they ask to join.	Aquí verás a los jugadores que pidan unirse.
+u	You're in a group. Its leader can list it here.	Estás en un grupo. Su líder puede anunciarlo aquí.
+u	You're in a group. Leave it to join another.	Estás en un grupo. Déjalo para unirte a otro.
+u	You're on the list. Groups can invite you.	Estás en la lista. Los grupos pueden invitarte.
+u	You're on the list. You'll join the first group that fits.	Estás en la lista. Te unirás al primer grupo que encaje.
 u	Your Damage	Tu daño
 u	Your Hardcore character has fallen. Its journey is over.	Tu personaje Hardcore ha caído. Su viaje ha terminado.
 u	Your Heals	Tus curaciones
@@ -3108,8 +3430,10 @@ u	Your duel invitation has been declined.	Rechazaron tu invitación a duelo.
 u	Your e-mail address contains invalid characters.  The only allowed characters are letters, numbers, ' ', '@', and '.'	Tu correo electrónico contiene caracteres inválidos.  Solo se permiten letras, números, ' ', '@' y '.'
 u	Your e-mail address contains invalid characters.  The only allowed characters are letters, numbers, '_', '@', and '.'	Tu correo electrónico contiene caracteres inválidos.  Solo se permiten letras, números, '_', '@' y '.'
 u	Your group is full.	Tu grupo está lleno.
+u	Your group is full. You can invite once a spot opens.	Tu grupo está lleno. Podrás invitar cuando quede un puesto libre.
 u	Your group is in combat: its loot rule cannot change.	Tu grupo está en combate: su regla de botín no se puede cambiar.
-u	Your group was told: x {}, z {}	Avisado a tu grupo: x {}, z {}
+u	Your group is listed	Tu grupo está anunciado
+u	Your group was told: x {}, z {}	Se avisó a tu grupo: x {}, z {}
 u	Your letter was not sent. The chat says why.	Tu carta no se envió. El chat dice por qué.
 u	Your light round you by night	Tu propia luz de noche
 u	Your own merc always shows	Tu propio merc siempre se ve
@@ -3117,22 +3441,23 @@ u	Your raid is in combat: it cannot be disbanded.	Tu banda está en combate: no 
 u	Your raid is in combat: its loot rules cannot change.	Tu banda está en combate: sus reglas de botín no se pueden cambiar.
 u	Your raid's other groups	Los otros grupos de tu banda
 u	Your target is not in your raid.	Tu objetivo no está en tu banda.
+u	Your target is too far away. Get closer, or press Go To Target when it is near.	Tu objetivo está demasiado lejos. Acércate, o pulsa Ir al objetivo cuando esté cerca.
 u	[Close LFG]	[Cerrar LFG]
-u	[Close]	[Cerrar]
 u	[Detach tab]	[Separar]
 u	\n\nAttached: {}. It came back to you: take it before you delete this mail.	\n\nAdjunto: {}. Te lo devolvieron: tómalo antes de borrar este correo.
 u	\n\nAttached: {}. Take it from the options; deleting this mail sends it back.	\n\nAdjunto: {}. Tómalo desde las opciones; si borras este correo, se devuelve.
 u	a macro has {} lines at most	una macro tiene {} líneas como máximo
 u	an EverQuest Online Adventures beta (USA)	una beta de EverQuest Online Adventures (USA)
 u	and {} more	y {} más
-u	any	todo
+u	any	cualquiera
 u	attack	ataque
+u	auto join	auto
 u	back on	activado
 u	bare hands	sin armas
 u	chat can't hold a command	el chat no admite un comando
 u	click a spell bar slot or press its key (Escape lets it go)	haz clic en una ranura de la barra de hechizos o pulsa su tecla (Escape la suelta)
 u	common	común
-u	compressed to BC7 (Pack Compression)	comprimidas a BC7 (Compresión de text.)
+u	compressed to BC7 (Pack Compression)	comprimidas a BC7 (Compresión texturas)
 u	dark blue	azul oscuro
 u	every kill	cada muerte
 u	files are	archivos están
@@ -3149,20 +3474,21 @@ u	no 2002 disc image was chosen	no se eligió ninguna imagen del disco de 2002
 u	no pet came of it	no salió mascota
 u	no spell on gem {}	sin hechizo en gema {}
 u	no spell on gem {}{}	sin hechizo en gema {}{}
-u	no weapon set w{}	no hay juego de armas w{}
+u	no weapon set w{}	no hay conjunto de armas w{}
 u	not an EQOA disc image: {}	no es una imagen de disco de EQOA: {}
-u	not on	desconectado
+u	not on	sin conexión
 u	nothing on utility slot u{}	nada en la ranura de utilidad u{}
 u	off	desactivado
 u	off its timer in a fight, at your target	al terminar su recarga en combate, contra tu objetivo
 u	on	activado
-u	on now	conectado
+u	on now	en línea
 u	one command per line	un comando por línea
 u	pet	mascota
 u	potion	poción
 u	rare	raro
 u	red	rojo
 u	select a spell bar slot and press Circle (Triangle lets it go)	selecciona una ranura de la barra de hechizos y pulsa Círculo (Triángulo la suelta)
+u	spell bar	barra
 u	texture dumps	volcados de texturas
 u	texture folder	carpeta de texturas
 u	texture pack folder	carpeta de paquetes de texturas
@@ -3173,19 +3499,21 @@ u	the Frontiers beta (USA)	la beta de Frontiers (USA)
 u	the client cannot enter the world	el cliente no puede entrar al mundo
 u	the default layout	la disposición original
 u	the game	el juego
-u	the macro's name	el nombre del macro
+u	the macro's name	el nombre de la macro
+u	the marker list could not be reached ({})	no se pudo acceder a la lista de marcadores ({})
 u	the server never began it	el servidor nunca lo inició
 u	the settings' textures	las texturas de los ajustes
 u	the silver knight's long blue cape	la larga capa azul del caballero de plata
 u	there is no HUD and no start menu	no hay HUD ni menú Start
+u	they need Windows.	necesitan Windows.
 u	uncommon	poco común
 u	use /L or /l to type here	usa /L o /l para escribir aquí
 u	when its effect is gone from you	cuando su efecto desaparece de ti
 u	when its effect is gone from your pet	cuando su efecto desaparece de tu mascota
 u	when ready until the stack is full	en cuanto está listo, hasta llenar la pila
-u	when you are below half health	cuando estás por debajo de media vida
+u	when you are below half health	cuando estás por debajo de la mitad de la salud
 u	when you have no pet	cuando no tienes mascota
-u	when you, a group member or your merc is below half health	cuando tú, un miembro del grupo o tu mercenario está por debajo de media vida
+u	when you, a group member or your merc is below half health	cuando tú, un miembro del grupo o tu mercenario está por debajo de la mitad de la salud
 u	while {} is held	mientras se mantiene {}
 u	white	blanco
 u	with no trigger	sin activador
@@ -3194,22 +3522,24 @@ u	{}  ({} spells)	{}  ({} hechizos)
 u	{}  [Dock]	{}  [Acoplar]
 u	{} (Defensive)	{} (Defensiva)
 u	{} (Offensive)	{} (Ofensiva)
-u	{} (applied)	{} (solicitado)
 u	{} (hold)	{} (mantén)
 u	{} (in a window)	{} (en una ventana)
 u	{} (pet)	{} (mascota)
-u	{} (seen)	{} (vistos)
+u	{} (seen)	{} (visto)
 u	{} ({}'s merc)	{} (merc. de {})
 u	{} BCn; {} cached, {} decoded	{} BCn; {} en caché, {} decodificadas
+u	{} CMs	{} CM
+u	{} Degrees	{} grados
 u	{} GB (Heavy)	{} GB (pesado)
 u	{} accounts claim this character, so be wary.	{} cuentas reclaman este personaje, así que ten cuidado.
 u	{} are the game's again.	{} vuelven a ser del juego.
 u	{} can't be auto-cast on this server: only buffs on you alone or your pet, and Alchemist potions, can.	{} no se puede autolanzar en este servidor: solo se pueden los buffs solo para ti o tu mascota y las pociones de Alquimista.
-u	{} can't be used in a macro	{} no se puede usar en una macro
+u	{} can't be used in a macro	{} no sirve en una macro
 u	{} cannot be in a trigger: choose another key.	{} no puede ser un activador: elige otra tecla.
 u	{} cannot be written to ({})	No se puede escribir en {} ({})
 u	{} casts at most in a macro	como máximo {} hechizos por macro
 u	{} characters left	Quedan {} caracteres
+u	{} classes	{} clases
 u	{} deleted	{} eliminado
 u	{} draws without the graphics card (software): the game will be slow; the graphics card's driver may need installing or updating	{} dibuja sin la tarjeta gráfica (por software): el juego irá lento; quizá haya que instalar o actualizar el controlador de la tarjeta gráfica
 u	{} is dead: no focus taken.	{} ha muerto: no se fija como foco.
@@ -3221,14 +3551,15 @@ u	{} is not there any more	{} ya no está
 u	{} is off on this server.	{} está desactivado en este servidor.
 u	{} is the game's again.	{} vuelve a ser del juego.
 u	{} let go.	{} se soltó.
-u	{} macro gem{} taken off.	Gemas de macro quitadas: {}{}.
-u	{} more: add a word	{} más: añade otra palabra
+u	{} macro gem{} taken off.	Quitaste {} gema{} de macro.
+u	{} more: add a word	{} más: agrega otra palabra
 u	{} needs a name	{} necesita un nombre
 u	{} of {}	{} de {}
 u	{} of {}: {}	{} de {}: {}
+u	{} on {} in the PC interface	{} en {} en la interfaz de PC
 u	{} put back on spell gem {}.	{} volvió a la gema de hechizo {}.
-u	{} put on spell gem {} in place of {}.	{} puesto en la gema de hechizo {} en lugar de {}.
-u	{} put on spell gem {}.	{} puesto en la gema de hechizo {}.
+u	{} put on spell gem {} in place of {}.	Pusiste {} en la gema de hechizo {} en lugar de {}.
+u	{} put on spell gem {}.	Pusiste {} en la gema de hechizo {}.
 u	{} taken off spell gem {}.	{} se quitó de la gema de hechizo {}.
 u	{} wears nothing.	{} no lleva nada puesto.
 u	{} {} does nothing now.	{} {} ya no hace nada.
@@ -3242,9 +3573,9 @@ u	{}, a community marker	{}, un marcador de la comunidad
 u	{}, level {}	{}, nivel {}
 u	{}, level {} {} {}: {}.	{}, nivel {}, {} {}: {}.
 u	{}, levels {}-{}	{}, niveles {}-{}
-u	{}: click a slot to put it there; right-click away from the bars to take it off, or Escape to put it back.	{}: haz clic en una ranura para ponerlo ahí; clic derecho fuera de las barras para quitarlo, o Escape para devolverlo.
+u	{}: click a slot to put it there; right-click away from the bars to take it off, or Escape to put it back.	{}: haz clic en una ranura para ponerla ahí; haz clic derecho fuera de las barras para quitarla, o pulsa Escape para devolverla.
 u	{}: group waypoint	{}: marca de grupo
-u	{}: your disc image is cut short (a dump or a copy that stopped early) and this file is incomplete in it. Dump or copy the disc again.	{}: tu imagen de disco está cortada (un volcado o una copia que se detuvo antes de tiempo) y este archivo está incompleto en ella. Vuelve a volcar o copiar el disco.
+u	{}: your disc image is cut short (a dump or a copy that stopped early) and this file is incomplete in it. Dump or copy the disc again.	{}: tu imagen de disco está incompleta (un volcado o una copia que se detuvo antes de tiempo) y a este archivo le falta una parte. Vuelve a volcar o copiar el disco.
 u	{}: zoom in	{}: acercar
 u	{}: zoom out	{}: alejar
 u	{}: {} away	{}: a {}
@@ -3276,3 +3607,10 @@ u	|x Take the dye off   |t Cancel	|x Quitar el tinte   |t Cancelar
 u	|x again to load it	|x otra vez para cargarlo
 u	|x{}   |t{}   |sLook for   |c{}: {}	|x{}   |t{}   |sBuscar   |c{}: {}
 u	|x|v Change   |t {}	|x|v Cambiar   |t {}
+u	Component: %S	Componente: %S
+u	English only in this build	Esta versión solo tiene inglés
+u	Shown with Stacked Spell Bars	Se ve con Barras de hechizos apiladas
+u	To name a chat tab: /tabname 1 Loot (tabs 1 to 3, eight characters at most).	Para nombrar una pestaña de chat: /tabname 1 Loot (pestañas 1 a 3, máximo ocho caracteres).
+u	Usage: /weatherpreview rain|snow|sand|whiteout|clear [light|moderate|heavy], or off (on this client only).	Uso: /weatherpreview rain|snow|sand|whiteout|clear [light|moderate|heavy], u off (solo en este cliente).
+u	[Close]	[Cerrar]
+u	{} (applied)	{} (solicitado)

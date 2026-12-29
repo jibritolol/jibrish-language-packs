@@ -207,7 +207,7 @@ Gods' bynames: Plague King 瘟疫之王, Plaguebringer 瘟疫使者, Lord of Hat
 | Return to me at level #1. | 到了#1级再来找我。 |
 | two / four X | 两个X / 四个X (measure word to suit: 两枚戒指, 四张毛皮) |
 Player answers are short and in the first person: I will carry them. 我来送。 Not now. 现在不行。 Tell me more. 说来听听。
-Map labels: Lizardmen (Moggok's Gate) 蜥蜴人(Moggok's Gate); (raid) (团队); camp 营地; Stables 马厩; village X村.
+Map labels: Lizardmen (Moggok's Gate) 蜥蜴人(Moggok之门); (raid) (团队); camp 营地; Stables 马厩; village X村.
 Quest names: a short title, no 《》, no full stop: More Gifts for Freeport 更多礼物送Freeport.
 Masteries: name + number without a space: Mental Clarity 3 心智清晰3; "DEX boost" DEX提升; "Increases X" 提高X。 "a tick" 每跳.
 bind (one's spirit) 绑定(灵魂); training 训练; reward 奖励; at no charge 分文不取; great burning 大焚烧; guild hall 公会大厅; season / Christmas 节日 / 圣诞节.
@@ -215,3 +215,9 @@ bind (one's spirit) 绑定(灵魂); training 训练; reward 奖励; at no charge
 ## (h) Settled by the finishing editor
 Warden 看守 (never 典狱长); ice giant 冰巨人, frost giant 霜巨人; raider 袭击者, ransacker 洗劫者; Honor Guard (one) 仪仗卫兵, (the corps) 仪仗卫队; rubicite 红玉钢; pixie dust 仙尘; coachman's ledger 名册; money Tunar with a capital.
 Zones: a proper name + type is translated everywhere (Diren要塞, Zentar要塞, Highpass要塞, Lavastorm山脉, Snowblind平原, Zaoran高原); all-common-word zones stay English on the map too (Bandit Hills, Guardian Forest, Elemental Towers, Clockwork Town), but Salt Mine(s) 盐矿 and Pilgrim's Inn 朝圣者旅店. Tribe names take a capital in names and sentences.
+
+## (i) One name per place (round two, December 27, 2026)
+Compass: Toxxulia南部 / 东部 / 西部, Kithicor北部, Ro北部, Unkempt北部, Wilderlands北部, Feerrott西部, Tak 'Xiz南部. Before another direction add 的 or 靠: Kithicor北部的东北森林.
+Translated: 绿洲, 盐矿, Muniel茶园, 光明神殿, 诸王之墓, 狮身人面像金字塔, 猛击者飞地, Alliance堡垒, Goldfeather鹰巢, Solusek之眼, Dreg海角, Felstar城堡, Lightwolf城堡, Mila礁, Hatespike山, Moggok之门, Urglunt之门, Oggok大门, Sylhilthis居所, Dshinn堡垒, Seriak要塞, Deathfist要塞 / 锻炉 / 部落大军, Kerplunk前哨, Frosteye山谷, Gerntar矿场, Druk矿井, Gramash废墟, Al-Karad废墟, Collonridge墓地, Slithtar虫巢, Wktaan第4爪, Saerk塔 (Saerk Towers), Saerk之塔 (Saerk's Tower), Vox / Toxxulia / Warren巢穴, Sarek之塔, 原始岛屿, Unkempt森林, Unkempt林地, Hodstock与Temby, Coldwind大厅.
+English: Isle of Dread, Desert Hate, Stone Watchers, Rogue Clockworks, Twisted Tower, Elemental Towers, Elephant Graveyard, Eternal Desert, Brog Fens, Hangman's Hill, Kings' Rest, East Plateau, West Plateau, Last Home, Last Inn, the Unkempt (Unkempt), the Homelands (Homelands), the Tribunal (Tribunal), Keepers of the Glade.
+Terms: were-hunter 兽化人猎手 (never 猎兽人); gypsy 吉普赛; a Basher 猛击者 (the guild: Da Bashers; Ozmo da Basher 猛击手Ozmo); the Faceless 无面者.

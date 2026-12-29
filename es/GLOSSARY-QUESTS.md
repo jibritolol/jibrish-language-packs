@@ -114,9 +114,9 @@ Los nombres, como en GLOSSARY-SPELLS.md y la lista de hechizos. Life Tap: Drenaj
 | Temple of Greenblood | Templo de Greenblood | Stoneguard Academy | Academia de la Stoneguard |
 | X Inn, X Tavern | la posada X, la taberna X (X en inglés) | Pilgrim's Inn | posada Pilgrim |
 | River Saren | río Saren | Stemwater Lake, Lake Nerius | lago Stemwater, lago Nerius |
-| Tomb of Elders / Kings | Tumba de los Ancianos / Reyes | X Manor (Bayle, Earblower, Yardley) | Mansión X |
+| Tomb of Elders (Tomb of Kings: =) | Tumba de los Ancianos | X Manor (Bayle, Earblower, Yardley) | Mansión X |
 | Saerk's Tower | torre de Saerk | Runnyeye Citadel | ciudadela de Runnyeye |
-| Qeynos Prison | prisión de Qeynos (= con coordenadas) | Trade Road | ruta comercial |
+| Qeynos Prison, Temple of Light | = (sin artículo: en Qeynos Prison, a Temple of Light); "the Qeynos prison": la prisión de Qeynos | Trade Road | ruta comercial |
 | House J`Narus, U`Dedne | casa J`Narus, U`Dedne | Collonridge Cemetery, Dueler's Crest | = |
 
 ## Quedan en inglés

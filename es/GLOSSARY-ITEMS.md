@@ -9,3 +9,4 @@ Las piezas, los materiales y las gemas: `items-words.json`. Reglas y sustantivos
 - raider asaltante (objetos), saqueador (criaturas, como en las misiones); reaver saqueador; slayer exterminador; warder y warden celador.
 - murkwood (madera) madera lóbrega; ironwood palo de hierro; drift rat rata de ventisquero; frostpaw zarpa de escarcha.
 - Totemcaller invocador de tótems; Class Mastery maestría de clase; wakeling cría de piedra; gatekeeper guardapuertas.
+- Heater Shield escudo triangular (nunca "escudo de armas"); Kite Shield escudo de cometa; Trainer entrenador.

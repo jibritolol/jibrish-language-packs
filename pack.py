@@ -13,12 +13,15 @@ A key is 48 bits: FNV-1a-64 of the English, its top 16 bits xored on its low 48.
 code to the keys but itself, then of the text. Hashes do not compress, so they are kept out of the LZMA; the g entries go by
 their text (sorted), which puts like beside like and saves far more than sorted hashes would.
 
+The s entries (the server's lines with {} holes) are all in one g entry, the English of which is SERVER, no line's: each its English,
+U+0001, its translation, U+0002, sorted by the English. A client from before them has one g entry more that it never asks for.
+
 Two English lines of one pack with one key would show the wrong text, so the tool stops at one. A line that is in no pack
 is shown as one that is with odds of (g entries) in 2^48, printed for each pack."""
 import hashlib,lzma,os,re,struct,sys
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 sys.stdout.reconfigure(encoding='utf-8')
-FORMAT=1; MAGIC=b'EQOALANG'; OUT='dist'; M48=2**48-1
+FORMAT=1; MAGIC=b'EQOALANG'; OUT='dist'; SERVER='\x01server'; M48=2**48-1
 def fnv(b,h=0xcbf29ce484222325):
     for x in b: h=((h^x)*0x100000001b3)&(2**64-1)
     return h
@@ -28,7 +31,7 @@ un=lambda s:re.sub(r'\\(.)',lambda m:{'n':'\n','t':'\t'}.get(m[1],m[1]),s,flags=
 NAMES={"es":"Español","pt-BR":"Português (Brasil)","fr":"Français","de":"Deutsch","ru":"Русский","ja":"日本語","ko":"한국어",
        "zh-CN":"简体中文","pl":"Polski","tr":"Türkçe"} # as the client's own list has them, in its order
 def entries(l):
-    w,u,g={},{},{}
+    w,u,g,sv={},{},{},{}
     for f in(f'{l}/interface.txt',f'{l}/game.txt'):
         if not os.path.exists(f): print(f'{l}: no {f}'); continue
         for n,line in enumerate(open(f,encoding='utf-8',newline='\n').read().split('\n'),1):
@@ -36,8 +39,12 @@ def entries(l):
             if not line or line[0]=='#': continue
             if p[0]=='w' and len(p)==4: w[int(p[1])]=(int(p[2],16),un(p[3]))
             elif p[0]=='u' and len(p)==3: u.setdefault(un(p[1]),un(p[2])) # the interface's before the game's
+            elif p[0]=='s' and len(p)==3: sv[un(p[1])]=un(p[2])
             elif p[0]=='g' and len(p)==3: g[int(p[1],16)]=un(p[2])
             else: sys.exit(f'{f}:{n}: not an entry: {line[:80]!r}')
+    bad=[e for e in sv if any(c in e+sv[e] for c in'\x01\x02')]
+    if bad: sys.exit(f'{l}: U+0001 or U+0002 in {bad[0]!r}')
+    if sv: g[fnv(SERVER.encode())]=''.join(f'{e}\x01{sv[e]}\x02' for e in sorted(sv))
     return w,u,g
 def squeeze(b):
     best=None

@@ -86,19 +86,19 @@ w	84	3e38f6727af83119	跟随目标
 w	85	8b0e4a017489dfd7	小队
 w	86	2afc9a717c161490	邀请
 w	87	19bee21a859fbea0	离开
-w	88	f9fcc219a048b2f2	请求
-w	89	48085d2df7db587a	寻找中
+w	88	f9fcc219a048b2f2	求入队
+w	89	48085d2df7db587a	正在找队
 w	90	f4af49193b1e4a17	宠物
 w	91	e3feebb842ed34b6	宠物攻击
 w	92	da10dd62145af128	宠物退后
 w	93	1af0bb3926c88207	宠物跟随
-w	94	acee5fdcd4a084b0	更多宠物
+w	94	acee5fdcd4a084b0	更多宠物指令
 w	95	65fe80903a246c07	宠物停留
-w	96	ce46833825a8ca34	宠物销毁
+w	96	ce46833825a8ca34	销毁宠物
 w	97	4774aa32d9c378cd	宠物跳舞
 w	98	85000fb3a0297c3b	宠物挥手
 w	99	657529b5285baf37	战利品
-w	100	5d3fd3d9012861b5	轮到目标
+w	100	5d3fd3d9012861b5	轮到目标拾取
 w	101	8ef68997a0ad0fb3	按字母
 w	102	d029e16ce3fd607e	你来拾取
 w	103	28d8b8ffb8334ce8	不拾取
@@ -116,7 +116,7 @@ w	114	80a316a185508bb5	分类2
 w	115	80a315a185508a02	分类3
 w	116	80a310a185508183	分类4
 w	117	09167f07b5ad58e7	我
-w	118	6299f0ca6d0d6159	全部拿取
+w	118	6299f0ca6d0d6159	全部拾取
 w	119	77ce24d4403e1e33	全部留下
 w	120	625ad019db843f94	使用
 w	121	2a53ff3d816fe533	装备
@@ -172,7 +172,7 @@ w	198	6d80052ebd63824e	法术
 w	199	19b10d1a8593ca55	学习
 w	200	d42f58d8f01b4e47	排列
 w	201	0ac7a9d0decc0bc5	信息
-w	202	61943d7304e88345	力量是角色的体力，影响你的角色用近战武器（剑等）造成的伤害。
+w	202	61943d7304e88345	力量代表角色的体魄，影响你的角色用近战武器（剑等）造成的伤害。
 w	203	77f6ecb3dcbf9ceb	代表角色的体能。耐力用于计算角色的生命值。
 w	204	1940d1bc02007e98	敏捷是角色的速度和步法，影响你的角色在战斗中的防御。
 w	205	452461e7a7606b08	灵巧是你的角色的手眼协调能力，影响战斗中命中的能力和使用远程武器的熟练度。
@@ -186,7 +186,7 @@ w	212	fc63e31ac7c956ed	选择
 w	213	2ceb11be2290bb1b	取消
 w	214	091d3d07b5b3076f	确定
 w	215	104cc14209b14546	导航
-w	216	0fbf6dc6a1966408	下一步
+w	216	0fbf6dc6a1966408	下一页
 w	217	c16e00a7a8b2fde2	返回
 w	218	b3d4f79d9d8b71e5	提交
 w	219	1ff83ecdaf09924e	创建角色
@@ -199,12 +199,12 @@ w	234	b8de145dd5f2f5f9	最大HP
 w	235	8df58a19f44cb16e	能量
 w	236	5732b6b2a877d110	最大能量
 w	237	e24130f1123560a0	速度
-w	238	6967f13a843a2d8c	持续HP 毒素
-w	239	2923239fd32b342a	持续HP 疾病
-w	240	49682419cdaea6d4	持续HP
+w	238	6967f13a843a2d8c	持续治疗 毒素
+w	239	2923239fd32b342a	持续治疗 疾病
+w	240	49682419cdaea6d4	持续治疗
 w	241	8da39c19f406c5dc	持续能量
-w	243	2feaefde112aadc1	跑步速度
-w	245	9c0961a793e5b39a	更多. . .
+w	243	2feaefde112aadc1	奔跑速度
+w	245	9c0961a793e5b39a	更多……
 w	246	d513239571fe50b6	服务器负载
 w	247	0f0c33bf2fd64c46	服务器信息
 w	248	82c21acdbcd6e830	力量
@@ -374,7 +374,7 @@ w	460	0cf56a90a33e9195	西部
 w	461	b58d5ba8340dcbc7	北部
 w	462	b0431693fc2af479	南部
 w	463	dfeb719ce9e80a2e	施法
-w	464	992756bda3c73cbf	重施
+w	464	992756bda3c73cbf	冷却
 w	465	7d61376257220dab	范围
 w	466	053eb89714fe5c46	能量
 w	467	1bbc0e0ff987a0a9	装备要求
@@ -426,7 +426,7 @@ w	515	49e765aed0087b0e	邮件
 w	516	ea4f08110bb8f15d	移除
 w	517	669b18c6d2d9c95b	无
 w	518	5bfe542d20110d77	移除选中的好友？
-w	519	68f879f47b0aef36	收到好友邀请，来自. . .
+w	519	68f879f47b0aef36	收到好友邀请，来自……
 w	520	f269abe42ff83ea2	接受吗？
 w	521	eadeb3a807d7478a	在线
 w	522	79e8cc71a5975b04	消息
@@ -435,14 +435,14 @@ w	524	8cd23e22a206b5fa	创建公会
 w	525	2874f697f3c02c08	公会列表
 w	526	20552d11799b37bb	晋升
 w	527	c5b7b47a82047d19	降职
-w	528	16413819b0f06fe6	封禁
+w	528	16413819b0f06fe6	开除
 w	529	247c46c01f5ec0c8	解散
 w	530	3be3e0568c7b1107	聊天模式
 w	531	49fed35c3d087e53	撰写
 w	532	e78c02e9a98a0f47	隐私
 w	533	e9eb6976f93dfb18	自定义
 w	534	0b7ae9543c001867	回复
-w	535	edd1f44469bbeaa1	收到公会邀请，来自. . .
+w	535	edd1f44469bbeaa1	收到公会邀请，来自……
 w	536	20424d846baefd6e	移除选中的公会成员？
 w	537	9841212bd35bac27	职位
 w	538	d7ef73341f974cd3	会长
@@ -521,7 +521,7 @@ w	614	b9f79f5f1ee8e4c0	将%S移出忽略列表？
 w	615	f3b6d127dfee0505	添加目标
 w	616	c47409b8f854072a	移除目标
 w	617	9268143fe545e6e6	未知数据库错误。
-w	618	ecf2f370d43528b0	你已登录，正在关闭之前的登录...
+w	618	ecf2f370d43528b0	你已登录，正在关闭之前的登录……
 w	619	6052a55ee02025cd	你在其他地方登录了。
 w	620	22a8bf097fa3b308	服务器未就绪，请稍后再试。(nodbs)
 w	621	243b8ccfc0cbc0da	服务器未就绪，请稍后再试。(loginto)
@@ -568,7 +568,7 @@ w	661	8272b2d3895475d2	输入刷新点ID
 w	662	646fd8c32597f231	前往位置
 w	663	ddcd1efaf6761792	前往刷新点
 w	664	4f8c32bff4e96323	强制刷新
-w	665	65a156de62259965	正在保存 . . .
+w	665	65a156de62259965	正在保存……
 w	666	2641a7f219d69ecc	你所连接的服务器目前不可用，请稍后再试
 w	667	b616a6754c7e3e8e	连接出现问题或服务器目前不可用
 w	668	a0b562a796b69487	测试版
@@ -623,7 +623,7 @@ w	716	0cdbce0af583868e	你被服务器管理员移出了游戏。
 w	717	7ccf981200b05f80	%s将%s加入了公会。
 w	718	84da160161df18bb	我们正在更新游戏，请稍后再试。
 w	719	a04075008df33a2c	已断开连接（服务器重启）。
-w	720	82cfe888230d5fae	自动跑步
+w	720	82cfe888230d5fae	自动奔跑
 w	721	20e1332dc950db4f	你获得了一个新技能。
 w	722	8006d680bf6a7b51	退出游戏世界并返回服务器选择界面？
 w	723	1f967708f73634a1	超出射程。
@@ -635,7 +635,7 @@ w	728	32b9e8af82677d6f	查询：输入玩家名称
 w	729	c70db07843e884ea	召唤：输入玩家名称
 w	730	74cf1c19e64a756f	在线名单
 w	731	fb5c92dddd795a3b	能量不足，无法射击。
-w	732	0353a67214edf562	脱离卡住
+w	732	0353a67214edf562	脱离卡死
 w	733	c8906ce2a65fcdec	交易无效：你的背包空间放不下这么多物品。
 w	734	a2a313b094851421	交易无效：其中一件物品无法再堆叠那么多。
 w	735	fb1e27ac926194a8	交易无效：你已拥有对方提供的唯一物品。
@@ -651,17 +651,17 @@ w	744	55090ecf4a0c680a	恢复刷新点
 w	745	b2e9997861113bc3	“成员”是最低职位，不能再降职。
 w	746	a33eaa8de74d2e3f	显示BPS
 w	747	2c7318f25ca2f254	第三人称镜头
-w	748	ffef1a8596bc58bb	正在验证...
+w	748	ffef1a8596bc58bb	正在验证……
 w	749	64db33ef1570f6fa	验证完成。
 w	750	c16e00a7a8b2fde2	返回
 w	751	c17ebd0cc69fea64	战斗音乐
 w	752	0c3a92e9cfa5a469	镜头俯仰轴
 w	753	2ceb11be2290bb1b	取消
-w	754	a66ef0fd77fae30e	正在检查更新...
+w	754	a66ef0fd77fae30e	正在检查更新……
 w	755	7c87dc5c593f3de6	紧凑
 w	756	7a4f059aaa029719	连接
-w	757	f734307556d26ac2	正在连接更新服务器...
-w	758	fc003381f593d943	正在连接...
+w	757	f734307556d26ac2	正在连接更新服务器……
+w	758	fc003381f593d943	正在连接……
 w	759	c1b6f23175b5b6c6	伤害数字
 w	760	d2208cd1a767644b	断开连接
 w	761	3ed4a55cc127c405	DNAS验证
@@ -669,7 +669,7 @@ w	762	b38bce082b2735c6	DNAS未初始化。
 w	763	88913d9f82c2910f	请勿拔出MEMORY CARD插槽1中的记忆卡（PS2）。
 w	764	7301570d0bb8fc6d	完成。
 w	765	d0d1b6ac5b1f1304	下载完成。
-w	766	25250c555b37c663	正在下载...
+w	766	25250c555b37c663	正在下载……
 w	767	5f343a43e7ea9f91	错误
 w	768	e71a30b36915e848	更新时出错。
 w	769	d6455cac948ac26b	更新时遇到错误。请确认你的网络设置正确，然后重试。
@@ -680,7 +680,7 @@ w	773	b568a67e05a19907	游戏
 w	774	2b087dd2aa4d4c3b	正在获取唯一ID...
 w	775	64d6bfa1b9b58a87	空闲。
 w	776	a8ea754a2aa976da	正在初始化网络
-w	777	bdec8bdd7765af42	正在初始化...
+w	777	bdec8bdd7765af42	正在初始化……
 w	778	f866305516492af0	界面
 w	779	88080e4257df0dd8	反转
 w	780	a3e0e9a067ce9f41	不受支持或未连接。
@@ -693,8 +693,8 @@ w	786	091d5d07b5b33dcf	确定
 w	787	d47fa8f7bf45729f	一个或多个更新验证失败。请确认你的网络设置正确，然后重试。
 w	788	463b8c4e92751ba5	选项
 w	789	4e2ebbdc784b54d8	更新消息
-w	790	cd105819b5a10243	开始
-w	791	ba0118191a6fc9a3	开始
+w	790	cd105819b5a10243	开始游戏
+w	791	ba0118191a6fc9a3	开始游戏
 w	792	767e8a7f6400a2a1	正在读取游戏数据
 w	793	14bec4678c4e60cc	重新启动
 w	794	3788d42d22d1f60e	屏幕键盘
@@ -706,7 +706,7 @@ w	799	4e2424f5e8b5fb2b	曲目5
 w	800	2593d0c70a1c5074	声音
 w	801	9236143d99a63a31	声音输出
 w	802	53a526d5c80c3e28	标准
-w	803	5d5304ab9f2c700f	状态:
+w	803	5d5304ab9f2c700f	状态：
 w	804	5c73b6a46de9972d	立体声
 w	805	417a5c1a6fb8f7b9	跟随
 w	806	38c3fbcb21c8d19b	该“网络配置”文件是在另一台主机上创建的，无法使用。
@@ -733,7 +733,7 @@ w	826	5b14cf4d17d0e73b	无法识别的命令
 w	828	ab57d9e287293454	失败：名称无效
 w	829	4d3cb04ad1cc314a	失败：名称已被使用
 w	830	0f595a56809efa0a	遣散宠物
-w	831	abecfb50bc2cdba2	快速跑步
+w	831	abecfb50bc2cdba2	快速奔跑
 w	832	34a4b9f413cdf77c	昼夜循环
 w	833	cf582063374820d1	个人光源
 w	834	db73788b3c975f16	自动
@@ -798,6 +798,7 @@ w	903	34e354eecc67c15e	服务器地址
 w	904	03f42eea72154959	用户名
 w	907	09463e07b5d60e36	空格
 w	908	e0a34419921b022a	删除
+w	909	d8f923198e0c5c6a	完成
 w	910	82e87957c32a5e12	成员名称
 w	911	04159ae694088e67	呼吸
 w	912	04e77eb150b64d4c	你已经记忆了这个技能。
@@ -854,7 +855,7 @@ w	963	c63c17a7b55a950a	记忆卡（PS2）已被更换。请将初始设置时使
 w	964	36a402f34b23d6cf	MEMORY CARD插槽1中的记忆卡（PS2）未格式化。要格式化记忆卡（PS2）吗？
 w	965	0d37f5517bfe31df	从现在起，请勿拔出MEMORY CARD插槽1中的记忆卡（PS2）。
 w	966	f1e7168e2f108b60	请仔细检查你的网络连接和/或网络配置。
-w	967	9c5399d24f5436e9	现在准备吗？
+w	967	9c5399d24f5436e9	现在开始准备吗？
 w	968	9d7d72de08730a90	正在准备MEMORY CARD插槽1中的记忆卡（PS2）以用于%S。请勿拔出记忆卡（PS2）、重置或关闭主机。
 w	969	602f38c25cc08531	重新设置
 w	970	2824ec7cd9b04000	必须对MEMORY CARD插槽1中的记忆卡（PS2）重新进行设置。
@@ -923,64 +924,80 @@ w	1038	b9faec5f1c829f0c	解散公会：输入一名公会成员的名称
 w	1039	c5bd76e2005e1d17	操作
 w	1040	3206621315ca57b6	退出
 w	1041	b908072483257561	服务器管理员解散了公会。
-w	1042	75dfb0c2f3bbad3a	Dread Sea东南
+w	1042	75dfb0c2f3bbad3a	Dread Sea东南部
 w	1044	8a2f131c8f7bb5fb	Rathe山脉
 w	1045	b8a5fc699d56d0fa	东北边界
 w	1046	f60f0285082aa67c	西北边界
 w	1047	4856283301e208c2	外海
 w	1048	f0ca87032de7842f	西南边界
 w	1050	04acb41d5a391531	Qeynos监狱
-w	1051	fe93a379ef73c25f	Dread Sea东
+w	1051	fe93a379ef73c25f	Dread Sea东部
 w	1054	91d4f7bc739ea3fb	Mariel村
 w	1055	03de4565460186f9	Bogman村
 w	1056	ec1972a5a808955c	Zentar要塞
 w	1058	e538be471d967f06	Snowblind平原
-w	1059	11f210b86265217a	Unkempt北
+w	1059	11f210b86265217a	Unkempt北部
+w	1060	f7604381b9c73a98	Unkempt林地
 w	1063	ae39c3981032cc52	Crethley庄园
-w	1067	a7ef8bb27ff28889	Aviak村
-w	1073	d0082ae83910d553	Wilderlands北
+w	1067	a7ef8bb27ff28889	羽族村
+w	1073	d0082ae83910d553	Wilderlands北部
 w	1074	ce1e72c73d344635	Anu村
-w	1075	8aaa6345df8b58d1	Frosteye谷
-w	1077	6b4a2832f7b0c715	Gramash遗迹
-w	1080	6c0fc3bb0e0a5d20	Al Karad遗迹
+w	1075	8aaa6345df8b58d1	Frosteye山谷
+w	1077	6b4a2832f7b0c715	Gramash废墟
+w	1080	6c0fc3bb0e0a5d20	Al Karad废墟
 w	1083	80beda3bd066cf28	Urglunt之墙
 w	1084	1a5a9e69d71b4dd0	Mila礁
-w	1085	ec4d2d5e7273a055	Oggok之门
+w	1085	ec4d2d5e7273a055	Oggok大门
 w	1086	d211b739762d0094	Gerntar矿场
 w	1091	b36231384c3385a3	Alseop之墙
 w	1094	b2f4cbd10db2aadc	Hatespike山
 w	1095	7246e4dd1e7b5793	Diren村
 w	1096	fc40d8ef6b0aa932	Freezeblood村
+w	1098	53af44a7db059fb8	Goldfeather鹰巢
 w	1099	9da122263a3537e0	Baga村
+w	1103	752de0a3ec0acbc0	盐矿
+w	1106	69a7cd36d28150c5	Alliance堡垒
 w	1108	d86a80a7a46f8391	Kerplunk前哨
 w	1111	f9f85078d2657486	Noregard湖
-w	1112	f44b0c50a453c2fc	Tak 'Xiz南
+w	1112	f44b0c50a453c2fc	Tak 'Xiz南部
+w	1115	a5b6fb0b0fa20e49	Wktaan第4爪
 w	1116	7fae7394876e2bc4	Dshinn堡垒
+w	1118	4caa125a471eac9d	Highpass要塞
 w	1121	2bb6d988f1c3f043	Shon-To修道院
 w	1122	3a47b0a6e8b51fd1	Snafitzer的家
-w	1123	49449a682b6117ed	Greyvax洞窟
-w	1124	d751d0dfe852a641	Fayspire之门
+w	1123	49449a682b6117ed	Greyvax洞穴
+w	1124	d751d0dfe852a641	Fayspire城门
 w	1129	ddf0f3f9d9748bc3	Bastable村
-w	1144	6888e993d8f5ceab	Deathfist城塞
-w	1145	d76d06bf858e12e8	Deathfist锻造场
+w	1132	2a0bb30254bc9dc9	Deathfist部落大军
+w	1133	7971ed55f5798595	Chiktar巢穴
+w	1141	6b682b754be7d4ee	绿洲
+w	1144	6888e993d8f5ceab	Deathfist要塞
+w	1145	d76d06bf858e12e8	Deathfist锻炉
+w	1146	748edac315849b48	诸王之墓
 w	1147	4b03ccf7bfb22eef	Saerk塔
-w	1148	6fdfbeb9913aa2cd	Kithicor北
+w	1148	6fdfbeb9913aa2cd	Kithicor北部
 w	1149	f4d55b03284863ee	Felstar城堡
 w	1150	763042928bc5cfc8	Kara村
 w	1151	d34406a2ba545a0f	东北山地边界
-w	1153	ee7a8cf912acbee5	Dread Sea西
-w	1154	dbd1028379483d34	Dread Sea西南
+w	1153	ee7a8cf912acbee5	Dread Sea西部
+w	1154	dbd1028379483d34	Dread Sea西南部
 w	1155	275e06af9208e5ab	Collonridge墓地
-w	1159	a309a611e66343e1	Ro西北
+w	1158	1c548389447829b9	光明神殿
+w	1159	a309a611e66343e1	Ro西北部
 w	1160	fabf3991d30fb6b8	Muniel茶园
-w	1161	a7340f65508591ba	Al Farak遗迹
-w	1170	5181daa30fe3fa8e	Ro北
-w	1175	f60080dd859ca951	Dread Sea南
+w	1161	a7340f65508591ba	Al Farak废墟
+w	1164	253b4cd1ff08a97a	Slithtar虫巢
+w	1166	adc80728d4613014	猛击者飞地
+w	1170	5181daa30fe3fa8e	Ro北部
+w	1171	5a84edb44b81f43c	Hodstock与Temby
+w	1175	f60080dd859ca951	Dread Sea南部
 w	1182	8b847f12e61543be	Rathe湖
-w	1184	f428fc05e6b4933b	Feerrott西
+w	1183	81eb1afc1d15b899	食人魔废墟
+w	1184	f428fc05e6b4933b	Feerrott西部
 w	1185	d468c3c3a72030db	Urglunt之门
+w	1186	ce7bd9d8233ad467	狮身人面像金字塔
 w	1188	2431833545d2f372	Moggok之门
-w	1189	c7a23fc8d3d61703	给予物品:
+w	1189	c7a23fc8d3d61703	给予物品：
 w	1192	8829c73fe227e9e3	你有新邮件。
 w	1193	683085fbb8f56c40	检测到连接问题
 w	1194	4fd78d90908a11f0	跟随
@@ -999,19 +1016,19 @@ w	1206	ae3cf7a70d653c51	鱼饵
 w	1207	739b6ac0ce059bcd	创建账号
 w	1208	3ec069de9b6abf64	账号已成功注销
 w	1209	bedadb19c054cdc2	添加新游戏卡
-w	1210	223022508c063aab	地址:
+w	1210	223022508c063aab	地址：
 w	1211	48f7aeb7316f2a97	确定要注销你的账号吗？你将无法再玩EverQuest Online Adventures。
 w	1212	b5527180d0797d1f	确定要断开连接吗？这会断开你的网络连接。按|x断开，或按|t保持连接。
 w	1213	9d8937c66a1e6847	页面内容错误
 w	1214	ef3837b8ca2645e8	账单信息
 w	1215	0a05b29a867ee3fd	付款方式
-w	1216	efa95066f85e65e7	付费方案:
+w	1216	efa95066f85e65e7	付费方案：
 w	1217	4e9ad6f6a4347748	出生日
 w	1218	eab5e2bcd85023fc	出生月
 w	1219	77f9883ba67c4d47	出生年
 w	1220	92013183712ed420	注销账号
-w	1221	bf165180a8c12850	卡号:
-w	1222	f9963b24a2f7800d	卡类型:
+w	1221	bf165180a8c12850	卡号：
+w	1222	f9963b24a2f7800d	卡类型：
 w	1223	e47597f6580eae71	更改付费方案
 w	1224	4306ca5e4bc582f8	更改信用卡
 w	1225	16ba889483d4940e	更改密码
@@ -1022,9 +1039,9 @@ w	1229	fdd20a8a2071538f	正在更改密码
 w	1230	096cdfe65e5a7133	正在检查游戏卡
 w	1231	89dee995bde71eba	正在检查密钥
 w	1232	5439893866ba6456	正在检查租赁码
-w	1233	570b04e2fdcbcca8	城市:
+w	1233	570b04e2fdcbcca8	城市：
 w	1234	26862ad6b7151703	确认断开连接
-w	1235	a43f0dae7de9d46b	正在连接服务器...
+w	1235	a43f0dae7de9d46b	正在连接服务器……
 w	1236	6e8e7b9f1611d00d	使用这张游戏卡
 w	1237	81ecf2d4386b8e84	继续
 w	1238	93dc04dc50c4b6ca	无法下载新闻，请检查网络连接。
@@ -1035,8 +1052,8 @@ w	1242	416dd960aa6841f7	创建用户名
 w	1243	a53e417e842dc416	信用卡信息
 w	1244	49d9f0805e17f262	信用卡
 w	1245	7e336ae576640a94	当前密码不正确。
-w	1246	6441545b3926728b	当前密码:
-w	1247	a7166e0e1d66de5d	当前方案:
+w	1246	6441545b3926728b	当前密码：
+w	1247	a7166e0e1d66de5d	当前方案：
 w	1248	c75d39ab1db08116	目前PS2上无法找回密码。如果你有电脑，请访问http://www.station.com
 w	1249	9423d70d9d37f49e	客户服务
 w	1250	05c5850afbd19d76	不注销账号
@@ -1052,9 +1069,10 @@ w	1259	b37ae57e0356b5ef	EQOA测试版
 w	1260	4b9ddf18e37d479e	EQOA新闻
 w	1261	1689516ccc1f0dc0	注销账号时出错
 w	1262	cbad28889386dad0	下载订阅列表时出错。
+w	1263	9f6eb7a9efd0b2ef	获取订阅信息时出错
 w	1264	1ae864cde45fe82f	错误，页面内容无效
-w	1265	db9646e77fc8647e	到期月份:
-w	1266	7d183a695cece583	到期年份:
+w	1265	db9646e77fc8647e	到期月份：
+w	1266	7d183a695cece583	到期年份：
 w	1267	2c57913ffd36d298	名
 w	1268	6e5fcf02ba4abee7	忘记密码
 w	1269	4a8b4010d0e99e9f	游戏卡
@@ -1063,7 +1081,7 @@ w	1271	8a6c0085cb6c64a0	性别
 w	1272	1d86433a0c6e744a	获取帮助
 w	1273	72a072cc97689428	正在获取账号信息
 w	1274	8b253040100cd088	正在获取账单信息
-w	1275	7f2d086e6f0d3cc4	正在获取新闻...
+w	1275	7f2d086e6f0d3cc4	正在获取新闻……
 w	1276	f7e82cdbcacab21e	我参加了EQOA测试版
 w	1277	00077fdf181ffa24	创建ID
 w	1278	991ebfd7aa9ddd13	如果你是EQOA测试版成员，请选择“我参加了EQOA测试版”。如果不是，请现在离开。
@@ -1095,7 +1113,7 @@ w	1303	3d79ca2027969ed6	记忆卡（PS2）错误
 w	1304	86cfce44f9bad6dc	中间名首字母
 w	1305	c2370c8a2c409dc2	缺少参数。
 w	1306	c79025c32c19986c	网络已断开
-w	1307	42cb9918901f79d8	新密码:
+w	1307	42cb9918901f79d8	新密码：
 w	1308	55c2b619d6561f7c	两次新密码不一致。请输入两次相同的密码。
 w	1309	c9713f788cd1dfca	尚未输入账号密钥。你是否输错了账号密钥？
 w	1310	715c8354fa25492e	你输入的一项或多项内容无效，无效项目以红色标出。请更正后重新提交。
@@ -1121,16 +1139,16 @@ w	1329	dd873fb56a691505	正在购买
 w	1330	50d1274d742f8594	重新输入密码
 w	1331	9e474f9949300d19	租赁用户
 w	1332	bbc7d4483b516a51	租赁通知
-w	1333	f97dee482951f414	租赁码:
+w	1333	f97dee482951f414	租赁码：
 w	1334	9d673cb09a370577	暂不支持租赁。
-w	1335	cccb8762837bf891	重复新密码:
+w	1335	cccb8762837bf891	重复新密码：
 w	1336	2c66f184e76b0706	正在获取你当前的账号信息，请稍候。
 w	1337	1801788e2d815bd2	正在获取你当前的账单信息，请稍候。
 w	1338	744bab01318e5b27	保存账号
 w	1339	ee229a9dce866a10	选择方案
 w	1340	e2a052aa53cc7e52	选择“开始EverQuest Online Adventures”按钮开始游戏。如果要更改密码、账单信息或注销，请选择“管理账号”。
 w	1341	1b9484fbc10521fe	由于你的记忆卡（PS2）已更换，你必须返回连接界面。
-w	1342	ad748381472a9a24	州:
+w	1342	ad748381472a9a24	州：
 w	1343	305ec25c366bf539	订阅已购买
 w	1344	89fc02a4a0fc2b31	密码更改成功
 w	1345	f5b120ec8fdb4b13	账号信息更新成功
@@ -1151,6 +1169,7 @@ w	1359	eb10ac8a4d487858	该密钥已锁定
 w	1360	95ba020d4ae0a141	该密钥不是%S密钥
 w	1361	20e2dae89583515a	你可以在此页面修改密码、更改账单信息或注销账号。如果忘记了密码，则无法在此更改，请返回首页并选择“忘记密码”按钮
 w	1362	62f441341b4e6d73	要在此账号上再使用一张游戏卡，请选择“添加新游戏卡”。如果要改用信用卡付款，请选择“改用信用卡”。
+w	1363	298e11337bacc8d5	请求登录时发生未知错误
 w	1364	229ef62c0333e03d	登录时发生未知错误。
 w	1365	12b78ab77a6d79b1	更新账号信息
 w	1366	cdf144843ab5c9b3	更新账号
@@ -1222,16 +1241,16 @@ w	1436	cf39cc2d5a80388f	鱼叼着鱼饵跑了
 w	1437	4a02e7623790d378	你的鱼竿受损了
 w	1438	dfeb719ce9e80a2e	抛竿
 w	1439	ae238413b7c6ebac	属性
-w	1442	4e55201240376fbc	Toxxulia西
+w	1441	5f5d0ceda41d1e41	Sylhilthis居所
+w	1442	4e55201240376fbc	Toxxulia西部
 w	1443	18b0d1eb58c5d857	Kerra岛
-w	1446	57f0fe19e8b70232	东部高原
-w	1447	687ca90458518372	Toxxulia东
-w	1448	1db47d17c5808890	Toxxulia南
+w	1447	687ca90458518372	Toxxulia东部
+w	1448	1db47d17c5808890	Toxxulia南部
 w	1450	2e524df1c5b0f374	Morthalis之石
-w	1451	97e5033c1db10594	西部高原
 w	1453	469d4050283f8877	Stonebrunt山脉
 w	1455	7b484f8e680cb034	Uzun湾
-w	1460	49704770771b1c5c	Dreg角
+w	1460	49704770771b1c5c	Dreg海角
+w	1461	b81be0e9ce2c55ae	Solusek之眼
 w	1462	3ba9f4f781982914	Lavastorm山脉
 w	1464	24d73ffc95cbec7b	没有装备鱼竿
 w	1465	051b1a99798910db	没有装备鱼饵
@@ -1256,7 +1275,7 @@ w	1483	c4927739aac4c591	青铜
 w	1484	d1bb1913cc348824	钢
 w	1485	2e77acfb8aa68cb4	铜
 w	1486	c3e51adeeaf12580	银
-w	1487	2857fb0d28cdfa50	琥珀金
+w	1487	2857fb0d28cdfa50	银金
 w	1488	c416c97e0d3218b3	金
 w	1489	de6ae01f9b449355	铂金
 w	1490	d4c0aa4aee3ce5d1	精金
@@ -1265,8 +1284,8 @@ w	1492	b057fd493968608a	粗铁
 w	1493	743a04846fe21f0a	黄铜
 w	1494	f3f656efbc685a8e	石皮
 w	1495	e9389bf6c05b727d	合成钢
-w	1496	a09f48cd186cbc2d	布瑞利姆
-w	1497	a05f071918cdb448	瑟拉莱特
+w	1496	a09f48cd186cbc2d	布雷金
+w	1497	a05f071918cdb448	塞拉金
 w	1498	6469a02a53a5c0c1	桦木
 w	1499	f9fcc119a048b13f	白蜡木
 w	1500	c6c6ce4990202cf3	椴木
@@ -1281,16 +1300,16 @@ w	1508	f299a0199c760e22	毛皮
 w	1509	3a5a9cdd55c72d82	棉
 w	1510	9b0c100237f7edf0	羊毛
 w	1511	786d3c65d169a498	破烂兽皮
-w	1512	3529ffd86114e843	大麻
+w	1512	3529ffd86114e843	麻布
 w	1513	9df212d89cab196d	兽皮
 w	1514	0a87a67820968321	苎麻
-w	1515	ee49be1ab54951fb	麂皮
+w	1515	ee49be1ab54951fb	绒面皮
 w	1516	9ffe1bbe64712bf1	帆布
 w	1517	ae8210eacf072ce6	皮革
 w	1518	787bcdb5462d50cb	亚麻
-w	1519	1a0ae2440e44f947	苯胺皮
+w	1519	1a0ae2440e44f947	苯胺皮革
 w	1520	78b58524e7bcb1a4	丝绸
-w	1521	229d418ce39505f3	磨砂皮
+w	1521	229d418ce39505f3	磨砂皮革
 w	1522	3aab55e5588da3e1	精灵斜纹布
 w	1523	df8c66e15b7d747a	山谷皮革
 w	1524	c7edb6e4642e931b	秘银丝
@@ -1305,12 +1324,12 @@ w	1532	fa87d80a2751372a	祝福之水
 w	1533	55253379dd84c2c5	Karana之泪
 w	1534	e80324f47d8c7828	Prexus之水
 w	1535	dfc5eea70e15d4b1	Marr之水
-w	1536	3335989d72516b1f	注入法力的水
-w	1537	aeaff18b054dddb6	液化法力
+w	1536	3335989d72516b1f	法力注能水
+w	1537	aeaff18b054dddb6	液态法力
 w	1538	66245f907dea17f4	普通
 w	1539	e9c5e9adf64bdf23	优秀
 w	1540	9834072bd350f59d	稀有
-w	1541	9c77f04257ceb6bf	极稀有
+w	1541	9c77f04257ceb6bf	极其稀有
 w	1542	4c0e4207525516aa	稀有度
 w	1543	0c991bd9ad30edbc	炼金术
 w	1544	6ea8f4bce774337d	你记录了一份新配方。
@@ -1323,12 +1342,12 @@ w	1550	8435d951442dc537	武器制作
 w	1551	76a86486f06e56fc	炼金术
 w	1552	b032afd05c6b3e9e	裁缝
 w	1553	9a49d9a5c6096a1d	木工
-w	1554	ed09ff6b58863313	你达到了%d级珠宝制作！
-w	1555	8400e1a108d8a5a7	你达到了%d级护甲制作！
-w	1556	565d591c2850e882	你达到了%d级武器制作！
-w	1557	0bdbca75b912c43d	你达到了%d级炼金术！
-w	1558	bee016c642e4a20f	你达到了%d级裁缝！
-w	1559	b9b6a1a6547ffb36	你达到了%d级木工！
+w	1554	ed09ff6b58863313	你的珠宝制作达到了%d级！
+w	1555	8400e1a108d8a5a7	你的护甲制作达到了%d级！
+w	1556	565d591c2850e882	你的武器制作达到了%d级！
+w	1557	0bdbca75b912c43d	你的炼金术达到了%d级！
+w	1558	bee016c642e4a20f	你的裁缝达到了%d级！
+w	1559	b9b6a1a6547ffb36	你的木工达到了%d级！
 w	1560	57b77b341b48f5e2	你获得了%d点珠宝制作XP。
 w	1561	8244605d0809ae6e	你获得了%d点护甲制作XP。
 w	1562	ccafbf6fec833d63	你获得了%d点武器制作XP。
@@ -1350,7 +1369,7 @@ w	1577	4e2426f5e8b5fe91	曲目7
 w	1578	4e241ff5e8b5f2ac	曲目8
 w	1579	4e2420f5e8b5f45f	曲目9
 w	1580	7d7360da6d450525	曲目10
-w	1581	e3054c9da38bdcc0	请输入你的信用卡信息。如果你来自加拿大，州请选择“OT - Other (Non USA)”。
+w	1581	e3054c9da38bdcc0	请输入你的信用卡信息。如果你来自加拿大，州请选择“OT - 其他（非美国）”。
 w	1582	35b0acfe0f5d6373	账号密钥
 w	1583	823cb8d55246e801	护甲匠
 w	1584	b7b291025b592d4c	武器匠
@@ -1416,11 +1435,11 @@ w	1643	83789ee889ed1743	发生PlayStation(r)2光盘信息错误。
 w	1644	9438f85028083cf4	发生网络错误。请仔细检查你的网络连接和/或网络配置。
 w	1645	7ca4a9f53dfa459e	发生软件类别错误。
 w	1646	7e1738c2bac4cb87	发生验证错误。
-w	1647	1bff512bcfac4a87	DNAS错误 (%d)
+w	1647	1bff512bcfac4a87	DNAS错误（%d）
 w	1652	55dcf7b7c26ac4d6	职业专精
 w	1653	c3ac225273c8316b	通用
 w	1654	5a96f391538406e1	种族
-w	1655	6de3b4f17bdcdc4c	类型
+w	1655	6de3b4f17bdcdc4c	职业类型
 w	1656	58c8b146fd018813	大师职业
 w	1657	e877235ec99ce697	查看
 w	1658	18270756a35c280d	专精点数
@@ -1455,9 +1474,9 @@ w	1686	89c1c7bbf2a92a48	最高价格
 w	1687	9a21e7ed6d66f53f	（分钟）
 w	1688	1f7698c061c208c9	进行中
 w	1689	6dbbe2646b239ca5	已结束
-w	1690	432eeca5117f5f30	卖家的
-w	1691	30c846da66b392d4	(12-72小时)
-w	1692	afec7f1a369755f0	上一个
+w	1690	432eeca5117f5f30	卖家
+w	1691	30c846da66b392d4	（12-72小时）
+w	1692	afec7f1a369755f0	上一页
 w	1693	970de9ba0cf07677	正在搜索
 w	1694	58c754018ec47b5f	历史
 w	1695	b0789b34ca3242cf	出价
@@ -1494,13 +1513,13 @@ w	1725	c516a6d821c066fe	时
 w	1726	df8aeef7f549f31f	拍卖时间
 w	1727	cc7c679e3eb78a6e	该物品不可拍卖
 w	1728	b08234b40be80bfc	自动出价
-w	1739	6e840a13ad8de9c6	正在获取可用货币...
-w	1740	70645ae9fa575888	正在获取可用订阅方案...
-w	1741	b9283ea4cf77dfc9	正在获取可用付款方式...
-w	1742	86391ae850de8b45	正在获取付款栏位...
-w	1743	cf067bbc0d76e097	正在获取隐私声明...
-w	1744	14a02e1f601cfeb0	正在向Global Collect提交购买...
-w	1745	99219c8422bbde05	正在获取可用银行国家...
+w	1739	6e840a13ad8de9c6	正在获取可用货币……
+w	1740	70645ae9fa575888	正在获取可用订阅方案……
+w	1741	b9283ea4cf77dfc9	正在获取可用付款方式……
+w	1742	86391ae850de8b45	正在获取付款栏位……
+w	1743	cf067bbc0d76e097	正在获取隐私声明……
+w	1744	14a02e1f601cfeb0	正在向Global Collect提交购买……
+w	1745	99219c8422bbde05	正在获取可用银行国家……
 w	1747	4125380c1217aed8	请选择你的银行所在国家。
 w	1748	866caa76e0d83088	请选择一种支持的货币。
 w	1749	d29604322fc2f7fd	请选择付款方式。
@@ -1516,13 +1535,13 @@ w	1758	d82793e81ba468c7	付费方案
 w	1759	51ac3963ce97bd92	付款方式
 w	1760	f8df61c578120aa0	Global Collect协议
 w	1761	b7700696be07efa2	购买
-w	1762	568058b0f688ffc9	信用卡 (USD)
+w	1762	568058b0f688ffc9	信用卡（USD）
 w	1764	a08b5058ff2832ac	如果要用游戏卡付款，请选择“游戏卡”。其他付款方式请选择“Global Collect”。
 w	1765	d3499ad28b14e737	正在保存Station选项。请勿拔出记忆卡（PS2）、重置或关闭主机。
-w	1766	6b16791d5fc658ea	请稍候...
-w	1767	d520503fdea0ee12	正在购买专精...
-w	1768	098db5d4aeba5c87	正在移除专精...
-w	1769	36e1bfd2d899a7b0	评价
+w	1766	6b16791d5fc658ea	请稍候……
+w	1767	d520503fdea0ee12	正在购买专精……
+w	1768	098db5d4aeba5c87	正在移除专精……
+w	1769	36e1bfd2d899a7b0	声望
 w	1770	d84e4b30fadad198	阵营
 w	1771	c9db4c57e1b16dd9	正在获取阵营信息
 w	1772	c9474bf7a0668d73	摘要
@@ -1550,8 +1569,8 @@ w	1794	480dab247c2eb462	正在连接网络
 w	1795	2023748d7c0897a0	正在获取连接信息
 w	1796	b586a9099320a3b0	要玩%S，必须在记忆卡（PS2）上创建存档（需要3000KB）。
 w	1797	1035fc52ed55ccfe	记忆卡（PS2）上未找到“网络配置”文件。必须先创建它才能使用在线内容。请选择“网络设置”，或参阅Network Access Disc。
-w	1798	41a6e75662d90e7f	搜索结果到底了。
-w	1799	b0d3b788d7c3e0dc	搜索结果到头了。
+w	1798	41a6e75662d90e7f	已是最后一条搜索结果。
+w	1799	b0d3b788d7c3e0dc	已是第一条搜索结果。
 w	1800	5d5653c9c611a2db	全部遗忘
 w	1801	68c1474204ab5b97	要玩%S，必须在记忆卡（PS2）上创建存档文件（需要3000KB）。
 w	1804	fb382ff91abdc616	EQOA:Frontiers新闻
@@ -1560,7 +1579,7 @@ w	1806	64ff42790b1569ba	邮件系统繁忙，请稍后再试。
 w	1807	6e80f4120f258671	警告：你一次只能拥有一个“大师职业”。
 w	1808	0306c263c186c2da	未填写主题。
 w	1809	65a431ec8a1c217e	请求超时，请重试。
-w	1810	e643f6f889d30db6	请稍候，这可能需要一点时间...
+w	1810	e643f6f889d30db6	请稍候，这可能需要一点时间……
 w	1811	ecbe647873baa136	正在获取专精列表
 w	1812	d736f660748cf0c2	正在获取专精信息
 w	1813	6777524f05f0adf5	DNAS标志是Sony Computer Entertainment Inc.的商标。
@@ -1571,8 +1590,8 @@ u	   |sUntrack	   |s取消追踪
 u	  Off	  关
 u	  On	  开
 u	 (Auto-Cast is off: {}, or /autocast on.)	 （自动施法已关闭：{}，或 /autocast on。）
-u	 (level {})	 (等级{})
-u	 (levels {}-{})	 (等级{}-{})
+u	 (level {})	 （{}级）
+u	 (levels {}-{})	 （{}-{}级）
 u	 - Ability	 - 技能
 u	 Alts: {}.	 小号：{}。
 u	 An alt of {}.	 {}的小号。
@@ -1581,11 +1600,11 @@ u	 and 	 和
 u	 at x 	 x 
 u	 {} has no button now.	 {}现在没有按钮了。
 u	 {} has no key now: {} is the macro's (the Controls page gives it another).	 {}现在没有按键：{}已归宏使用（可在操作页面另设按键）。
-u	 {} is no game's button now.	 {}现在不是游戏按钮了。
+u	 {} is no game's button now.	 {}不再是游戏按钮。
 u	 {} is no longer in a trigger of {}.	 {}不再是{}的触发键。
 u	 {} overrides {} in PC mode.	 PC模式下{}会覆盖{}。
 u	 {} the game's again.	 {}恢复游戏原来的功能。
-u	" saved	" 已保存
+u	" saved	”已保存
 u	%d groups found	找到%d个队伍
 u	%d players found	找到%d名玩家
 u	%s challenges you to a duel.	%s向你发起决斗。
@@ -1612,7 +1631,7 @@ u	, up	，向上
 u	, {} community markers	，{}个社区标记
 u	, {} quest marks	，{}个任务标记
 u	/autocast: your auto slots; /autocast <slot number or spell name> [attack|buff|pet|heal|off]; /autocast on|off|clear. Right-click a quick-bar slot (long-press on touch, hold ○ or E a second) to turn it.	/autocast：你的自动栏位；/autocast <slot number or spell name> [attack|buff|pet|heal|off]；/autocast on|off|clear。右键点击快捷栏位（触屏长按，或按住○或E一秒）可切换。
-u	/cast a1: the first gem on your first spell bar (a to d, 1 to 10). /cast u1: a utility slot (u1 to u8). /cast w1: a weapon set (w1 to w5, 5 bare hands). /cast <spell name> works too.	/cast a1：第一条法术栏的第一个宝石（a到d，1到10）。/cast u1：功能栏位（u1到u8）。/cast w1：武器套装（w1到w5，5为空手）。也可以用 /cast <spell name>。
+u	/cast a1: the first gem on your first spell bar (a to d, 1 to 10). /cast u1: a utility slot (u1 to u8). /cast w1: a weapon set (w1 to w5, 5 bare hands). /cast <spell name> works too.	/cast a1：第一条法术栏的第一个宝石（a到d，1到10）。/cast u1：功能栏位（u1到u8）。/cast w1：武器组（w1到w5，5为空手）。也可以用 /cast <spell name>。
 u	/cast needs a slot, such as a1, u1 or w1	/cast 需要一个栏位，例如a1、u1或w1
 u	/cast: not in a scripted run	/cast：脚本运行中不可用
 u	/cast: {}.	/cast：{}。
@@ -1620,7 +1639,7 @@ u	/dps: the DPS meter's other view; /dps fight, /dps overall, /dps reset, /dps o
 u	/focus: your target as your focus (again, or with no target, lets it go); /focus target targets it; /focus clear lets it go	/focus：将目标设为焦点（再次输入或没有目标时取消）；/focus target 选中它；/focus clear 取消它
 u	/freecam: Freecam on or off; /freecam on, /freecam off	/freecam：开关自由镜头；/freecam on、/freecam off
 u	/macro opens the macro editor; /macro stop ends a macro that is running. Or open the quick chat (Z or L2), hold a direction, and choose Edit Action, then Macro.	/macro 打开宏编辑器；/macro stop 结束正在运行的宏。或者打开快捷聊天（Z或L2），按住一个方向，依次选择“编辑动作”和“宏”。
-u	/macrogem: your macro gems; /macrogem clear <gem number>; /macrogem clear. To make one, hold a quick chat choice (Z or L2) and choose Put on Spell Bar, then click a spell bar slot, press its key, or select it and press Circle or E (Escape or Triangle lets it go). Hold a gem two seconds to move it; right-click away from the bars to drop it.	/macrogem：你的宏宝石；/macrogem clear <gem number>；/macrogem clear。要制作宏宝石，请按住快捷聊天选项（Z或L2）并选择“放到法术栏”，然后点击法术栏位、按它的键，或选中后按○或E（Escape或△放弃）。按住宝石两秒可移动；在快捷栏外右键点击可丢弃。
+u	/macrogem: your macro gems; /macrogem clear <gem number>; /macrogem clear. To make one, hold a quick chat choice (Z or L2) and choose Put on Spell Bar, then click a spell bar slot, press its key, or select it and press Circle or E (Escape or Triangle lets it go). Hold a gem two seconds to move it; right-click away from the bars to drop it.	/macrogem：你的宏宝石；/macrogem clear <gem number>；/macrogem clear。要制作宏宝石，请按住快捷聊天选项（Z或L2）并选择“放到法术栏”，然后点击法术栏位、按它的键，或选中后按○或E（Escape或△取消）。按住宝石两秒可移动；在快捷栏外右键点击可丢弃。
 u	/stats: the Stat Window shown or hidden; /stats on, /stats off	/stats：显示或隐藏属性窗口；/stats on、/stats off
 u	/track faction <name>: show a faction's standing on screen; /track off: stop; or pick one in the faction window (a faction's box, Track)	/track faction <name>：在屏幕上显示阵营声望；/track off：停止；也可以在阵营窗口中选择（阵营的方框，“追踪”）
 u	1 chat message at most in a macro	每个宏最多1条聊天消息
@@ -1632,7 +1651,7 @@ u	< Off >	< 关 >
 u	< On >	< 开 >
 u	< Page	< 上页
 u	<{}'s Mercenary>	<{}的佣兵>
-u	A button macro (Options, Macros) can't start this one: press it yourself.	按钮宏（选项、宏）不能启动这个宏：请自己按下它。
+u	A button macro (Options, Macros) can't start this one: press it yourself.	按钮宏（选项 > 宏）不能启动这个宏：请自己按下它。
 u	A camp	营地
 u	A coach on no route of the coach map	不在马车路线图上的马车
 u	A controller's button put here does what this key does, and no longer what it did in the game.	放在这里的手柄按钮会执行此键的功能，不再执行它在游戏中原来的功能。
@@ -1642,6 +1661,8 @@ u	A landmark	地标
 u	A line for any tab wakes the chat	任何标签有新消息都会唤醒聊天
 u	A line for the tab shown wakes its pane	当前标签有新消息会唤醒其窗格
 u	A marker needs a name of 2 to 40 letters: nothing was sent.	标记名称需为2到40个字母：未发送任何内容。
+u	A master looter can type /abandon to let every item on the corpse go to everyone.	分配者可以输入 /abandon，让尸体上的所有物品开放给所有人。
+u	A master looter can type /assign and an item's number and a name to give that item away.	分配者可以输入 /assign 加物品编号和名字，将该物品分给对方。
 u	A mercenary keeps its book in its own order.	佣兵的法术书有自己的顺序。
 u	A mercenary stays in its owner's group: move its owner instead.	佣兵会留在主人的队伍中：请移动它的主人。
 u	A merchant	商人
@@ -1649,7 +1670,12 @@ u	A new version is ready	新版本已就绪
 u	A note on it, or none: Enter sends it	可附上说明，也可不填：Enter发送
 u	A place	地点
 u	A quest's place	任务地点
-u	A stick pushed past the run's edge ends it.	将摇杆推到底即可结束。
+u	A raid's leader can type /raidassist and a name to choose the main assist, and anyone can type /raidassist to assist them.	团长可以输入 /raidassist 加名字指定主助攻，任何人都可以输入 /raidassist 协助主助攻。
+u	A raid's leader can type /raidhelper and a name to choose a helper who may invite and kick.	团长可以输入 /raidhelper 加名字，指定一名可以邀请和踢人的助理。
+u	A raid's leader can type /raidloot to choose free for all, need before greed or master looter.	团长可以输入 /raidloot 选择自由拾取、需求优先或队长分配。
+u	A raid's leader or helper can type /raidkick and a name to take a member out of the raid.	团长或助理可以输入 /raidkick 加名字，将成员移出团队。
+u	A raid's leader or helper can type /raidswap and two names to trade those members' groups.	团长或助理可以输入 /raidswap 加两个名字，交换这两名成员所在的小队。
+u	A stick pushed past the run's edge ends it.	将摇杆推到底即可停止。
 u	A way to travel	交通方式
 u	A/D Keys	A/D键
 u	AGI MAX	AGI上限
@@ -1662,14 +1688,18 @@ u	Accessibility	辅助功能
 u	Account full ({} sets)	账号已满（{}套）
 u	Acquire now for %d Tunar	立即以%d Tunar购得
 u	Action Bars	动作栏
-u	Active	激活
+u	Action Menu	动作菜单
+u	Actions	动作
+u	Active	出战中
 u	Active Tab	当前标签
 u	Active effect	生效中的效果
 u	Add a Trigger	添加触发键
+u	Add a note (optional)	添加备注（可选）
 u	Add an alt of {}	添加{}的小号
 u	Add to Instance	加入副本
 u	Address	地址
 u	Adds Abilities	增加技能
+u	Advanced Weather	高级天气
 u	Adventure	冒险
 u	Again, it closes the quick chat.	再按一次关闭快捷聊天。
 u	Again, or Escape, closes it. With Extended's Map off it does nothing.	再按一次或按Escape关闭。“扩展”中的“地图”关闭时不起作用。
@@ -1677,6 +1707,7 @@ u	Aggressive	主动
 u	Alchemist	炼金术士
 u	All	全部
 u	All Quests	全部任务
+u	All Shown	全部显示
 u	All files	所有文件
 u	Allow anyone in my group to invite	允许队伍中任何人邀请
 u	Also adjustable by dragging in Move HUD	也可在“移动HUD”中拖动调整
@@ -1691,6 +1722,7 @@ u	Another server	其他服务器
 u	Another trigger: any one of them runs the macro (PCSX2's Shift+click).	另一个触发键：任意一个都会运行宏（PCSX2的Shift+点击）。
 u	Answers	回答
 u	Any Tab	任意标签
+u	Anyone	任何人
 u	Applicants	申请者
 u	Applicants ({})	申请者（{}）
 u	Applicants to {}: {}	{}的申请者：{}
@@ -1698,9 +1730,10 @@ u	Applied	申请时间
 u	Apply	应用
 u	Apply to join	申请加入
 u	Apr	4月
-u	Aqua	水绿
+u	Aqua	水绿色
 u	Are you interested in some of the great items I have for sale?	我有一些好东西出售，感兴趣吗？
 u	Are you ready?	准备好了吗？
+u	Are you sure you want to cancel your account?  You will no longer be able to play Everquest Online Adventures: Frontiers	确定要注销你的账号吗？你将无法再玩EverQuest Online Adventures: Frontiers。
 u	Armor	护甲
 u	Armorer	护甲匠
 u	Armourer	护甲匠
@@ -1708,25 +1741,32 @@ u	Arrows, WASD or drag Pan	方向键、WASD或拖动 平移
 u	Art: Frontiers' (F9: the 2002 disc's)	画面：Frontiers版（F9：2002年光盘版）
 u	Art: Frontiers' or 2002's	画面：Frontiers版或2002年版
 u	Art: the 2002 disc's (F9: Frontiers')	画面：2002年光盘版（F9：Frontiers版）
+u	Ask	申请
 u	Asked too often: try again in a moment.	查询太频繁：请稍后再试。
 u	Assign	分配
-u	Assign to:	分配给:
+u	Assign to:	分配给：
 u	Assign {} to {}?	将{}分配给{}？
-u	Assist Main Assist	协助主协助
+u	Assist	协助
+u	Assist Main Assist	协助主助攻
 u	Assist Target	协助目标
-u	At level {}, {} CM{}	等级{}，{} CM{}
-u	Attach	附加
-u	Attach:	附件:
+u	Astral Displacement	星界移位
+u	At level {}, {} CM{}	{}级，{} CM{}
+u	Attach	添加附件
+u	Attach:	附件：
 u	Attack	攻击
 u	Attack %4!	攻击%4！
-u	Attack With Abilities	用技能时攻击
+u	Attack With Abilities	使用技能时攻击
 u	Attacks & Weapons	攻击与武器
 u	Auction	拍卖
 u	Aug	8月
 u	Auto	自动
 u	Auto Download	自动下载
-u	Auto Weapon Swap	自动换武器
+u	Auto Weapon Swap	自动切换武器
 u	Auto follows mode or contrast	自动：跟随模式或对比度
+u	Auto join	自动加入
+u	Auto join: Off	自动加入：关
+u	Auto join: On	自动加入：开
+u	Auto join: players who fit join without asking.	自动加入：符合条件的玩家无需申请即可加入。
 u	Auto target is off.	自动选目标已关闭。
 u	Auto target is on: with no target, the nearest creature fighting you (or your pet or group) is targeted.	自动选目标已开启：没有目标时，会选中正在与你（或你的宠物、队伍）战斗的最近生物。
 u	Auto-Cast	自动施法
@@ -1749,23 +1789,26 @@ u	Auto-cast: every slot off.	自动施法：所有栏位已关闭。
 u	Auto-cast: no ability "{}" on your bars.	自动施法：你的快捷栏上没有技能“{}”。
 u	Auto-cast: {} is a buff, so it is cast {}.	自动施法：{}是增益，因此{}施放。
 u	Auto-cast: {} summons a pet, so it is cast {}.	自动施法：{}会召唤宠物，因此{}施放。
-u	Autorun	自动跑步
+u	Autorun	自动奔跑
 u	Available (|8)	可学习 (|8)
-u	Available Mastery Points:	可用专精点数:
+u	Available Mastery Points:	可用专精点数：
 u	Back	返回
 u	Back off	退后
 u	Back off of %3.	别打%3，退后。
 u	Back saves your changes	返回时保存更改
 u	Bag Sort	背包排序
+u	Baga Gate	Baga传送门
+u	Baga Portal	Baga传送
 u	Baga Village	Baga村
 u	Bags	背包
 u	Bags  {}/{}	背包  {}/{}
 u	Bags Only	仅背包
 u	Bank	银行
 u	Bank Order	银行顺序
-u	Banker	银行职员
-u	Bankers	银行职员
+u	Banker	银行家
+u	Bankers	银行家
 u	Bar	条
+u	Bar (spell bar)	栏
 u	Bar 1	快捷栏1
 u	Bar 1: slot 1	快捷栏1：栏位1
 u	Bar 1: slot 2	快捷栏1：栏位2
@@ -1788,40 +1831,44 @@ u	Bar 4: slot 2	快捷栏4：栏位2
 u	Bar 4: slot 3	快捷栏4：栏位3
 u	Bar 4: slot 4	快捷栏4：栏位4
 u	Bar 4: slot 5	快捷栏4：栏位5
-u	Bar Counts	栏数量显示
-u	Bar markers	条标记
+u	Bar Counts	栏位数量显示
+u	Bar markers	状态条标记
 u	Bar {}	快捷栏{}
 u	Bar {}: Gem {}	栏{}：宝石{}
 u	Barbarian	野蛮人
 u	Barbarians	野蛮人
 u	Bard	吟游诗人
+u	Barrens Coast Portal	Barrens Coast传送门
+u	Bars 1 and 2	第1、2栏
 u	Basics only: no map, minimap, item links, mouse or touch. Cannot be undone.	仅基础功能：没有地图、小地图、物品链接、鼠标或触控。无法撤销。
 u	Battle {}	战役{}
-u	Battle {} (Frontiers)	战役{} (Frontiers)
+u	Battle {} (Frontiers)	战役{}（Frontiers）
 u	Below	下方
 u	Berry	莓红
 u	Beside {}	{}旁边
+u	Best with Sun Shadows	搭配太阳阴影效果更佳
 u	Bestiary	怪物图鉴
 u	Bind	绑定
 u	Blacksmith	铁匠
 u	Blood Count	血液数量
 u	Blue	蓝色
-u	Board of Memories	回忆留言板
+u	Board of Memories	追忆告示板
 u	Boot	靴子
 u	Boot Member	踢出成员
 u	Both	两者
 u	Bottom	底部
 u	Bottom: Start and Select between the sticks	底部：Start和Select位于两摇杆之间
 u	Bounce	反弹
-u	Bow	弓
+u	Bow	鞠躬
+u	Bow (weapon)	弓
 u	Bowyer	制弓匠
 u	Breath	呼吸
 u	Brightness	亮度
 u	Bring this mercenary out to see its stats.	召出这名佣兵即可查看其属性。
 u	Buff Timers	增益计时
 u	Buff Window	增益窗口
-u	Build	培养
-u	Build {} (Frontiers)	渐强{} (Frontiers)
+u	Build	加点
+u	Build {} (Frontiers)	渐强{}（Frontiers）
 u	Button Layout	按钮布局
 u	Button Size	按钮大小
 u	Buttons drawn at {}% here	此处按钮以{}%绘制
@@ -1835,6 +1882,11 @@ u	CRAFTING	制造
 u	Cache: {} MB on disk	缓存：磁盘上{} MB
 u	Camera	镜头
 u	Camera Distance	镜头距离
+u	Camera Down	镜头下移
+u	Camera Left	镜头左转
+u	Camera Right	镜头右转
+u	Camera Up	镜头上移
+u	Camera and Steps	镜头与移动
 u	Camera down	镜头向下
 u	Camera left	镜头向左
 u	Camera right	镜头向右
@@ -1844,8 +1896,9 @@ u	Camp	营地
 u	Camp & Coach Markers	营地和马车标记
 u	Camp level filter off.	营地等级筛选已关闭。
 u	Camp level {}: the map lights the camps whose creatures are level {}.	营地等级{}：地图会高亮生物等级为{}的营地。
-u	Camp level: type a creature level from 1 to 75, or nothing to clear it.	营地等级：输入1到75的怪物等级，留空则清除。
-u	Camps for level {}: {} on this map lit ({}Level to change)	等级{}的营地：此地图上高亮{}处（{}“等级”可更改）
+u	Camp level: type a creature level from 1 to 75, or nothing to clear it.	营地等级：输入1到75的生物等级，留空则清除。
+u	Camps for level {}: {} on this map lit ({}Level to change)	{}级营地：此地图上高亮{}处（{}“等级”可更改）
+u	Can cause nausea: press again	可能引起恶心：请再按一次
 u	Cancel	取消
 u	Cancel duel?	取消决斗？
 u	Cannot be removed	无法移除
@@ -1853,10 +1906,13 @@ u	Cannot be removed   |x Deselect   |t Done	无法移除   |x 取消选择   |t 
 u	Cannot resolve server {}	无法解析服务器{}
 u	Cape	披风
 u	Capture Controller	独占手柄
-u	Carried	携带中
-u	Carries:	携带:
+u	Carried	携带
+u	Carries:	携带：
+u	Caster	施法者
 u	Casting & Targeting	施法与目标
-u	Category:	类别:
+u	Casts	施放
+u	Category:	类别：
+u	Cazic Thule Portal	Cazic Thule传送门
 u	Center	居中
 u	Chalice	圣杯
 u	Changes	更改内容
@@ -1871,6 +1927,8 @@ u	Characters: {}	角色：{}
 u	Chat	聊天
 u	Chat Always Shown	始终显示聊天
 u	Chat Fade Delay	聊天淡出延迟
+u	Chat History	聊天记录
+u	Chat History Key	聊天记录键
 u	Chat Mode: LFG.	聊天模式：LFG。
 u	Chat Opacity	聊天不透明度
 u	Chat Rows	聊天行数
@@ -1888,14 +1946,19 @@ u	Chat tags	聊天标签
 u	Cheer	欢呼
 u	Choose a user name and a password, and enter the password twice. Next you give your e-mail address. The greyed fields are not needed.	请设定用户名和密码，并输入两次密码。接下来填写你的电子邮箱。灰色栏位无需填写。
 u	Choose it	选定
+u	Choose your EverQuest Online Adventures (USA) disc image (SLUS-20470), for its 2002 art	选择你的EverQuest Online Adventures（USA）光盘镜像（SLUS-20470），用于2002年版美术
 u	Choose your EverQuest Online Adventures: Frontiers disc image (SLUS-20744)	选择你的EverQuest Online Adventures: Frontiers光盘镜像（SLUS-20744）
 u	Choose your old server first.	请先选择你的旧服务器。
+u	Circle of Barren Coast	Barren Coast传送环
+u	Circle of Rathe	Rathe传送环
+u	Circle of Stonebrunt	Stonebrunt传送环
 u	City	城市
 u	Class	职业
 u	Class Mastery	职业专精
 u	Class Mastery Points	职业专精点数
 u	Class/Level	职业/等级
 u	Classic	经典
+u	Clear Target	清除目标
 u	Clear Triggers	清除触发键
 u	Clears every macro: no triggers, nothing pressed, PCSX2's settings.	清除所有宏：没有触发键，不按任何内容，恢复PCSX2的设置。
 u	Cleric	牧师
@@ -1920,13 +1983,15 @@ u	Combat signs	战斗符号
 u	Combat {}	战斗{}
 u	Command	命令
 u	Commands	命令
+u	Commons Escape	Commons逃脱
+u	Commons Gate	Commons传送门
 u	Compare Gear	装备对比
-u	Component: %S	材料: %S
+u	Component: {}	材料：{}
 u	Compressed	已压缩
 u	Con labels	强度标签
 u	Confused	困惑
-u	Connecting to Customer Service...	正在连接客服...
-u	Connecting to server...	正在连接服务器...
+u	Connecting to Customer Service...	正在连接客服……
+u	Connecting to server...	正在连接服务器……
 u	Connecting to the Customer Service Server.  Please wait.	正在连接客服服务器，请稍候。
 u	Connection to server lost.  Please try again.	与服务器的连接已丢失，请重试。
 u	Consumables	消耗品
@@ -1934,6 +1999,7 @@ u	Contents	内容
 u	Controller	手柄
 u	Controller Focus	手柄焦点
 u	Controls	操作
+u	Controls page changes its keys	在“操作”页更改按键
 u	Conversation	对话
 u	Copied to the clipboard	已复制到剪贴板
 u	Copies keys and macros	复制按键和宏
@@ -1948,15 +2014,21 @@ u	Corona	日冕
 u	Corpse	尸体
 u	Cost	费用
 u	Could not connect to the server. Please verify that your network connection is intact.  If the problem persists, return to network setup and try again.	无法连接服务器。请确认你的网络连接正常。如果问题仍然存在，请返回网络设置并重试。
+u	Could not save item quickbar: {}	无法保存物品快捷栏：{}
+u	Could not save the interface selection: {}	无法保存界面选择：{}
+u	Could not save window positions: {}	无法保存窗口位置：{}
 u	Could not save. Tap Save to retry.	无法保存。点“保存”重试。
 u	Country	国家
+u	Country:	国家：
 u	Craft	制造
 u	Crafting	制造
 u	Create %s as a Hardcore [OG] character? Death is final, and the basic upgrades only: no map, minimap or item links, no mouse or touch. It can never be undone.	将%s创建为硬核[OG]角色？死亡不可逆转，且仅有基础改进：没有地图、小地图、物品链接，也没有鼠标或触控。此选择永远无法撤销。
 u	Create %s as a Hardcore character? Death is final: no respawn, no resurrection. It can never be undone.	将%s创建为硬核角色？死亡不可逆转：不能重生，也不能复活。此选择永远无法撤销。
 u	Create %s as an [OG] character? The basic upgrades only: no map, minimap or item links, and no mouse or touch in the world. It can never be undone.	将%s创建为[OG]角色？仅有基础改进：没有地图、小地图或物品链接，在游戏世界中也不能使用鼠标或触控。此选择永远无法撤销。
 u	Creature level: its camps lit (empty clears)	生物等级：高亮其营地（留空清除）
+u	Credit Card Number	信用卡号
 u	Current	当前
+u	Current Password	当前密码
 u	Cursor Size	光标大小
 u	Custom	自定义
 u	Custom Chat	自定义聊天
@@ -1974,8 +2046,9 @@ u	DPS + Taken	DPS + 承伤
 u	DPS Meter	DPS统计
 u	DPS Meter Columns	DPS统计列
 u	DPS Meter Lines	DPS统计行数
-u	DPS Meter Shows	DPS统计显示
+u	DPS Meter Shows	DPS统计内容
 u	DPS Meter Sort	DPS统计排序
+u	Damage	输出
 u	Damage Dealt	造成伤害
 u	Damage Numbers	伤害数字
 u	Damage Taken	承受伤害
@@ -1983,9 +2056,10 @@ u	Damage dealt	造成伤害
 u	Damage received	受到伤害
 u	Dark Elf	黑暗精灵
 u	Dark Elves	黑暗精灵
-u	Dark Places	黑暗场所
+u	Dark Places	黑暗区域
 u	Dark blue con	深蓝强度
-u	Dead Hills, the lizardman ruins	Dead Hills，蜥蜴人遗迹
+u	Dead Hills Port	Dead Hills传送
+u	Dead Hills, the lizardman ruins	Dead Hills（蜥蜴人遗迹）
 u	Deadzone	死区
 u	Death	死亡
 u	Death is final. Cannot be undone.	死亡不可逆转，无法撤销。
@@ -1997,9 +2071,11 @@ u	Default	默认
 u	Defaults	默认
 u	Defensive	防御
 u	Delete "{}"	删除“{}”
-u	Delete this set?	删除这个套装？
+u	Delete this set?	删除这个方案？
 u	Description	说明
+u	Desert Hate Portal	Desert Hate传送门
 u	Destroy item "%S"?	销毁物品“%S”？
+u	Detach chat in PC mode	PC模式下分离聊天框
 u	Deuteranopia	绿色盲
 u	Directions	问路
 u	Disconnect	断开连接
@@ -2011,11 +2087,14 @@ u	Display	显示
 u	Display Mode	显示模式
 u	Distance: {}	距离：{}
 u	Do you need help?	你需要帮助吗？
+u	Done	完成
+u	Down	下
 u	Download failed: pick it again	下载失败：请重新选择
 u	Downloading	下载中
 u	Downloading the update ({}): {}%	正在下载更新（{}）：{}%
 u	Downloading: {}%	下载中：{}%
-u	Drag a control. Pinch to resize.	拖动控件可移动，双指可调整大小。
+u	Drag a control. Pinch to resize.	拖动控件可移动，双指捏合可调整大小。
+u	Drag to move or drag a corner to resize.	拖动可移动，拖动边角可调整大小。
 u	Drag, pin or unpin each piece	拖动、固定或取消固定各部件
 u	Draw Distance	绘制距离
 u	Drawing the map: {} of {} areas	正在绘制地图：{} / {}个区域
@@ -2031,8 +2110,9 @@ u	Dwarf	矮人
 u	Dwarves	矮人
 u	Dye	染色
 u	Dynamic Lighting	动态光照
+u	EARLY ALPHA: USE WITH CARE	早期测试版：请谨慎使用
 u	Each merc's own row requires a newer server	每个佣兵单独一行需要更新的服务器
-u	Each press the next of the player, the group and the pet; held, aim as with Tab. On the map |7 zooms out.	每按一次依次切换玩家、队伍和宠物；按住则像Tab一样瞄准。在地图上|7缩小。
+u	Each press the next of the player, the group and the pet; held, aim as with Tab. On the map |7 zooms out.	每按一次，依次选中自己、队员和宠物；按住则像Tab一样瞄准。在地图上|7缩小。
 u	Edge Margin	边缘留白
 u	Edge Smoothing	边缘平滑
 u	Editing enables Custom	编辑后启用自定义
@@ -2045,12 +2125,12 @@ u	Empty item slot	空物品栏位
 u	Empty slot	空位
 u	Empty spell slot	空法术栏位
 u	Enchanter	附魔师
-u	English only in this build	此版本只有英语
 u	Enter or click Choose it	Enter或点击 选定
 u	Enter or click Show it	Enter或点击 显示
 u	Enter this account's password.	请输入此账号的密码。
 u	Enter your e-mail address. We send a link to it to verify your account.	请输入你的电子邮箱。我们会发送链接来验证你的账号。
 u	Enter your e-mail address: we send a link to it to verify your account. The greyed fields are not needed.	请输入你的电子邮箱：我们会发送链接来验证你的账号。灰色栏位无需填写。
+u	Envaric Acension	Envaric飞升
 u	Epic & Path	史诗与道路
 u	Equipment	装备
 u	Equipment Switch	装备切换
@@ -2084,18 +2164,23 @@ u	Faction Tracker Style	阵营追踪样式
 u	Factions	阵营
 u	Failed	失败
 u	Fallen {}	倒下于{}
+u	Far off	遥远
 u	Faydark Leaf	Faydark之叶
 u	Feb	2月
 u	Feed	吸血
 u	Feet on Slopes	斜坡脚部贴合
 u	Field of View	视野
 u	Fight	战斗
-u	Fills an empty slot	填补空部位
-u	Filter: {}	筛选: {}
+u	Fill Window	填满窗口
+u	Fills an empty slot	可填补空部位
+u	Filter: {}	筛选：{}
+u	Find a Group	寻找队伍
+u	Find a Guild	寻找公会
 u	Find old friends	寻找老朋友
 u	Fires and spells glow	火焰和法术会发光
+u	First Name:	名：
 u	First Person Body	第一人称身体
-u	First person, and back.	切换第一人称，再按返回。
+u	First person, and back.	切换到第一人称，再按一次切回。
 u	Fist	拳头
 u	Flame	火焰
 u	Fletcher	制箭匠
@@ -2115,7 +2200,7 @@ u	Follow me!	跟我来！
 u	Food	食物
 u	Footprints	脚印
 u	For Traced Light Bounce	用于追踪光反弹
-u	For level {}: not yet	等级{}：暂无
+u	For level {}: not yet	{}级：暂无
 u	For videos and screenshots: the camera leaves your character and flies on its own, up to 56 away (31 bodies) and never through a wall. WASD and the left stick move it along the look, the mouse, I/J/K/L and the right stick look round, Page Up and Page Down rise and fall, Shift slows it. Your character stands where it is and can still be attacked. Again, or /freecam, brings the camera back; a notice at the top says so, which H hides.	用于录像和截图：镜头离开你的角色自由飞行，最远56（31个身位），不会穿墙。WASD和左摇杆沿视线移动，鼠标、I/J/K/L和右摇杆环顾四周，Page Up和Page Down升降，Shift减速。你的角色留在原地，仍可能受到攻击。再按一次或输入 /freecam 返回；顶部有提示，按H可隐藏。
 u	Forgot Password	忘记密码
 u	Frame Rate Limit	帧率上限
@@ -2124,20 +2209,23 @@ u	Freecam	自由镜头
 u	Freecam: not while dead.	自由镜头：死亡时不可用。
 u	Freecam: off. The camera is back on your character.	自由镜头：关。镜头回到你的角色。
 u	Freecam: on. The camera flies free of your character, which stands where it is and can still be attacked. {}.	自由镜头：开。镜头离开你的角色自由飞行，角色留在原地，仍可能受到攻击。{}。
+u	Freeport Evacuation	Freeport撤离
 u	Frequency	频率
 u	Fri	周五
 u	Friends	好友
-u	Full	完全
+u	Full	完整
 u	Full Screen	全屏
 u	Fun	娱乐
+u	Game Card Number	游戏卡号码
+u	Game Card:	游戏卡：
 u	Game Window	游戏窗口
-u	Game's painted light kept	保留游戏绘制的光
+u	Game's painted light kept	保留游戏预绘的光照
 u	Gameplay	游戏玩法
 u	Gear	装备
 u	Gems	宝石
 u	Gender	性别
 u	General Requirements	一般要求
-u	Getting your combat record...	正在获取你的战斗记录...
+u	Getting your combat record...	正在获取你的战斗记录……
 u	Give	给予
 u	Give to	交给
 u	Give to Merc	交给佣兵
@@ -2147,6 +2235,9 @@ u	Glow over bright things too	明亮物体上也有辉光
 u	Glow round bright things	明亮物体周围发光
 u	Gnome	侏儒
 u	Gnomes	侏儒
+u	Go To	前往
+u	Go To Target	走向目标
+u	Go To Target Stops	走向目标停止距离
 u	Gold	金色
 u	Graphics	画面
 u	Grass and ray tracing too	另加草地和光线追踪
@@ -2158,19 +2249,24 @@ u	Ground Fog Style	地面雾样式
 u	Group	队伍
 u	Group & Raid	队伍与团队
 u	Group Buffs	队伍增益
+u	Group Finder	组队查找器
+u	Group Finder Button	组队查找器按钮
 u	Group Mercs	队伍佣兵
+u	Group and Targets	队伍与目标
 u	Group {}	队伍{}
 u	Group: {}	队伍：{}
+u	Groups looking for players	正在招人的队伍
 u	Guild	公会
 u	Guild (optional)	公会（可选）
-u	Guild List	招募公会列表
 u	Guild Master	公会会长
 u	Guildmaster	公会会长
 u	Guilds	公会
 u	Guilds taking applications: {}	正在接受申请的公会：{}
+u	HAPPY NEW YEAR	新年快乐
 u	HD Map	高清地图
 u	HDR Lighting	HDR光照
 u	HDR, water and material detail	HDR、水面和材质细节
+u	HOT	持续治疗
 u	HP FACTOR	HP系数
 u	HP MAX	HP上限
 u	HUD Art Filter	HUD图像过滤
@@ -2187,6 +2283,8 @@ u	Happy	开心
 u	Hardcore	硬核
 u	Hardcore [OG]	硬核 [OG]
 u	Have fun!	玩得开心！
+u	Heal Below	治疗阈值
+u	Healer	治疗
 u	Healing	治疗
 u	Healing Done	造成治疗
 u	Healing Taken	受到治疗
@@ -2197,8 +2295,8 @@ u	Heavy: {} MB on this card	较重：此显卡{} MB
 u	Hello	你好
 u	Help	帮助
 u	Help?	帮忙？
-u	Here	在这里
-u	Here: {}.	在这里：{}。
+u	Here	现角色
+u	Here: {}.	现角色：{}。
 u	Hidden	隐藏
 u	Hide All	全部隐藏
 u	Hide Look	隐藏外观
@@ -2212,10 +2310,13 @@ u	Hides everything over the world: the HUD, the chat, the names over heads, the 
 u	High	高
 u	High Contrast	高对比度
 u	High bid	最高出价
+u	Highpass Evacuation	Highpass撤离
+u	Highpass Hold	Highpass要塞
 u	Hint	提示
-u	Hit points {}/{} ({}%)	生命值 {}/{} ({}%)
-u	Hits on You	你被命中
-u	Hold its keys, buttons or sticks (four at most, together for a chord), then let one go. Esc gives up{}. {}	按住它的按键、按钮或摇杆（最多四个，可同时组合），然后松开其中一个。Esc放弃{}。{}
+u	Hit points {}/{} ({}%)	生命值 {}/{}（{}%）
+u	Hits on You	你受到的攻击
+u	Hold	按住
+u	Hold its keys, buttons or sticks (four at most, together for a chord), then let one go. Esc gives up{}. {}	按住要用的按键、按钮或摇杆（最多四个，可同时组合），然后松开其中一个。Esc取消{}。{}
 u	Hold to Scroll	按住滚动
 u	Hotkey Label Size	热键标签大小
 u	How far a stick, or L2 or R2, in a trigger must go to count. A key or a button counts unless it is 100%.	触发键中的摇杆或L2、R2要推多远才算数。按键和按钮只要不是100%就算数。
@@ -2241,6 +2342,10 @@ u	Ignore Target	忽略目标
 u	Image Quality	图像质量
 u	Improved Sky	天空增强
 u	Improved Water	水面增强
+u	Improved Water left off: this browser's graphics (WebGL2) would not take it. The rest of the game draws as before.	水面增强保持关闭：此浏览器的图形功能（WebGL2）无法支持它。游戏其余部分照常绘制。
+u	In a VR headset (Windows, Extended > System > VR (Early Alpha)): where you look now becomes straight ahead, for the world and the HUD together, level with the ground. The headset's own recentring does it too.	佩戴VR头显时（Windows，扩展 > 系统 > VR（早期测试版））：将你当前注视的方向设为正前方，世界和HUD一起调整，并与地面保持水平。头显自带的重置视角功能也有同样效果。
+u	In a VR headset with Extended > System > VR (Early Alpha) > Voice Commands on: hold it and say one command, such as "next target" or "use slot one". "Voice help" lists them in the chat. The microphone is open only while you hold it, and what you say stays on this PC. On motion controllers, hold the walking stick pressed in.	佩戴VR头显并开启“扩展 > 系统 > VR（早期测试版） > 语音命令”时：按住并用英语说出一个命令，例如“next target”或“use slot one”。说“voice help”可在聊天中列出全部命令。只有按住时麦克风才会开启，你说的话只留在这台电脑上。使用体感控制器时，按住行走摇杆。
+u	In a VR headset: lets go of View Lock at once, or puts it back on. It is first turned on in Extended > System > VR (Early Alpha). With it on, moving your head moves nothing, and the stick or the mouse does all the turning: it can cause nausea. Holding the camera's button (Select, or the stick you point with pressed in) does the same.	佩戴VR头显时：立即解除视角锁定，或重新开启。首次需在“扩展 > 系统 > VR（早期测试版）”中开启。开启后，转动头部不会移动画面，所有转向都由摇杆或鼠标完成：可能引起恶心。按住镜头按钮（Select，或按下用于指向的摇杆）效果相同。
 u	In a window E is |x {}, as Enter is.	在窗口中E与Enter一样是|x {}。
 u	In a window Enter is |x {}; in a trade, its chat line (/, T and R too). Over the quick chat, the chat line. On the map: |x.	在窗口中Enter是|x {}；在交易中是其聊天栏（/、T和R也是）。快捷聊天打开时是聊天栏。在地图上：|x。
 u	In a window Escape is |t {}. Escape also cancels a key being chosen here.	在窗口中Escape是|t {}。Escape也可取消在这里选择按键。
@@ -2260,7 +2365,7 @@ u	In {}.	地点：{}。
 u	Info	信息
 u	Innovation	创新
 u	Inspect	查看
-u	Inspect: 	查看: 
+u	Inspect: 	查看： 
 u	Install now	立即安装
 u	Install now leaves the world. Android asks you to confirm, then closes the game: open it again after.	“立即安装”会离开游戏世界。Android会请你确认，然后关闭游戏：之后请重新打开。
 u	Instanced duel	副本决斗
@@ -2269,6 +2374,7 @@ u	Invalid target.	目标无效。
 u	Inventory	背包
 u	Inventory Style	背包样式
 u	Invite	邀请
+u	Invited	已邀请
 u	Invites the target.	邀请目标。
 u	It is more polite to send a tell before sending a group invite.  Tell them about where you want to hunt, who is with you already, etc. and then ask if they want to group.	在发出组队邀请之前先发一条密语会更礼貌。告诉对方你想去哪里狩猎、已经有谁等等，然后问他们是否愿意组队。
 u	Item	物品
@@ -2286,30 +2392,36 @@ u	Item slot 3	物品栏位3
 u	Item slot 4	物品栏位4
 u	Items	物品
 u	Its notes are not written yet. The release page lists what changed: {}	更新说明尚未写好。发布页面列出了更改内容：{}
-u	Its region's drops:	所在地区掉落:
+u	Its region's drops:	所在地区掉落：
 u	J Quests	J 任务
 u	J or 	J或 
+u	Jaggedpine Circle	Jaggedpine传送环
 u	Jan	1月
+u	Join	加入
 u	Jul	7月
 u	Jump	跳跃
 u	Jun	6月
 u	Kara Village	Kara村
 u	Keep it	保留
 u	Keeps your graphics	保留你的画面设置
+u	Kelinar's Escape	Kelinar的逃脱
+u	Kelinar's Gate	Kelinar的传送门
 u	Kerra Isle	Kerra岛
 u	Key cleared.	按键已清除。
 u	Keyboard	键盘
 u	Kick	踢出
+u	Kithicor Circle	Kithicor传送环
 u	Knowledge	知识
 u	L Camp level	L 营地等级
 u	L or 	L或 
 u	L stick {}	左摇杆{}
-u	L2's menus on every character of the account	账号所有角色的L2菜单
+u	L2's menus on every character of the account	账号的所有角色共用L2菜单
 u	LFG is closed. Type /l on to open it.	LFG已关闭。输入 /l on 打开。
 u	LFG, any zone	LFG，任意区域
 u	LIGHTNING RESIST	闪电抗性
 u	Language	语言
 u	Last Fight	上一场战斗
+u	Last Name:	姓：
 u	Later	稍后
 u	Layout {}	布局{}
 u	Leader	会长
@@ -2317,31 +2429,40 @@ u	Leave Group	离开队伍
 u	Leave Raid	离开团队
 u	Leave the menu and drag the pieces; the minimap's corner resizes it	离开菜单后拖动部件；小地图可拖边角调整大小
 u	Leave the menu, drag controls, then tap Save	离开菜单，拖动控件，然后点“保存”
+u	Left	左
+u	Left Controller	左手柄
+u	Left Hand	左手
+u	Left Keys	左侧按键
 u	Less shimmer at a slant	减少斜看时的闪烁
-u	Let the target go	放开目标
+u	Let the target go	取消目标
 u	Level	等级
 u	Level of Detail	细节层次
-u	Level {} {}	等级{} {}
-u	Level {} {}, con {}	等级{} {}，强度{}
-u	Level: {}	等级: {}
+u	Level {} {}	{}级{}
+u	Level {} {}, con {}	{}级{}，强度{}
+u	Level: High to Low	等级：由高到低
+u	Level: Low to High	等级：由低到高
+u	Level: {}	等级：{}
+u	Levels: Any	等级：不限
+u	Levels: {} to {}	等级：{}至{}
 u	Light Blue	浅蓝
 u	Light Shadows	灯光阴影
 u	Light Shadows need Dynamic Lighting	灯光阴影需要动态光照
 u	Light blue con	浅蓝强度
-u	Light traced, not painted	光线为追踪，而非绘制
+u	Light traced, not painted	光照为实时追踪，而非预绘
 u	Lighting & Shadows	光照与阴影
 u	Lights shine past full	光可超出亮度上限
 u	Lilac	淡紫色
-u	Lime	青柠
+u	Lime	青柠色
 u	Line {}: {}	第{}行：{}
 u	Link Item	链接物品
+u	List my group	登记我的队伍
 u	Load	加载
 u	Load HUD Layout	加载HUD布局
 u	Load from Account	从账号加载
 u	Loaded {}	已加载{}
 u	Loading Screens	加载画面
 u	Loading Tips	加载提示
-u	Loading...	正在加载...
+u	Loading...	正在加载……
 u	Loads any of the codes	可加载以上任意代码
 u	Location?	位置？
 u	Lock	锁定
@@ -2350,10 +2471,13 @@ u	Logged out.	已登出。
 u	Long-press to remove	长按移除
 u	Longer	较长
 u	Look for	查找
+u	Look for group	寻找队伍
+u	Looking for a group	正在寻找队伍
+u	Looking...	寻找中……
 u	Loot	战利品
 u	Loot & Inventory	拾取与背包
 u	Loot Rules	拾取规则
-u	Loot tables:	掉落表:
+u	Loot tables:	掉落表：
 u	Low	低
 u	Lute	鲁特琴
 u	M Close	M 关闭
@@ -2380,9 +2504,10 @@ u	Magnus Jaeger's high-collared black cape	Magnus Jaeger的高领黑色披风
 u	Mail	邮件
 u	Mail them	给他们写信
 u	Main	主要
-u	Make Helper	设为助手
-u	Make Leader	设为队长
-u	Make Main Assist	设为主协助
+u	Main Menu	主菜单
+u	Make Helper	设为助理
+u	Make Leader	设为团长
+u	Make Main Assist	设为主助攻
 u	Makes your target your focus target, shown in its own window above the target box (its name in its con colour, its health, how far it is). Again on the same target, or with no target, lets the focus go; it goes by itself when the creature dies or leaves. /focus does the same. No controller button until you give it one.	将你的目标设为焦点目标，显示在目标框上方的独立窗口中（以强度颜色显示名称、生命值、距离）。对同一目标再按一次，或没有目标时按下，则取消焦点；生物死亡或离开时会自动取消。/focus 效果相同。未指定前没有手柄按钮。
 u	Map	地图
 u	Map & Quests	地图与任务
@@ -2404,6 +2529,9 @@ u	May	5月
 u	Maybe	也许
 u	Medium	中
 u	Melee	近战
+u	Melton Evacuation	Melton撤离
+u	Melton Gate	Melton传送门
+u	Melton Portal	Melton传送
 u	Melton, in Druid's Watch	Melton（Druid's Watch）
 u	Members	成员
 u	Menu Arrow	菜单箭头
@@ -2436,7 +2564,8 @@ u	Mon	周一
 u	Monk	武僧
 u	Moon	月亮
 u	More	更多
-u	More...	更多...
+u	More...	更多……
+u	Motion Controllers	体感控制器
 u	Mouse	鼠标
 u	Mouse {}	鼠标{}
 u	Mouseover Casting	鼠标悬停施法
@@ -2452,22 +2581,27 @@ u	Move left	向左移动
 u	Move right	向右移动
 u	Move to Group	移动到队伍
 u	Movement & Travel	移动与旅行
+u	Moving your head moves nothing	转动头部不会移动画面
 u	Multi-boxing	多开
 u	Multiple	多个
 u	Music Player	音乐播放器
 u	Music track	曲目
 u	My Class	我的职业
+u	My Group	我的队伍
+u	My Group ({})	我的队伍({})
+u	My Pet	我的宠物
+u	Myself	自己
 u	N Suggest	N 建议
 u	Name	名称
 u	Name Distance	名称距离
-u	Name Plate	名牌
-u	Name Plate Size	名牌大小
-u	Name Plates	名牌
+u	Name Plate	姓名板
+u	Name Plate Size	姓名板大小
+u	Name Plates	姓名板
 u	Name Tags	名称标签
 u	Name a marker for everyone's map	为大家的地图命名一个标记
-u	Name a tab in chat: /tabname 1 Loot	在聊天中命名标签：/tabname 1 Loot
+u	Name a tab in chat: /tabname 1 Loot	命名：/tabname 1 Loot
 u	Name must be at least three characters long.	名称至少要有三个字符。
-u	Name the new spell set	为新法术套装命名
+u	Name the new spell set	为新法术方案命名
 u	Name: 	名称： 
 u	Nearest	最近邻
 u	Necromancer	死灵法师
@@ -2480,49 +2614,64 @@ u	Needs Ray Tracing on	需要开启光线追踪
 u	Needs Sun Shadows on	需要开启太阳阴影
 u	Needs Vulkan	需要Vulkan
 u	Needs Vulkan; tries it	需要Vulkan；会尝试启用
+u	Needs Weather above 0	天气须大于0
 u	Needs the desktop game	需要桌面版游戏
 u	Neriak Fang	Neriak之牙
+u	Nerius Escape	Nerius逃脱
+u	Nerius Gate	Nerius传送门
+u	Nerius Portal	Nerius传送
 u	Neutral	中立
 u	New	新
 u	New Layout	新布局
+u	New Password	新密码
 u	New Places	新地点
+u	Next	下一个
+u	Next page	下一页
 u	Nightmare	噩梦
 u	No	否
 u	No HUD layout is named "{}" (/hud list names them).	没有名为“{}”的HUD布局（/hud list 可列出名称）。
 u	No HUD layout is named "{}".	没有名为“{}”的HUD布局。
 u	No HUD layouts saved: /hud save <name> keeps the HUD as it is now.	没有保存的HUD布局：/hud save <name> 可保存当前HUD。
+u	No black bars on the PC screen	电脑屏幕上没有黑边
+u	No clipboard here	此处无剪贴板
 u	No disc image is at hand.	没有可用的光盘镜像。
 u	No dye	无染料
 u	No faction is tracked.	没有追踪任何阵营。
 u	No fight yet	还没有战斗
 u	No fights yet	还没有战斗
 u	No folder here	此处没有文件夹
+u	No groups are looking for players right now.	目前没有队伍在招人。
 u	No guild is taking applications yet.	还没有公会接受申请。
 u	No loot is known for it.	没有已知的掉落。
 u	No macro gems. {}	没有宏宝石。{}
 u	No macro is running.	没有正在运行的宏。
 u	No one	无人
+u	No one else is looking for a group.	没有其他人在寻找队伍。
 u	No one has sent you a tell to reply to.	还没有人给你发过可以回复的密语。
 u	No one here matches.	没有匹配的人。
 u	No one is asking to join.	没有人申请加入。
-u	No one is here yet. Be the first: register at the board.	这里还没有人。做第一个吧：在留言板登记。
+u	No one is here yet. Be the first: register at the board.	这里还没有人。做第一个吧：在告示板登记。
 u	No output now	目前没有输出
 u	No server is set. Select Network Setup to enter the address of the server to play on.	尚未设置服务器。请选择“网络设置”，输入要游玩的服务器地址。
 u	No shadow maps drawn	不绘制阴影贴图
 u	No stats	无属性
 u	No such chat tab. The tabs: {}.	没有这个聊天标签。现有标签：{}。
-u	No {} set now	尚未设置{}套装
+u	No {} set now	目前没有{}设置
 u	No, go back	否，返回
 u	None	无
 u	None in {}	{}中没有
 u	None saved	无存档
 u	None saved on this account	此账号无存档
-u	Northern Ro, in Muniel's Tea Garden	Ro北（Muniel茶园）
+u	North Ro Gate	North Ro传送门
+u	North Ro Portal	North Ro传送
+u	Northern Ro, in Muniel's Tea Garden	Ro北部（Muniel茶园）
 u	Not a settings code	不是设置代码
-u	Not in your group or raid	不在你队伍或团队中的
+u	Not in your group or raid	不属于你的队伍或团队
 u	Not kept by the server	服务器未保存
 u	Not on this server	此服务器不支持
 u	Not translated yet	尚未翻译
+u	Not your class	职业不符
+u	Not your level	等级不符
 u	Note	备注
 u	Nothing is known of it.	对它一无所知。
 u	Nothing matches: try other words	没有匹配项：换个词试试
@@ -2530,8 +2679,11 @@ u	Nothing runs Macro {} yet: |x, then hold a key, a button or a stick (several f
 u	Nothing was bound: hold its keys or buttons, then let one go.	没有绑定任何内容：请按住按键或按钮，然后松开其中一个。
 u	Notice	通知
 u	Nov	11月
+u	Num Enter	小键盘Enter
+u	Num {}	小键盘{}
 u	Number	数字
 u	Number Colors	数字颜色
+u	Number Pad	小键盘
 u	Number Sizes	数字大小
 u	Numbers & DPS Meter	数字与DPS统计
 u	O, Q held or Shift+click Group waypoint	O、按住Q或Shift+点击 队伍路标
@@ -2539,6 +2691,9 @@ u	OFF MOD	攻击修正
 u	OK	确定
 u	OT - Other (Non USA)	OT - 其他（非美国）
 u	Oct	10月
+u	Odus Escape	Odus逃脱
+u	Odus Gate	Odus传送门
+u	Odus Portal	Odus传送
 u	Off	关
 u	Off by default on this server	此服务器上默认关闭
 u	Off on this server	此服务器上关闭
@@ -2549,26 +2704,38 @@ u	Ogre	食人魔
 u	Ogres	食人魔
 u	Old friends	老朋友
 u	On	开
-u	On the map, in a group: a waypoint for every member, said in the group's chat, where |s puts yours, else where you stand. Also |s held, or Shift+click.	在地图上且在队伍中时：为每个队员设置路标，并在队伍聊天中告知；位置是|s所放的你的路标，没有则为你所在处。也可按住|s，或Shift+点击。
+u	On the map, in a group: a waypoint for every member, said in the group's chat, where |s puts yours, else where you stand. Also |s held, or Shift+click.	在地图上且在队伍中时：为每个队员设置路标，并在队伍聊天中告知。路标设在你用|s放置的路标处，没有则设在你所在的位置。也可按住|s，或Shift+点击。
 u	On the map: pan down.	在地图上：向下平移。
 u	On the map: zoom in.	在地图上：放大。
 u	On the map: zoom out.	在地图上：缩小。
+u	On this server the Smart Button shows your next ability. To have it cast, ask for control assistance under Support.	在此服务器上，智能按钮只显示你的下一个技能。若要让它施放，请在“支持”中申请操作辅助。
+u	On-Screen Button Size	屏幕按钮大小
+u	On-Screen Buttons	屏幕按钮
 u	On: a press starts the macro and the next stops it. Off: it runs while a trigger is held.	开：按一次启动宏，再按一次停止。关：按住触发键时运行。
 u	One	单曲
 u	One macro at a time: let it finish, then wait a moment before the next.	一次只能运行一个宏：等它结束，稍等片刻再运行下一个。
+u	One press uses the next ability that is ready on your bars, at the target you picked. Extended > Accessibility > One-Handed sets it up.	按一次即对你选定的目标使用快捷栏上下一个就绪的技能。在“扩展 > 辅助功能 > 单手”中设置。
+u	One-Handed	单手
+u	One-Handed Buttons	单手按钮
+u	One-Handed Mode	单手模式
 u	Online	在线
 u	Only in the world	仅限游戏世界中
 u	Only lamps light the dark	只有灯照亮黑暗
+u	Only your group's leader can invite.	只有队长可以邀请。
 u	Opacity	不透明度
 u	Open	打开
 u	Open Texture Folder	打开纹理文件夹
-u	Opening your bestiary...	正在打开你的怪物图鉴...
-u	Opening {}...	正在打开{}...
-u	Opening...	正在打开...
+u	Open {}	打开{}
+u	Open {}: {}	打开{}：{}
+u	Opening your bestiary...	正在打开你的怪物图鉴……
+u	Opening {}...	正在打开{}……
+u	Opening...	正在打开……
 u	Opens Settings from play.	在游戏中打开设置。
+u	Opens large buttons for everything else: jump, map, chat, your group, your spells and your items. Again, it closes.	打开大按钮，用于其他一切操作：跳跃、地图、聊天、队伍、法术和物品。再按一次关闭。
 u	Opens the chat line with / begun.	打开聊天栏并输入 / 。
 u	Opens the chat line with /reply to the last tell.	打开聊天栏，用 /reply 回复最后一条密语。
 u	Opens the chat line with /tell.	打开聊天栏并输入 /tell 。
+u	Opens this window straight from play, past the Start menu, and closes it again. No key until you give it one.	在游戏中直接打开此窗口，无需经过开始菜单；再按一次关闭。未指定前没有按键。
 u	Opponent	对手
 u	Option	选项
 u	Optional	可选
@@ -2580,20 +2747,21 @@ u	Orbit left	向左环绕
 u	Orbit right	向右环绕
 u	Orbits the camera, or turns.	环绕镜头，或转身。
 u	Orders	指令
-u	Other:	其他:
+u	Other:	其他：
 u	Others' Mercs	他人的佣兵
 u	Others' lights stay on	他人的光仍然开启
 u	Our guild takes no applications.	我们的公会不接受申请。
-u	Our message: (none). |sSet one.	我们的信息：（无）。|s编写
-u	Our message: {}	我们的信息：{}
+u	Our message: (none). |sSet one.	我们的招募信息：（无）。|s编写。
+u	Our message: {}	我们的招募信息：{}
 u	Out of view	不在视野内
 u	Overall	总计
 u	Overhead Quest Marks	头顶任务标记
 u	Overlapping Names	名称重叠
 u	Own DPS Meter Rows	自己的DPS行
-u	Own Name Plate	自己的名牌
+u	Own Name Plate	自己的姓名板
 u	Owned (|8)	已拥有 (|8)
 u	P Places	P 地点
+u	PC keyboard overrides are reset. Press Defaults again for the shared keys and the controller's buttons.	PC键盘的自定义按键已重置。再按一次“默认”可重置共用按键和手柄按钮。
 u	PC keyboard overrides are reset; shared bindings and macros are kept.	PC键盘的单独设置已重置；共用绑定和宏保留。
 u	PC spell row 3: slot 1	PC法术第3行：栏位1
 u	PC spell row 3: slot 10	PC法术第3行：栏位10
@@ -2616,6 +2784,7 @@ u	PC spell row 4: slot 7	PC法术第4行：栏位7
 u	PC spell row 4: slot 8	PC法术第4行：栏位8
 u	PC spell row 4: slot 9	PC法术第4行：栏位9
 u	POISON RESIST	毒素抗性
+u	POT	持续能量
 u	PWR MAX	PWR上限
 u	Pack Compression	纹理包压缩
 u	Pack Memory	纹理包内存
@@ -2624,7 +2793,7 @@ u	Pack textures: {} of {} MB{}	纹理包：{} / {} MB{}
 u	Page	页
 u	Page >	下页 >
 u	Page {}/{}	第{}/{}页
-u	Painted Fill	绘制补光
+u	Painted Fill	预绘补光
 u	Paladin	圣骑士
 u	Particle Style	粒子样式
 u	Pass	放弃
@@ -2633,8 +2802,11 @@ u	Password	密码
 u	Paste	粘贴
 u	Paste Settings Code	粘贴设置代码
 u	Paste a settings code	粘贴设置代码
+u	Patcher (DeleteOldFiles) Failed	更新程序（删除旧文件）失败
+u	Patcher (DownloadAll) Failed	更新程序（全部下载）失败
+u	Patcher (Initialize) Failed	更新程序（初始化）失败
 u	Peach	桃色
-u	Percentage of experience points to apply towards mastery points:	用于专精点数的经验百分比:
+u	Percentage of experience points to apply towards mastery points:	用于专精点数的经验百分比：
 u	Performance	性能
 u	Permanently delete character "%s"?	永久删除角色“%s”？
 u	Personal Light	个人光源
@@ -2642,45 +2814,59 @@ u	Pet	宠物
 u	Pet Buffs	宠物增益
 u	Pet Damage	宠物伤害
 u	Pet Heals	宠物治疗
-u	Pet Procs	宠物触发
+u	Pet Procs	宠物触发伤害
 u	Pets	宠物
 u	Physical	动作
+u	Pick a class...	选择职业……
 u	Pick a colour	选择颜色
 u	Pick a faction in the faction window (Track), or /track faction <name>	在阵营窗口中选择阵营（追踪），或输入 /track faction <name>
 u	Pick a place for your macro: tap a direction. A ? is an empty one.	为你的宏选择位置：点击一个方向。?表示空位。
+u	Pick a target first: Next Target, or a click.	请先选定目标：按“下一目标”，或点击。
+u	Pick one or more	选择一个或多个
 u	Pin	固定
 u	Pink	粉色
 u	Places	地点
+u	Play EverQuest Online Adventures: Frontiers	开始EverQuest Online Adventures: Frontiers
+u	Play with it anyway?	仍要用它来玩吗？
 u	PlayStation 2 disc image	PlayStation 2光盘镜像
 u	Playback Device	播放设备
 u	Player	玩家
 u	Player Search	玩家搜索
+u	Players	玩家
+u	Players ({})	玩家({})
+u	Players who fit will join without asking.	符合条件的玩家无需申请即可加入。
 u	Plays on {}	通过{}播放
+u	Please enter the EverQuest Online Adventures: Frontiers account key to activate your account.	请输入EverQuest Online Adventures: Frontiers账号密钥以激活你的账号。
+u	Please enter your credit card number and the billing address associated with that card.  If you are from Canada, choose 'OT - Other (Non USA)' for the state.	请输入你的信用卡号码和该卡的账单地址。如果你来自加拿大，州请选择“OT - Other (Non USA)”。
 u	Please wait for the previous request to complete.	请等待上一个请求完成。
 u	Point	指向
-u	Point Popups	点数弹出
-u	Points Available/Spent:	可用/已用点数:
-u	Points Spent:	已用点数:
+u	Point Popups	点数弹出提示
+u	Points Available/Spent:	可用/已用点数：
+u	Points Spent:	已用点数：
 u	Port	端口
-u	Port here, {}	传送到此，{}
+u	Port here, {}	可传送至此，{}
 u	Port: {}	传送：{}
 u	Position	位置
+u	Postal Code:	邮政编码：
 u	Power	能量
 u	Power Bars	能量条
 u	Precache Textures	预缓存纹理
 u	Precaching	正在预缓存
 u	Preset	预设
 u	Press	按下
+u	Press Next Target, or click it, to pick this target.	按“下一目标”，或点击它，以选定该目标。
 u	Press To Toggle	按下切换
 u	Press a key	按一个键
+u	Press again if you accept	再按一次表示接受
 u	Press again to apply	再按一次应用
 u	Press again to rebuild	再按一次重建
 u	Press again to reset	再按一次重置
-u	Press the controller's button for {}. |t gives up.	按下要用于{}的手柄按钮。|t放弃。
-u	Press the key (or a middle or side mouse button, or turn the wheel) for {}. Esc gives up.	按下要用于{}的键（或鼠标中键、侧键，或滚动滚轮）。Esc放弃。
-u	Press the key for {}. Esc gives up.	按下要用于{}的键。Esc放弃。
+u	Press the controller's button for {}. |t gives up.	按下要用于{}的手柄按钮。|t取消。
+u	Press the key (or a middle or side mouse button, or turn the wheel) for {}. Esc gives up.	按下要用于{}的键（或鼠标中键、侧键，或滚动滚轮）。Esc取消。
+u	Press the key for {}. Esc gives up.	按下要用于{}的键。Esc取消。
+u	Press {}	请按：{}
 u	Press {} or type /freecam to bring the camera back	按{}或输入 /freecam 收回镜头
-u	Press... {}	按下... {}
+u	Press... {}	按下……{}
 u	Presses (all at once)	按下的内容（同时）
 u	Pressure	力度
 u	Privacy	隐私
@@ -2688,11 +2874,12 @@ u	Privacy List	隐私列表
 u	Procedural Grass	程序生成草地
 u	Profanity Filter	脏话过滤
 u	Protanopia	红色盲
+u	Puddles, lit fog, lying snow	积水、光照雾气、积雪
 u	Purple	紫色
 u	Pushed past the run's edge, a stick runs. On the map: pan up.	摇杆推到底会跑步。在地图上：向上平移。
 u	Put on Spell Bar	放到法术栏
-u	Put {} on a spell gem ({} lets go)	把{}放到一个法术宝石上（{}放弃）
-u	Puts every key and button back as the game began. The macros (Options, Macros) keep what they press, and their triggers of keys no row has.	将所有按键和按钮恢复为游戏初始设置。宏（选项、宏）仍保留所按的内容，以及不在任何行中的触发键。
+u	Put {} on a spell gem ({} lets go)	把{}放到一个法术宝石上（{}取消）
+u	Puts every key and button back as the game began. The macros (Options, Macros) keep what they press, and their triggers of keys no row has.	将所有按键和按钮恢复为游戏初始设置。宏（选项 > 宏）仍保留所按的内容，以及此页未列出的触发键。
 u	Puts this layout on the HUD	将此布局应用到HUD
 u	Qeynos Crest	Qeynos纹章
 u	Quantity	数量
@@ -2700,9 +2887,11 @@ u	Quest	任务
 u	Quest Giver	任务发布者
 u	Quest Givers	任务发布者
 u	Quest Helper	任务助手
+u	Quest Helper off: quest marks and the tracker are hidden. Press the same key again to show them.	任务助手已关闭：隐藏任务标记和任务追踪。再按一次同一按键可重新显示。
+u	Quest Helper on: quest marks and the tracker are shown.	任务助手已开启：显示任务标记和任务追踪。
 u	Quest Tracker	任务追踪
 u	Quest giver	任务发布者
-u	Quest items:	任务物品:
+u	Quest items:	任务物品：
 u	Questions	提问
 u	Quests	任务
 u	Quests: {} ({}Quests to change)	任务：{}（{}“任务”可更改）
@@ -2718,24 +2907,32 @@ u	REASON UNKNOWN	原因未知
 u	RIME MARK	霜之印记
 u	Race	种族
 u	Raid	团队
-u	Raid ({})	团队 ({})
-u	Raid ({}) Groups {}-{}	团队 ({}) 队伍{}-{}
-u	Raid ({}) {}-{}	团队 ({}) {}-{}
+u	Raid ({})	团队（{}）
+u	Raid ({}) Groups {}-{}	团队（{}）队伍{}-{}
+u	Raid ({}) {}-{}	团队（{}）{}-{}
 u	Raid Flag	团队标旗
 u	Raid List	团队列表
 u	Raid Mercs	团队佣兵
 u	Raid Prompts	团队提示
 u	Raid list rows, group cycling	团队列表行、队伍切换
+u	Raise it if a stick drifts	摇杆漂移时请调高
 u	Ranged	远程
 u	Ranger	游侠
 u	Rare: {}	稀有：{}
+u	Rathe Mountains Portal	Rathe山脉传送门
 u	Ray Tracing	光线追踪
-u	Read the board again	重新读取留言板
+u	Ray traced storms	光线追踪风暴
+u	Read the board again	重新读取告示板
 u	Read the list again	重新读取列表
-u	Reading the board...	正在读取留言板...
-u	Reading the list...	正在读取列表...
+u	Reading the board...	正在读取告示板……
+u	Reading the list...	正在读取列表……
 u	Reading {}	正在读取{}
-u	Reads	读取
+u	Reads controller {}	读取手柄{}
+u	Reads controller {} in front	前台时读取手柄{}
+u	Reads every controller	读取所有手柄
+u	Reads none	不读取手柄
+u	Reads none, not in front	不读取手柄，未在前台
+u	Reads none, window {} in front	不读取手柄，窗口{}在前台
 u	Ready: used after a restart	已就绪：重启后生效
 u	Rebuild	重建
 u	Rebuild Pack Cache	重建纹理包缓存
@@ -2749,14 +2946,16 @@ u	Refused by the server	被服务器拒绝
 u	Register	登记
 u	Register a character	登记角色
 u	Registered	已登记
-u	Registering...	正在登记...
-u	Rehabilitator	康复师
+u	Registering...	正在登记……
+u	Rehabilitator	感化者
 u	Relief and highlights	凹凸与高光
 u	Remove from Instance	移出副本
 u	Removes Abilities	移除技能
 u	Rename	重命名
-u	Rename the spell set	重命名法术套装
+u	Rename the spell set	重命名法术方案
+u	Rental Number	租赁号码
 u	Repeat	循环
+u	Repeat New Password	重复新密码
 u	Replaces 	替换 
 u	Reply	回复
 u	Reply All	全部回复
@@ -2773,8 +2972,8 @@ u	Resize	调整大小
 u	Respawn	重生
 u	Restart	重新启动
 u	Restart now	立即重启
-u	Restart now to play it?	现在重启以开始游玩？
-u	Restart to play it? You sign in again.	重启以开始游玩？你需要重新登录。
+u	Restart now to play it?	现在重启并进入新版本？
+u	Restart to play it? You sign in again.	重启并进入新版本？需要重新登录。
 u	Restore Guild	恢复公会
 u	Restore Shouts	恢复大喊
 u	Restricted	受限
@@ -2782,51 +2981,58 @@ u	Retail	原版
 u	Retail List	原版列表
 u	Retreat	撤退
 u	Retreat! We can't win this one.	撤退！这一仗我们赢不了。
+u	Right	右
+u	Right Controller	右手柄
+u	Right Hand	右手
+u	Right Keys	右侧按键
 u	Right-click to remove	右键点击移除
 u	Rogue	盗贼
 u	Rolls	掷骰
 u	Rose	玫瑰色
 u	Round Shadows	圆形阴影
+u	Run	奔跑
 u	Runs Macro {} while held: {}. |x binds it again, |s takes it off.	按住时运行宏{}：{}。|x重新绑定，|s移除。
 u	STA MAX	STA上限
 u	STR MAX	STR上限
-u	Sacrifice ({}/15)	献祭 ({}/15)
+u	Sacrifice ({}/15)	献祭（{}/15）
 u	Sad	伤心
 u	Saerk Towers	Saerk塔
+u	Said no	已拒绝
 u	Sand	沙色
 u	Sat	周六
 u	Saturation	饱和度
 u	Save	保存
 u	Save HUD Layout	保存HUD布局
 u	Save Over	覆盖保存
-u	Save as New Set	另存为新套装
-u	Save as New Set ({} of {}, full)	另存为新套装（{} / {}，已满）
+u	Save as New Set	另存为新方案
+u	Save as New Set ({} of {}, full)	另存为新方案（{} / {}，已满）
 u	Save on a device first	请先在某台设备上保存
 u	Save to Account	保存到账号
 u	Saved as {}	已保存为{}
 u	Saves the HUD as it is now	按现状保存HUD
 u	Saves to your account	保存到你的账号
 u	Saving & Sharing	保存与分享
-u	Saving...	正在保存...
+u	Saving...	正在保存……
 u	Say	说
+u	Say "voice help" for the list	说“voice help”查看列表
 u	Screen Shake	屏幕震动
 u	Search	搜索
 u	Search Options	搜索选项
 u	Search for Group	搜索队伍
 u	Search for Player	搜索玩家
 u	Search items by name (empty shows all)	按名称搜索物品（留空显示全部）
-u	Search...	搜索...
+u	Search...	搜索……
 u	Select	选择
 u	Selected	已选择
 u	Sell item "%S"?	出售物品“%S”？
-u	Sending the marker...	正在发送标记...
+u	Sending the marker...	正在发送标记……
 u	Sent for a GM's approval.	已提交给GM审批。
 u	Sep	9月
 u	Server	服务器
 u	Set Focus	设置焦点
 u	Set Quantity	设置数量
 u	Set our message	编写招募信息
-u	Sets	套装
+u	Sets	方案
 u	Settings	设置
 u	Settings can't be read	无法读取设置
 u	Settings…	设置…
@@ -2835,7 +3041,7 @@ u	Shadow Distance	阴影距离
 u	Shadowknight	暗影骑士
 u	Shadows, terrain and rain	阴影、地形和雨
 u	Shaman	萨满
-u	Shared Shortcuts	共享快捷方式
+u	Shared Shortcuts	共享快捷菜单
 u	Sharp	锐利
 u	Shield	盾牌
 u	Shieldsmith	盾牌匠
@@ -2856,11 +3062,11 @@ u	Show on New Message	新消息时显示
 u	Show this guild	显示此公会
 u	Show this server	显示此服务器
 u	Show to	展示给
-u	Show to {}	给{}看
+u	Show to {}	展示给{}
 u	Shown	显示
-u	Shown with Stacked Spell Bars	与堆叠法术栏一起显示
+u	Shows Next	显示下一个
 u	Shows or hides the Quest Helper (the quests' marks on the map and the minimap, and the quest tracker), as Extended's Quests page does, and keeps it.	显示或隐藏任务助手（地图和小地图上的任务标记，以及任务追踪），与“扩展”的“任务”页相同，并保存设置。
-u	Shows or hides the Stat Window (health, power, HoT, PoT, AC, the stats and the resists), as Extended's Status Windows page and /stats do, and keeps it.	显示或隐藏属性窗口（生命值、能量、HoT、PoT、AC、各项属性和抗性），与“扩展”的“状态窗口”页和 /stats 相同，并保存设置。
+u	Shows or hides the Stat Window (health, power, HoT, PoT, AC, the stats and the resists), as Extended's Status Windows page and /stats do, and keeps it.	显示或隐藏属性窗口（生命值、能量、持续治疗、持续能量、AC、各项属性和抗性），与“扩展”的“状态窗口”页和 /stats 相同，并保存设置。
 u	Shows or hides the minimap, as Extended's Map page does, and keeps it. On the map: a community marker suggested.	显示或隐藏小地图，与“扩展”的“地图”页相同，并保存设置。在地图上：建议一个社区标记。
 u	Shuffle	随机播放
 u	Silver	银色
@@ -2869,20 +3075,28 @@ u	Size & Sharpness	大小与清晰度
 u	Size applies to custom cursors	大小仅对自定义光标有效
 u	Skip	跳过
 u	Skull	骷髅
-u	Sky	天蓝
+u	Sky	天蓝色
+u	Sky (light)	天空
+u	Sky Portal	Sky传送门
 u	Slain by {}	被{}击杀
 u	Slain by {} in {}.	被{}击杀于{}。
 u	Slain by {}.	被{}击杀。
 u	Slot	栏位
+u	Slot Highlight	栏位高亮
 u	Slow in Background	后台降速
+u	Smart Button	智能按钮
+u	Smart Button Uses	智能按钮使用
+u	Smart Button Uses{}	智能按钮使用{}
 u	Smith	铁匠
 u	Smiths	铁匠
 u	Smithy	铁匠铺
 u	Smooth	平滑
 u	Smooths jagged edges	平滑锯齿边缘
+u	Snap Turn	分段转身
 u	Snowflake	雪花
 u	Social	社交
 u	Someone	某人
+u	Something is in the way. Walk round it and press Go To Target again.	有东西挡路。绕过去后再按“走向目标”。
 u	Sort	排序
 u	Sort: {}	排序：{}
 u	Sound	声音
@@ -2901,19 +3115,28 @@ u	Spell Effect Limit	法术特效上限
 u	Spell Merchant	法术商人
 u	Spell Merchants	法术商人
 u	Spell Merchants Shown	显示的法术商人
-u	Spell Sets: {}	法术套装: {}
+u	Spell Range	法术射程
+u	Spell Sets: {}	法术方案：{}
+u	Spell Tooltip	法术提示
+u	Spell details appear here.	法术详情显示在这里。
 u	Spell gem {} holds no macro gem.	法术宝石{}上没有宏宝石。
 u	Spell gem {} holds {}: a macro gem goes on an empty slot.	法术宝石{}上已有{}：宏宝石只能放在空栏位。
-u	Spell gem {}: {} ({})	法术宝石{}：{} ({})
+u	Spell gem {}: {} ({})	法术宝石{}：{}（{}）
 u	Spell merchant	法术商人
 u	Spellbar	法术栏
 u	Spells	法术
+u	Spells {}	法术 {}
 u	Split Rows	拆分行
+u	Sslathis Escape	Sslathis逃脱
+u	Sslathis Gate	Sslathis传送门
+u	Sslathis Portal	Sslathis传送
 u	Stacked	堆叠
 u	Stacked Spell Bars	堆叠法术栏
 u	Start Menu	开始菜单
 u	Start menu	开始菜单
+u	Start my own group	自己组建队伍
 u	Starting the update ({})	正在启动更新（{}）
+u	Starts the Attack	自动开始攻击
 u	Stat Maximums	属性上限
 u	Stat Window	属性窗口
 u	Stat {}	属性{}
@@ -2922,36 +3145,53 @@ u	Station: the saved account was not kept	Station：已保存的账号未能保�
 u	Stats	属性
 u	Status	状态
 u	Status Windows	状态窗口
+u	Steer	转向
+u	Steering Lock	转向锁定
+u	Step Back	后退一步
+u	Stick Dead Zone	摇杆死区
 u	Stick Size	摇杆大小
 u	Sticks drawn at {}% here	此处摇杆以{}%绘制
-u	Sticks, drag, pinch: pan and zoom	摇杆、拖动、双指：平移和缩放
+u	Sticks, drag, pinch: pan and zoom	摇杆、拖动、双指捏合：平移和缩放
 u	Stock	库存
 u	Stonebrunt Mountains	Stonebrunt山脉
+u	Stonebrunt Portal	Stonebrunt传送门
+u	Stonewatcher's Portal	Stonewatcher传送门
 u	Stop Ignoring	取消忽略
 u	Stop Tracking	停止追踪
+u	Stop listing	取消登记
+u	Stop looking	停止寻找
 u	Stop taking applications	停止接受申请
+u	Storms lit by the world	由世界光照照亮的风暴
 u	Strafe	横移
 u	Strafe Speed	横移速度
 u	Suggest	建议
 u	Sun	周日
 u	Sun Shadows	太阳阴影
+u	Sun Shadows and Light Shadows are left off on iPhones and iPads for now: they stopped the game there. The rest draws as before.	太阳阴影和灯光阴影暂时在iPhone和iPad上保持关闭：它们会使游戏在这些设备上停止运行。其余画面照常绘制。
 u	Sun Shadows need Dynamic Lighting	太阳阴影需要动态光照
 u	Sun and sky light traced	追踪太阳和天空的光
 u	Surrender	投降
 u	Sword	剑
+u	Sycamor Circle	Sycamor传送环
 u	System	系统
 u	T Towns	T 城镇
 u	Tab {}	标签{}
 u	Take	拿取
 u	Take Back	拿回
 u	Take One	拿一个
-u	Take a Stack	拿一叠
-u	Take applications	接受申请
+u	Take a Stack	拿一组
+u	Take a few steps	走几步
+u	Take applications	开始接受申请
 u	Take back my application	撤回我的申请
 u	Taken	承受
+u	Takes effect at next start	下次启动时生效
 u	Takes the target out of the group.	将目标移出队伍。
-u	Takes up this weapon set, on a server that keeps weapon sets, as clicking it on the Utility Bars does. No key until you give it one.	在支持武器套装的服务器上换上此武器套装，与在功能栏上点击它相同。未指定前没有按键。
+u	Takes up this weapon set, on a server that keeps weapon sets, as clicking it on the Utility Bars does. No key until you give it one.	在支持武器组的服务器上换上此武器组，与在功能栏上点击它相同。未指定前没有按键。
+u	Talk	交谈
 u	Talk (hold: {})	交谈（按住：{}）
+u	Talk / Loot	交谈/拾取
+u	Tank	坦克
+u	Tap	点按
 u	Tap to cycle to the next creature the camera looks at, nearest the center first: from the camera, as the PS2 did, or in the PC interface from your character, so zooming does not change it. Those on your own level come before those on a floor above or below. Hold to aim with the crosshair. In a window Tab is |8. On the map |8 zooms in.	轻按切换到镜头所看方向的下一个生物，越靠近中心越优先：像PS2那样以镜头为准，PC界面则以你的角色为准，因此缩放不会影响。与你同层的生物优先于上下楼层的。按住可用准星瞄准。在窗口中Tab是|8。在地图上|8放大。
 u	Tap: waypoint	点击：路标
 u	Tap: waypoint, hold: the group's	点击：路标，按住：队伍路标
@@ -2971,7 +3211,7 @@ u	Target: the next (hold: aim)	目标：下一个（按住：瞄准）
 u	Target: {}	目标：{}
 u	Target: {}, group, {}	目标：{}、队伍、{}
 u	Targets your focus target. /focus target does the same. No controller button until you give it one.	选中你的焦点目标。/focus target 效果相同。未指定前没有手柄按钮。
-u	Teal	蓝绿
+u	Teal	蓝绿色
 u	Teleport	传送
 u	Tell	密语
 u	Tells	密语
@@ -2982,7 +3222,7 @@ u	Text Filter	文字过滤
 u	Texture Filtering	纹理过滤
 u	Texture Packs	纹理包
 u	That is not a server address. Enter a host name (eqoa.example.com) or an IPv4 address (192.0.2.10), or leave it blank for none.	这不是服务器地址。请输入主机名（eqoa.example.com）或IPv4地址（192.0.2.10），留空表示不设置。
-u	That mercenary must be active to edit its spellbar.	该佣兵必须处于激活状态才能编辑法术栏。
+u	That mercenary must be active to edit its spellbar.	该佣兵出战时才能编辑法术栏。
 u	That world has no map	该世界没有地图
 u	That world is not on this disc	该世界不在此光盘上
 u	That world would not open	无法打开该世界
@@ -3013,16 +3253,22 @@ u	The Prophet of Envar's tower	Envar先知之塔
 u	The Stat Window is off on this server.	此服务器上属性窗口已关闭。
 u	The blue menu arrow, pointing up and left	指向左上的蓝色菜单箭头
 u	The browser can no longer read your disc image: it was moved, renamed or changed, or is on a drive or cloud folder that went away. Reload the page and choose it again, best from a folder on this computer. ({})	浏览器无法再读取你的光盘镜像：它被移动、重命名或修改，或所在的驱动器或云文件夹已不可用。请重新加载页面并重新选择，最好放在本机文件夹中。（{}）
+u	The chat size could not be saved: {}	无法保存聊天框大小：{}
+u	The chosen slot on the bars	快捷栏上选中的栏位
 u	The client cannot open {} (its name is not Unicode): rename it or move it.	客户端无法打开{}（名称不是Unicode）：请重命名或移动它。
 u	The client is made for EverQuest Online Adventures: Frontiers (USA), SLUS-20744	此客户端适用于EverQuest Online Adventures: Frontiers（USA），SLUS-20744
 u	The disc image chosen last time cannot be used: {}.	上次选择的光盘镜像无法使用：{}。
 u	The duel invitation has expired.	决斗邀请已过期。
 u	The game has no key for it: a key put here presses |t. In a window |t is {}, Escape or Backspace on the keyboard.	游戏没有对应的按键：放在这里的键会按下|t。在窗口中|t为{}，键盘上则是Escape或Backspace。
 u	The game has no key for this: its button only.	游戏没有对应的按键：只能用按钮。
-u	The game's Assist Target: whom the target is targeting, as the server answers.	游戏自带的协助目标：由服务器告知，选中你的目标正在瞄准的对象。
+u	The game's Assist Target: whom the target is targeting, as the server answers.	游戏自带的协助目标：选中你的目标当前瞄准的对象，结果由服务器返回。
 u	The game's folder is read-only	游戏文件夹为只读
 u	The game's size is {}	游戏的大小为{}
 u	The guild list	招募公会列表
+u	The hand that points	用于指向的手
+u	The layout's keys and buttons are back where they began; macros are kept.	布局的按键和按钮已恢复初始设置；宏保留不变。
+u	The marker list answered {}: nothing was kept.	标记列表返回{}：未保留任何内容。
+u	The mouse steers with no button held. Again, or Escape, gives the pointer back.	无需按住按键，鼠标即可转向。再按一次或按Escape即可恢复指针。
 u	The move into {} failed ({}). You were logged out where the server has you: log in again.	移动到{}失败（{}）。你已在服务器记录的位置登出：请重新登录。
 u	The orbiting camera's.	用于环绕镜头。
 u	The orbiting camera's. On the map: |x.	用于环绕镜头。在地图上：|x。
@@ -3032,12 +3278,17 @@ u	The server has not confirmed the spell gem change.	服务器尚未确认法术
 u	The sky hides the way	天空挡住了去路
 u	The spell bar changed while the gem was being returned.	宝石放回时法术栏发生了变化。
 u	The sticks stay sticks.	摇杆不能更改。
+u	The update server did not answer. Playing with the files {} sent on {} UTC.	更新服务器没有响应。将使用{}于{} UTC发送的文件进行游戏。
 u	The weather preview ended: another world.	天气预览已结束：进入了另一个世界。
 u	The weather preview is off.	天气预览已关闭。
+u	The world change to {} failed: {}	将世界切换为{}失败：{}
+u	The world could not be swapped for the other art's: {}	无法将世界换成另一套美术的版本：{}
+u	Theatre Bizarre Portal	Theatre Bizarre传送门
 u	Their drops: {}	掉落：{}
 u	Theme	主题曲
 u	There are no chat tabs: {} sends a kind of line to one.	没有聊天标签：{}可把某类消息发送到标签。
 u	There is no marker list to send to in this run.	本次运行没有可发送的标记列表。
+u	They want to join	申请加入
 u	This European disc of 2003 already has nearly all of Frontiers' art: {}.	这张2003年欧版光盘已包含几乎全部Frontiers美术：{}。
 u	This Hardcore character has fallen and cannot enter the world.	这个硬核角色已经倒下，无法进入游戏世界。
 u	This Hardcore character's journey is over.	这个硬核角色的旅程已经结束。
@@ -3046,7 +3297,7 @@ u	This disc starts {}, which is not EverQuest Online Adventures: {}.	此光盘�
 u	This disc starts {}, which is not Frontiers. {}.	此光盘启动的是{}，不是Frontiers。{}。
 u	This image has no SYSTEM.CNF, so it is not a PlayStation 2 disc. {}.	此镜像没有SYSTEM.CNF，因此不是PlayStation 2光盘。{}。
 u	This image has no SYSTEM.CNF, so it is not a PlayStation 2 disc: {}.	此镜像没有SYSTEM.CNF，不是PlayStation 2光盘：{}。
-u	This image is cut short (a dump or a copy that stopped early): it has {} of its {} bytes, and {} of the disc's {} incomplete, so parts of the game will not load. Dump or copy it again.	此镜像被截断（转储或复制中途停止）：只有{}字节，全部应为{}字节，且光盘有{}{}不完整，因此游戏的部分内容无法加载。请重新转储或复制。
+u	This image is cut short (a dump or a copy that stopped early): it has {} of its {} bytes, and {} of the disc's {} incomplete, so parts of the game will not load. Dump or copy it again.	此镜像被截断（转储或复制中途停止）：只有{}字节，应为{}字节，且光盘有{}{}不完整，因此游戏的部分内容无法加载。请重新转储或复制。
 u	This is a 2002 beta of EverQuest Online Adventures, its files laid out apart: {}.	这是2002年EverQuest Online Adventures的测试版，文件布局不同：{}。
 u	This is the Frontiers beta: {}.	这是Frontiers测试版：{}。
 u	This is the Frontiers disc the game runs off: {}.	这是游戏正在使用的Frontiers光盘：{}。
@@ -3066,26 +3317,29 @@ u	This server: {} within {}	此服务器：{}，范围{}
 u	Thu	周四
 u	Ticket	工单
 u	Ticket #	工单号
+u	Tilt Down	向下倾斜
+u	Tilt Up	向上倾斜
 u	Tilt down, zoom out	下俯，拉远
 u	Tilt up, zoom in	上仰，拉近
 u	Tilts the camera, or brings the orbit in.	倾斜镜头，或拉近环绕镜头。
 u	Tilts the camera, or takes the orbit out.	倾斜镜头，或拉远环绕镜头。
 u	Tip	技巧
 u	Title	标题
-u	To name a chat tab: /tabname 1 Loot (tabs 1 to 3, eight characters at most).	命名聊天标签：/tabname 1 Loot（标签1到3，最多八个字符）。
 u	To name a chat tab: /tabname 1 Loot (tabs 1 to 4, eight characters at most).	命名聊天标签：/tabname 1 Loot（标签1到4，最多八个字符）。
 u	To sort the results page, use |7 and |8 to switch between different columns of results. This will sort those columns as well.	要对结果页排序，用|7和|8在各列之间切换，结果会按该列排序。
 u	To {}	前往{}
 u	Too big for a code	太大，无法生成代码
-u	Too big for this server	对此服务器来说太大
-u	Too big to save ({} KB)	太大，无法保存 ({} KB)
-u	Too many tries; wait	尝试太多，请稍候
+u	Too big for this server	超出此服务器的上限
+u	Too big to save ({} KB)	太大，无法保存（{} KB）
+u	Too far for Go To Target. Walk closer first.	距离太远，无法“走向目标”。请先走近些。
+u	Too many tries; wait	尝试次数过多，请稍候
 u	Torches Only	仅火把
 u	Touch	触控
 u	Touch Layout	触控布局
 u	Touch Screen	触摸屏
 u	Town Map First	优先城镇地图
 u	Towns	城镇
+u	Toxxulia Circle	Toxxulia传送环
 u	Traced Light	追踪光照
 u	Traced Reflections	追踪反射
 u	Track	追踪
@@ -3106,11 +3360,12 @@ u	Try /cast a1, /cast u1, /wait 1 or /assist	试试 /cast a1、/cast u1、/wait 
 u	Tue	周二
 u	Turn	转身
 u	Turn on to move each stick or button	开启后可移动每个摇杆或按钮
+u	Turning in the headset	佩戴头显时的转身方式
 u	Turns or steps aside, as the camera has it. On the map: pan left.	根据镜头转身或侧步。在地图上：向左平移。
 u	Turns or steps aside, as the camera has it. On the map: pan right.	根据镜头转身或侧步。在地图上：向右平移。
 u	Type	类型
 u	Type /freecam to bring the camera back	输入 /freecam 收回镜头
-u	Type /hud to move the HUD's pieces (drag them; /hud again to lock them), /hud reset to put them back; /hud save, load or delete <name> and /hud list for named layouts.	输入 /hud 可移动HUD部件（拖动即可；再次输入 /hud 锁定），/hud reset 恢复原位；/hud save, load, delete <name> 和 /hud list 用于命名布局。
+u	Type /hud to move the HUD's pieces (drag them; /hud again to lock them), /hud reset to put them back; /hud save, load or delete <name> and /hud list for named layouts.	输入 /hud 可移动HUD部件（拖动即可；再次输入 /hud 锁定），/hud reset 恢复原位；/hud save、load、delete <name> 和 /hud list 用于管理命名布局。
 u	Type in Chat Box	在聊天框输入
 u	Type your old character's name first.	请先输入你的旧角色名称。
 u	Ultra	极高
@@ -3125,19 +3380,21 @@ u	Unknown recipient.	收件人不存在。
 u	Unmemorize	遗忘
 u	Unpin	取消固定
 u	Unregister	取消登记
-u	Unstacked, a page after the items	不堆叠时：物品后一页
-u	Up and down scroll a line. Tap Tab to cycle chat tabs and panes. In PC, Left and Right page through chat, and Shift with either keeps its link or channel action. Z (L2) gives the buff bar the arrows: Enter (|x) selects a buff, Backspace (|s) removes it, Escape (|t) or Z again lets go. With the mouse, left-click a buff to select it, right-click (long-press on touch) to remove it. In a window C is |c (the factions' next page).	上下键滚动一行。轻按Tab切换聊天标签和窗格。在PC模式中，左右键翻页，与Shift同按则执行链接或频道操作。Z (L2)让方向键控制增益栏：Enter (|x)选中增益，Backspace (|s)移除，Escape (|t)或再按Z退出。使用鼠标时，左键点击选中增益，右键点击（触屏长按）移除。在窗口中C是|c（阵营的下一页）。
+u	Unstacked, a page after the items	未堆叠时，在物品栏的后一页
+u	Up	上
+u	Up and down scroll a line. Tap Tab to cycle chat tabs and panes. In PC, Left and Right page through chat, and Shift with either keeps its link or channel action. Z (L2) gives the buff bar the arrows: Enter (|x) selects a buff, Backspace (|s) removes it, Escape (|t) or Z again lets go. With the mouse, left-click a buff to select it, right-click (long-press on touch) to remove it. In a window C is |c (the factions' next page).	上下键滚动一行。轻按Tab切换聊天标签和窗格。在PC模式中，左右键翻页，与Shift同按则执行链接或频道操作。Z（L2）让方向键控制增益栏：Enter（|x）选中增益，Backspace（|s）移除，Escape（|t）或再按Z退出。使用鼠标时，左键点击选中增益，右键点击（触屏长按）移除。在窗口中C是|c（阵营的下一页）。
 u	Up, down: a filter	上、下：选择筛选
 u	Up, down: a place	上、下：选择地点
 u	Update Notices	更新通知
 u	Update the game for it	需要更新游戏
 u	Update to load these	需更新才能加载
 u	Updates & Loading	更新与加载
-u	Updating server files... Please be patient...	正在更新服务器文件... 请耐心等待...
+u	Updating server files... Please be patient...	正在更新服务器文件……请耐心等待……
 u	Upper Left	左上
 u	Usage	用法
-u	Usage: /weatherpreview rain|snow|sand|whiteout|clear [light|moderate|heavy], or off (on this client only).	用法：/weatherpreview rain|snow|sand|whiteout|clear [light|moderate|heavy]，或off（仅限本客户端）。
+u	Usage: /weatherpreview rain, snow, sand, whiteout or clear, then light, moderate or heavy; or off (on this client only).	用法：/weatherpreview rain、snow、sand、whiteout 或 clear，后接 light、moderate 或 heavy；或 off（仅限此客户端）。
 u	Use Save to Account	请用“保存到账号”
+u	Use eqoaclassic.com	使用eqoaclassic.com
 u	Used after a restart	重启后生效
 u	Username	用户名
 u	Uses the equipped spell in this slot. Memorize it in the spell book and wait for server confirmation. Bind a key or combination such as Shift+1 or Ctrl+2 here.	使用此栏位中装备的法术。请在法术书中记忆它，并等待服务器确认。可在这里绑定按键，或Shift+1、Ctrl+2等组合键。
@@ -3147,20 +3404,37 @@ u	Uses this slot when the second item quickbar is visible. Choose 2 under Extend
 u	Uses your usual pointer and size	使用你平常的指针和大小
 u	Utility Bar Layout	功能栏布局
 u	Utility Bars	功能栏
+u	VR (Early Alpha)	VR（早期测试版）
+u	VR Headset	VR头显
+u	VR is unfinished and may have bugs, freezes or flicker. It may cause nausea, dizziness or eye strain: stop at once if you feel unwell. You can't see the room around you: clear your play area and be aware of your surroundings.	VR功能尚未完成，可能出现错误、卡死或闪烁。它可能引起恶心、头晕或眼睛疲劳：如感不适，请立即停止使用。你看不到周围的房间：请清空活动区域，并留意周围环境。
+u	VR: View Lock	VR：视角锁定
+u	VR: recentre	VR：重置视角
+u	VR: voice (hold)	VR：语音（按住）
 u	VSync	垂直同步
 u	Version	版本
-u	Violet	紫罗兰
+u	View Lock	视角锁定
+u	View Lock is off. To turn it on: Options > Extended > System > VR (Early Alpha).	视角锁定已关闭。开启方式：选项 > 扩展 > 系统 > VR（早期测试版）。
+u	View Lock is off: the view follows your head again.	视角锁定已关闭：视角重新跟随你的头部。
+u	View Lock is on: moving your head moves nothing. Hold the camera button to turn it off. Stop if you feel unwell.	视角锁定已开启：转动头部不会移动画面。按住镜头按钮可关闭。如感不适，请立即停止。
+u	Violet	紫罗兰色
 u	Visibility	可见性
 u	Visit the password page in a web browser: {}  Ask for a new password there; a GM sends it to you. A password you know is changed there too.	请在浏览器中访问密码页面：{}  请在那里申请新密码，GM会发送给你。如果你知道当前密码，也可在那里更改。
+u	Voice Commands	语音命令
+u	Voice Commands stopped: {} Turn them off and on to try again.	语音命令已停止：{}请关闭后重新开启再试。
+u	Voice Commands: hold the voice button, then say one of these.	语音命令：按住语音按钮，然后用英语说出以下任一命令。
+u	Voice: I didn't catch that. Say "voice help" for the list.	语音：没有听清。说“voice help”查看列表。
 u	Vulkan failed; Off, On retries	Vulkan失败；关再开可重试
+u	WARNING: CAUSES LAG. An 8gb graphics card is the recommended minimum, 12gb is recommended. With 12gb+, set pack memory to 8gb. Under 8gb, use at your own risk: it will lag.	警告：会造成卡顿。建议显卡显存至少8gb，推荐12gb。12gb+时，请将纹理包内存设为8gb。低于8gb请自行承担风险：一定会卡顿。
 u	WIS MAX	WIS上限
 u	Wager	赌注
 u	Wait a few seconds before the next group waypoint.	请等几秒再设置下一个队伍路标。
 u	Walk Through Pets	穿过宠物
 u	Walk Through Players	穿过玩家
-u	Walk back	向后走
-u	Walk forward	向前走
+u	Walk back	后退
+u	Walk forward	前进
+u	Walks straight to your target and stops within reach. Any step of your own ends it.	径直走向目标，在可触及的距离停下。你自己移动一步就会中止。
 u	Wand	魔杖
+u	Wanted: {}	招募：{}
 u	Warning	警告
 u	Warrior	战士
 u	Water mirrors by a ray	用光线计算水面倒影
@@ -3169,18 +3443,18 @@ u	Waypoint	路标
 u	Waypoint in 	路标位于 
 u	Waypoint, held: the group's	路标，按住：队伍路标
 u	Weapon Swap Back	换回武器
-u	Weapon set 1	武器套装1
-u	Weapon set 2	武器套装2
-u	Weapon set 3	武器套装3
-u	Weapon set 4	武器套装4
-u	Weapon set: bare hands	武器套装：空手
+u	Weapon set 1	武器组1
+u	Weapon set 2	武器组2
+u	Weapon set 3	武器组3
+u	Weapon set 4	武器组4
+u	Weapon set: bare hands	武器组：空手
 u	Weaponsmith	武器匠
 u	Weather	天气
 u	Weather preview (on this client only): {} at {}. /weatherpreview off ends it.	天气预览（仅限本客户端）：{}，强度{}。/weatherpreview off 结束。
 u	Wed	周三
 u	Welcome	欢迎
-u	Were Form Armor	兽人形态护甲
-u	Weres & Vampires	兽人化与吸血鬼
+u	Were Form Armor	兽化形态护甲
+u	Weres & Vampires	兽化人与吸血鬼
 u	Wet Surfaces	潮湿表面
 u	What is new in it could not be read here. The release page lists it: {}	无法在此读取更新内容。发布页面有列出：{}
 u	What it presses, all at once: |x ticks the button or the stick's way under the cursor.	同时按下的内容：|x勾选光标处的按钮或摇杆方向。
@@ -3197,17 +3471,25 @@ u	Which server?	哪个服务器？
 u	White	白色
 u	White con	白色强度
 u	Who	在线名单
+u	Who do you want?	你想找谁？
 u	Window	窗口
-u	Window {}:	窗口{}：
+u	Window {}: controller {}	窗口{}：手柄{}
+u	Window {}: controller {} in front	窗口{}：前台时用手柄{}
+u	Window {}: every controller	窗口{}：所有手柄
+u	Window {}: none	窗口{}：无
+u	Window {}: none, not in front	窗口{}：无，未在前台
+u	Window {}: none, window {} in front	窗口{}：无，窗口{}在前台
 u	Wireless Controller	无线手柄
-u	With Auto Attack on, a toggle; on a corpse, its loot. In a window |x is {}; G is |x too in the corpse's window, and |( in the others (a trade's {}). Space does all of it too wherever it makes no jump (Jump's row).	自动攻击开启时为开关；对尸体则是拾取。在窗口中|x为{}；G在尸体窗口中也是|x，在其他窗口中是|(（交易中为{}）。在不能跳跃的情况下，空格键也有以上全部功能（见“跳跃”一行）。
+u	With Auto Attack on, a toggle; on a corpse, its loot. In a window |x is {}; G is |x too in the corpse's window, and |( in the others (a trade's {}). Space does all of it too wherever it makes no jump (Jump's row).	开启自动攻击时，用于开始或停止攻击；对尸体则是拾取。在窗口中|x为{}；G在尸体窗口中也是|x，在其他窗口中是|(（交易中为{}）。在不能跳跃的情况下，空格键也有以上全部功能（见“跳跃”一行）。
+u	With chat tabs set up, you can hold R2 and press Square to go to the next tab (or hold C and press Tab).	设置聊天标签后，可以按住R2再按方块键切换到下一个标签（或按住C再按Tab）。
 u	Wizard	巫师
 u	World	世界
 u	World Art	世界美术
-u	World Distance	世界距离
+u	World Distance	世界绘制距离
 u	World map	世界地图
 u	World {}	世界{}
 u	Worn	已穿戴
+u	Wymondham Portal	Wymondham传送门
 u	X Markers	X 标记
 u	XP camp	XP营地
 u	Yellow	黄色
@@ -3220,10 +3502,79 @@ u	You	你
 u	You are in {}	你在{}中
 u	You are not a group leader.	你不是队长。
 u	You are not in a group.	你不在队伍中。
+u	You can Shift+click an item to link it in chat for others to see.	你可以按Shift+点击物品，将其链接到聊天中让别人查看。
+u	You can change every key and button in the Options window's Controls page, or press F1 in play.	你可以在选项窗口的“操作”页面更改所有按键和按钮，或在游戏中按F1。
+u	You can choose the colours of your damage and healing numbers in Options > Extended > UI > Number Colors.	你可以在选项 > 扩展 > 界面 > 数字颜色中选择伤害和治疗数字的颜色。
+u	You can click the compass to open the map.	你可以点击指南针打开地图。
+u	You can hold R2 and press L2 to walk your buffs, then press Square to remove one (or hold C, press Z, and use Backspace).	你可以按住R2再按L2逐个浏览增益，然后按方块键移除（或按住C，按Z，再用Backspace）。
+u	You can hold R2, or C, to scroll back through the chat.	你可以按住R2或C向上翻看聊天记录。
+u	You can hold a quick bar's ability, or right-click it, to have it cast by itself.	你可以长按快捷栏上的技能或右键点击它，使其自动施放。
+u	You can left-click one of your buffs to see how long it has left, and right-click it (long-press on touch) to remove it.	你可以左键点击自己的增益查看剩余时间，右键点击（触屏长按）将其移除。
+u	You can make loading screens instant in Options > Extended > Other > General.	你可以在选项 > 扩展 > 其他 > 通用中让读取画面瞬间完成。
 u	You can only bid the buy-it-now price if you bid on all %d items in the stack.	只有对整组全部%d件物品出价时，才能以一口价出价。
 u	You can only inspect a player near you.	你只能查看附近的玩家。
-u	You can register or unregister in chat with:	你可以在聊天中登记或取消登记:
-u	You can set Min and Max Level to a default level range of characters you could hunt with and receive EXP by entering -1.	在最低和最高等级中输入-1，即可设为能与你一起狩猎并获得EXP的默认角色等级范围。
+u	You can play several characters at once, each in its own window, with a controller for each.	你可以同时玩多个角色，每个角色一个窗口、一个手柄。
+u	You can press 1 to 6 to target yourself, your group and your pet.	你可以按1到6选中自己、队友和宠物。
+u	You can press F to assist: target whatever your target is fighting.	你可以按F协助：选中你的目标正在攻击的对象。
+u	You can press F11, or Alt+Enter, to play full screen.	你可以按F11或Alt+Enter全屏游戏。
+u	You can press F9 to see the world in the art of the 2002 disc.	你可以按F9，用2002年光盘的美术查看世界。
+u	You can press H to hide everything over the world for a clean view.	你可以按H隐藏游戏世界上的所有界面，获得干净的画面。
+u	You can press M to open the map, and N to show or hide the minimap.	你可以按M打开地图，按N显示或隐藏小地图。
+u	You can press Space to jump.	你可以按空格键跳跃。
+u	You can press X, or L3, to run without holding the stick.	你可以按X或L3，不推摇杆也能奔跑。
+u	You can press Z, or L2, to open the quick chat menus.	你可以按Z或L2打开快捷聊天菜单。
+u	You can register or unregister in chat with:	你可以在聊天中登记或取消登记：
+u	You can select chat lines with the mouse and copy them.	你可以用鼠标选中聊天内容并复制。
+u	You can set Min and Max Level to a default level range of characters you could hunt with and receive EXP by entering -1.	在最低和最高等级中输入-1，即可设为能与你一起狩猎并获得经验的默认角色等级范围。
+u	You can set up macros, PCSX2's way, in the Options window's Macros page.	你可以在选项窗口的“宏”页面按PCSX2的方式设置宏。
+u	You can target a player and type /inspect to see the gear they are wearing.	你可以选中一名玩家并输入 /inspect，查看其穿戴的装备。
+u	You can turn on Dynamic Lighting, Sun Shadows and Ambient Occlusion in Options > Extended > Graphics > Lighting.	你可以在选项 > 扩展 > 画面 > 光照中开启动态光照、太阳阴影和环境光遮蔽。
+u	You can turn the DPS meter on in Options > Extended > UI > DPS Meter.	你可以在选项 > 扩展 > 界面 > DPS统计中开启DPS统计。
+u	You can turn the graphics up in Options > Extended > Graphics.	你可以在选项 > 扩展 > 画面中提高画质。
+u	You can type /alarm and a time, or a number of minutes, to set an alarm.	你可以输入 /alarm 加时间或分钟数来设置闹钟。
+u	You can type /autocast to list or set the abilities your quick bars fire by themselves.	你可以输入 /autocast 列出或设置快捷栏自动施放的技能。
+u	You can type /autotarget to have whatever is attacking you targeted whenever you have no target.	你可以输入 /autotarget，没有目标时会自动选中正在攻击你的敌人。
+u	You can type /bug and a few words, or press F3, to send a bug report to the GMs.	你可以输入 /bug 加几句描述，或按F3，向GM发送漏洞报告。
+u	You can type /campfix to report a hunting camp that needs fixing.	你可以输入 /campfix 报告需要修复的狩猎营地。
+u	You can type /ctf to see the capture the flag arena's match and sign up for it.	你可以输入 /ctf 查看夺旗竞技场的比赛并报名。
+u	You can type /dps to show the DPS meter, and /dps reset to start it over.	你可以输入 /dps 显示DPS统计，输入 /dps reset 重新开始统计。
+u	You can type /duel to challenge your target to a duel.	你可以输入 /duel 向你的目标发起决斗。
+u	You can type /familiar to see or dismiss your familiar.	你可以输入 /familiar 查看或遣散你的魔宠。
+u	You can type /filter to turn the profanity filter on or off.	你可以输入 /filter 开启或关闭脏话过滤。
+u	You can type /fish to cast a line with the fishing pole in your hand.	你可以输入 /fish，用手中的鱼竿抛线钓鱼。
+u	You can type /follow to follow your target.	你可以输入 /follow 跟随你的目标。
+u	You can type /group (or /g) to speak to your group.	你可以输入 /group（或 /g）对队伍说话。
+u	You can type /guild (or /gu) to speak to your guild.	你可以输入 /guild（或 /gu）对公会说话。
+u	You can type /help to list the commands everyone can use.	你可以输入 /help 列出所有人都能用的命令。
+u	You can type /home to visit your own home and invite guests to it.	你可以输入 /home 回自己的家，并邀请客人来访。
+u	You can type /hud to drag the pieces of your HUD wherever you like, and /hud reset to put them back.	你可以输入 /hud 将HUD的各个部分拖到任意位置，输入 /hud reset 可复原。
+u	You can type /invite and a name to invite a player to your group.	你可以输入 /invite 加名字，邀请玩家加入你的队伍。
+u	You can type /lfg on to let others know you are looking for a group.	你可以输入 /lfg on 让别人知道你正在找队伍。
+u	You can type /mark to mark a spot in your open camp report.	你可以输入 /mark 在打开的营地报告中标记一个地点。
+u	You can type /merc to give orders to your mercenary.	你可以输入 /merc 向你的佣兵下达命令。
+u	You can type /need, /greed or /pass to answer a loot roll.	你可以输入 /need、/greed 或 /pass 回应战利品掷点。
+u	You can type /pvp to turn your player-versus-player flag on or off.	你可以输入 /pvp 开启或关闭你的PvP标记。
+u	You can type /raid to invite everyone nearby who is not in a group to your raid.	你可以输入 /raid 邀请附近所有未组队的人加入你的团队。
+u	You can type /raidgroup to list your raid's groups, and its leader can move members between them.	你可以输入 /raidgroup 列出团队中的各个小队，团长可以在小队间调动成员。
+u	You can type /raidinvite and a name to invite a player, or your target, to your raid.	你可以输入 /raidinvite 加名字，邀请玩家或你的目标加入团队。
+u	You can type /raidleader and a name to hand your raid's lead to another member.	你可以输入 /raidleader 加名字，将团长移交给另一名成员。
+u	You can type /raidleave to leave your raid or your group.	你可以输入 /raidleave 离开团队或队伍。
+u	You can type /ready or /notready to answer a ready check.	你可以输入 /ready 或 /notready 回应就位确认。
+u	You can type /readycheck to ask your group or raid whether everyone is ready.	你可以输入 /readycheck 询问队伍或团队是否都已就绪。
+u	You can type /record to see your combat record, or /record and a name to see someone else's.	你可以输入 /record 查看自己的战斗记录，或输入 /record 加名字查看别人的。
+u	You can type /reply (or /r), or press R, to answer the last tell you received.	你可以输入 /reply（或 /r），或按R，回复最近收到的密语。
+u	You can type /roll to roll a random number everyone near you can see.	你可以输入 /roll 掷出一个附近所有人都能看到的随机数。
+u	You can type /rsay to talk to your whole raid.	你可以输入 /rsay 对整个团队说话。
+u	You can type /say to speak one line aloud to those near you.	你可以输入 /say 向附近的人说一句话。
+u	You can type /shout (or /s) to call out to everyone in the zone.	你可以输入 /shout（或 /s）向区域内的所有人喊话。
+u	You can type /stuck to return to your bind point when you cannot move.	无法移动时，你可以输入 /stuck 返回绑定点。
+u	You can type /tar (or /target) and a name to target the nearest one by that name.	你可以输入 /tar（或 /target）加名字，选中该名字最近的目标。
+u	You can type /tell (or /t) and a name to send someone a private message.	你可以输入 /tell（或 /t）加名字，给某人发送密语。
+u	You can type /testinvis to keep creatures from attacking you on sight while you test.	你可以输入 /testinvis，让生物在你测试时不会见你就攻击。
+u	You can type /time to see the time in the world.	你可以输入 /time 查看游戏世界的时间。
+u	You can type /tutorial to read the welcome guide again.	你可以输入 /tutorial 重看新手引导。
+u	You can type /who to see who is in the world.	你可以输入 /who 查看世界中有哪些玩家。
+u	You can use PCSX2 texture packs in Options > Extended > Graphics > Textures.	你可以在选项 > 扩展 > 画面 > 纹理中使用PCSX2纹理包。
 u	You cannot duel yourself.	你不能和自己决斗。
 u	You cannot enter slash commands in this mode.	此模式下不能输入斜杠命令。
 u	You cannot possess more than one Master Class at a time.	你一次只能拥有一个大师职业。
@@ -3235,20 +3586,28 @@ u	You have no focus target.	你没有焦点目标。
 u	You have no target to focus.	你没有可设为焦点的目标。
 u	You have no target.	你没有目标。
 u	You may be seeing this error message because this petition has been addressed.  If further assitance is needed, please submit a new petition.  Thank you.	你看到此错误信息，可能是因为该申诉已经处理完毕。如需进一步协助，请提交新的申诉。谢谢。
+u	You'll say yes or no to each player who asks.	每位申请的玩家都由你决定是否同意。
+u	You'll see players here when they ask to join.	有玩家申请加入时会显示在这里。
+u	You're in a group. Its leader can list it here.	你已在队伍中。队长可在此登记队伍。
+u	You're in a group. Leave it to join another.	你已在队伍中。离开后才能加入其他队伍。
+u	You're on the list. Groups can invite you.	你已在名单上。队伍可以邀请你。
+u	You're on the list. You'll join the first group that fits.	你已在名单上。将加入第一个合适的队伍。
 u	Your Damage	你的伤害
 u	Your Hardcore character has fallen. Its journey is over.	你的硬核角色已经倒下，旅程到此结束。
 u	Your Heals	你的治疗
-u	Your Hits	你的命中
+u	Your Hits	你的攻击
 u	Your Mastery points have been reset	你的专精点数已重置
 u	Your Pack	你的背包
-u	Your Procs	你的触发
+u	Your Procs	你的触发伤害
 u	Your Training points have been reset	你的训练点数已重置
 u	Your character can still be attacked.  H hides this.	你的角色仍可能受到攻击。  按H隐藏此提示。
 u	Your duel invitation has been declined.	你的决斗邀请被拒绝了。
 u	Your e-mail address contains invalid characters.  The only allowed characters are letters, numbers, ' ', '@', and '.'	你的电子邮箱包含无效字符。只允许使用字母、数字、“ ”“@”和“.”
 u	Your e-mail address contains invalid characters.  The only allowed characters are letters, numbers, '_', '@', and '.'	你的电子邮箱包含无效字符。只允许使用字母、数字、“_”“@”和“.”
 u	Your group is full.	你的队伍已满。
+u	Your group is full. You can invite once a spot opens.	你的队伍已满。有空位后即可邀请。
 u	Your group is in combat: its loot rule cannot change.	你的队伍正在战斗：无法更改拾取规则。
+u	Your group is listed	队伍已登记
 u	Your group was told: x {}, z {}	已告知你的队伍：x {}，z {}
 u	Your letter was not sent. The chat says why.	你的信没有寄出，原因见聊天栏。
 u	Your light round you by night	夜间照亮你周围的光
@@ -3257,10 +3616,11 @@ u	Your raid is in combat: it cannot be disbanded.	你的团队正在战斗：无
 u	Your raid is in combat: its loot rules cannot change.	你的团队正在战斗：无法更改拾取规则。
 u	Your raid's other groups	你团队中的其他队伍
 u	Your target is not in your raid.	你的目标不在你的团队中。
+u	Your target is too far away. Get closer, or press Go To Target when it is near.	目标太远。请靠近，或在接近后按“走向目标”。
 u	Zentar's Keep	Zentar要塞
+u	Zentar's Keep Portal	Zentar要塞传送门
 u	Zoom	缩放
 u	[Close LFG]	[关闭LFG]
-u	[Close]	[关闭]
 u	[Detach tab]	[分离标签]
 u	\n\nAttached: {}. It came back to you: take it before you delete this mail.	\n\n附件：{}。它被退回给你：删除这封邮件前请先取走。
 u	\n\nAttached: {}. Take it from the options; deleting this mail sends it back.	\n\n附件：{}。请从选项中取走；删除这封邮件会将其退回。
@@ -3270,11 +3630,12 @@ u	and {} more	还有{}项
 u	any	任意
 u	arena music: {}	竞技场音乐：{}
 u	attack	攻击
+u	auto join	自动加入
 u	back on	重新开启
 u	bare hands	空手
 u	buff	增益
 u	chat can't hold a command	聊天内容不能包含命令
-u	click a spell bar slot or press its key (Escape lets it go)	点击一个法术栏位或按它的键（Escape放弃）
+u	click a spell bar slot or press its key (Escape lets it go)	点击一个法术栏位或按它的键（Escape取消）
 u	common	常见
 u	compressed to BC7 (Pack Compression)	已压缩为BC7（纹理包压缩）
 u	dark blue	深蓝
@@ -3295,7 +3656,7 @@ u	no 2002 disc image was chosen	没有选择2002年光盘镜像
 u	no pet came of it	没有召唤出宠物
 u	no spell on gem {}	宝石{}上没有法术
 u	no spell on gem {}{}	宝石{}{}上没有法术
-u	no weapon set w{}	没有武器套装w{}
+u	no weapon set w{}	没有武器组w{}
 u	not an EQOA disc image: {}	不是EQOA光盘镜像：{}
 u	not on	不在线
 u	nothing on utility slot u{}	功能栏位u{}上没有内容
@@ -3309,7 +3670,8 @@ u	pet	宠物
 u	potion	药水
 u	rare	稀有
 u	red	红
-u	select a spell bar slot and press Circle (Triangle lets it go)	选择一个法术栏位并按○（△放弃）
+u	select a spell bar slot and press Circle (Triangle lets it go)	选择一个法术栏位并按○（△取消）
+u	spell bar	法术栏
 u	texture dumps	纹理导出
 u	texture folder	纹理文件夹
 u	texture pack folder	纹理包文件夹
@@ -3318,11 +3680,14 @@ u	the Dawn Maiden's pleated violet cape	黎明少女的紫色褶裥披风
 u	the EverQuest Online Adventures demo (Europe)	EverQuest Online Adventures试玩版（欧洲）
 u	the Frontiers beta (USA)	Frontiers测试版（USA）
 u	the client cannot enter the world	客户端无法进入游戏世界
+u	the game	游戏
 u	the macro's name	宏的名称
+u	the marker list could not be reached ({})	无法连接标记列表（{}）
 u	the server never began it	服务器一直没有开始施放
 u	the settings' textures	设置文件夹的纹理
 u	the silver knight's long blue cape	白银骑士的蓝色长披风
 u	there is no HUD and no start menu	没有HUD和开始菜单
+u	they need Windows.	需要Windows。
 u	uncommon	少见
 u	use /L or /l to type here	用 /L 或 /l 在此发言
 u	when its effect is gone from you	你身上的效果消失时
@@ -3340,14 +3705,15 @@ u	{}  [Dock]	{}  [停靠]
 u	{} "/lfg {}".	{} “/lfg {}”。
 u	{} (Defensive)	{}（防御）
 u	{} (Offensive)	{}（进攻）
-u	{} (applied)	{}（已申请）
 u	{} (hold)	{}（按住）
 u	{} (in a window)	{}（在窗口中）
 u	{} (merc)	{}（佣兵）
 u	{} (pet)	{}（宠物）
 u	{} (seen)	{}（所见）
-u	{} ({}'s merc)	{} ({}的佣兵)
+u	{} ({}'s merc)	{}（{}的佣兵）
 u	{} BCn; {} cached, {} decoded	{}个BCn；{}个已缓存，{}个已解码
+u	{} CMs	{} CM
+u	{} Degrees	{}度
 u	{} GB (Heavy)	{} GB（较重）
 u	{} accounts claim this character, so be wary.	有{}个账号声称拥有这个角色，请小心。
 u	{} are the game's again.	{}恢复为游戏按键。
@@ -3357,10 +3723,9 @@ u	{} cannot be in a trigger: choose another key.	{}不能作触发键：请选�
 u	{} cannot be written to ({})	无法写入{}（{}）
 u	{} casts at most in a macro	每个宏最多施法{}次
 u	{} characters left	还可输入{}个字符
-u	{} controller {} in front	{} 位于前台的手柄{}
+u	{} classes	{}个职业
 u	{} deleted	已删除{}
 u	{} draws without the graphics card (software): the game will be slow; the graphics card's driver may need installing or updating	{}未使用显卡进行绘制（软件渲染）：游戏会很慢；可能需要安装或更新显卡驱动
-u	{} every controller	{} 所有手柄
 u	{} is dead: no focus taken.	{}已死亡：未设为焦点。
 u	{} is no quick command	{}不是快捷命令
 u	{} is not a disc image the client can read: {}.	{}不是客户端可读取的光盘镜像：{}。
@@ -3373,10 +3738,9 @@ u	{} let go.	已放开{}。
 u	{} macro gem{} taken off.	已移除{}个宏宝石{}。
 u	{} more: add a word	还有{}项：请再加一个词
 u	{} needs a name	{}需要名字
-u	{} none, not in front	{} 无，不在前台
-u	{} none, window {} in front	{} 无，窗口{}在前台
 u	{} of {}	{}/{}
 u	{} of {}: {}	第{}个，共{}个：{}
+u	{} on {} in the PC interface	PC界面中{}位于{}
 u	{} put back on spell gem {}.	{}已放回法术宝石{}上。
 u	{} put on spell gem {} in place of {}.	{}已放到法术宝石{}上，替换了{}。
 u	{} put on spell gem {}.	{}已放到法术宝石{}上。
@@ -3387,12 +3751,12 @@ u	{} {} has no button now.	{} {}现在没有按钮了。
 u	{} {} has no key now.	{} {}现在没有按键了。
 u	{} {} is no longer in a trigger of {}.	{} {}不再是{}的触发键。
 u	{}'s folder is read-only	{}的文件夹为只读
-u	{}'s gear (click an item to see it):	{}的装备（点击物品查看）:
+u	{}'s gear (click an item to see it):	{}的装备（点击物品查看）：
 u	{}'s textures	{}的纹理
 u	{}, a community marker	{}，社区标记
-u	{}, level {}	{}，等级{}
-u	{}, level {} {} {}: {}.	{}，等级{} {} {}：{}。
-u	{}, levels {}-{}	{}，等级{}-{}
+u	{}, level {}	{}，{}级
+u	{}, level {} {} {}: {}.	{}，{}级{}{}：{}。
+u	{}, levels {}-{}	{}，{}-{}级
 u	{}: click a slot to put it there; right-click away from the bars to take it off, or Escape to put it back.	{}：点击一个栏位放置；在快捷栏外右键点击可移除，按Escape放回原处。
 u	{}: could not be read	{}：无法读取
 u	{}: group waypoint	{}：队伍路标
@@ -3403,9 +3767,9 @@ u	{}: {} away	{}：距离{}
 u	{}: {} of {}	{}：{} / {}
 u	{}: {} of {} MB{}	{}：{} / {} MB{}
 u	{}: {} of {} killed (seen)	{}：已击杀{} / {}（目击）
-u	{}: {} the quest tracker.	{}：任务追踪 {}。
+u	{}: {} the quest tracker.	{}：任务追踪{}。
 u	{}Page {} of {}, {} kinds met{}	{}第{}页，共{}页，遇到{}种{}
-u	{}\n\nPlay with it anyway?	{}\n\n仍要用它游玩吗？
+u	{}\n\nPlay with it anyway?	{}\n\n仍要用它进行游戏吗？
 u	{}{} at x {}, z {}	{}{} x {}，z {}
 u	|7|8 By 10   |x OK   |t Cancel	|7|8 每次10   |x 确定   |t 取消
 u	|VSort	|V排序
@@ -3427,5 +3791,18 @@ u	|x Take   |t Cancel	|x 取用   |t 取消
 u	|x Take the dye off   |t Cancel	|x 去除染料   |t 取消
 u	|x again to load it	再按|x加载
 u	|x{}   |t{}   |sLook for   |c{}: {}	|x{}   |t{}   |s查找   |c{}: {}
-u	|x{}  |s{}  |t{}  |(Chat	|x{}  |s{}  |t{}  |(聊天
 u	|x|v Change   |t {}	|x|v 更改   |t {}
+u	Component: %S	材料: %S
+u	English only in this build	此版本只有英语
+u	Reads	读取
+u	Shown with Stacked Spell Bars	与堆叠法术栏一起显示
+u	To name a chat tab: /tabname 1 Loot (tabs 1 to 3, eight characters at most).	命名聊天标签：/tabname 1 Loot（标签1到3，最多八个字符）。
+u	Usage: /weatherpreview rain|snow|sand|whiteout|clear [light|moderate|heavy], or off (on this client only).	用法：/weatherpreview rain|snow|sand|whiteout|clear [light|moderate|heavy]，或off（仅限本客户端）。
+u	Window {}:	窗口{}：
+u	[Close]	[关闭]
+u	{} (applied)	{}（已申请）
+u	{} controller {} in front	{} 位于前台的手柄{}
+u	{} every controller	{} 所有手柄
+u	{} none, not in front	{} 无，不在前台
+u	{} none, window {} in front	{} 无，窗口{}在前台
+u	|x{}  |s{}  |t{}  |(Chat	|x{}  |s{}  |t{}  |(聊天
